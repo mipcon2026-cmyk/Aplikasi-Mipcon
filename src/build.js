@@ -73,7 +73,7 @@ async function loadVoice() {
 }
 
 // ---------- 3. Linimasa ----------
-function timeline(sceneIdx) {
+function timeline(sceneIdx, endcard = false) {
   const scenes = [], clips = [], effects = [];
   let t = 0;
   for (const si of sceneIdx) {
@@ -100,6 +100,12 @@ function timeline(sceneIdx) {
     if (src.type === 'hitung') sc.lines.slice(1, src.jumlah + 1).forEach(l => effects.push({ t: l.start, kind: 'pop' }));
     if (src.type === 'hitung' && sc.lines[src.jumlah + 1]) effects.push({ t: sc.lines[src.jumlah + 1].start, kind: 'ding' });
     scenes.push(sc);
+  }
+  if (endcard) { // layar penutup Shorts: arahkan penonton (juga di FB/IG/TikTok) ke channel YouTube
+    scenes.push({ type: 'hook', warna: 'green', bab: 'Tonton video lengkapnya', lines: [], start: t, end: t + 3.2,
+      items: ['Video lengkapnya di YouTube 👇', { teks: ep.channel || 'Hitung Dulu', warna: 'green' }, { teks: '@hitungduluid', warna: 'gold' }] });
+    effects.push({ t: t + 0.05, kind: 'whoosh' });
+    t += 3.2;
   }
   return { scenes, clips, effects, total: t, thumbnail: [].concat(ep.thumbnail)[0] };
 }
@@ -229,7 +235,7 @@ function metadata(tl) {
       metadata(tl); console.log(`✓ Kartu upload: output/${ep.id}/kartu-upload.txt`);
     }
     if ((!ONLY || ONLY === 'shorts') && ep.shorts) for (const [i, sh] of ep.shorts.entries()) {
-      const stl = timeline(sh.adegan);
+      const stl = timeline(sh.adegan, TH.musik === 'tenang');
       if (stl.total > 180) console.log(`! Shorts ${i + 1} berdurasi ${fmt(stl.total)}; batas Shorts 3 menit, kurangi adegannya.`);
       await render(stl, H, W, path.join(OUT, `${ep.id}-shorts-${i + 1}${DRAFT ? '-draft' : ''}.mp4`), `Shorts ${i + 1}`);
     }
