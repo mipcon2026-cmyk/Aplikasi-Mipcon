@@ -59,7 +59,7 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
 4. **Thumbnail** (desain terang otomatis: latar kuning, teks hitam, baris ber-`warna` jadi merah): array **2 varian**
    untuk uji A/B. **Total ≤ 6 kata dalam 2 baris**, harus ada **angka** (Rp/%, tahun), baris 2 = kejutan/pertanyaan
    (beri `warna`), `sorot` ≤ 3 kata, 1 emoji besar. Jangan mengulang judul persis.
-5. **Shorts**: 3 per episode, masing-masing 30–60 detik, tiap entri `shorts` punya `"judul"` (≤ 60 karakter, diakhiri `#shorts`). Setiap Shorts diawali adegan `hook` khusus dengan
+5. **Shorts**: 3 per episode, **target 25–35 detik** (maks 40 dtk; sudah termasuk layar penutup 3 dtk otomatis). Data FB/IG minggu 1: rata-rata ditonton hanya 7–12 dtk, Shorts terpendek (0:33) retensinya terbaik. Pakai 1 adegan isi saja (bukan 2) dan baris narasi pendek, tiap entri `shorts` punya `"judul"` (≤ 60 karakter, diakhiri `#shorts`). Setiap Shorts diawali adegan `hook` khusus dengan
    `"hanya_shorts": true` (1 kalimat tanya ≤ 12 kata, tidak tampil di video panjang), lalu 1–2 adegan isi.
    **Pola terbukti (data k001):** Shorts "Rp1 Juta per Bulan, 10 Tahun Jadi Berapa?" (pertanyaan → angka mengejutkan
    terjawab di akhir) ditonton 10× lebih banyak dari Shorts lain. Setiap Shorts wajib: pertanyaan berisi angka di
