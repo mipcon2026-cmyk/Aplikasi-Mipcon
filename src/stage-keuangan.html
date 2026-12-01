@@ -355,15 +355,21 @@ function draw(t, mode) {
 }
 
 function thumb() {
-  const th = TL.thumbnail, c = col(th.warna);
-  const g = ctx.createRadialGradient(W * 0.78, H * 0.5, 0, W * 0.78, H * 0.5, W * 0.5);
-  g.addColorStop(0, c + '66'); g.addColorStop(1, c + '00'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  // Desain terang & kontras (CTR): latar kuning, teks hitam besar, kata kunci merah, emoji besar.
+  const th = TL.thumbnail;
+  const g = ctx.createLinearGradient(0, 0, W, H);
+  g.addColorStop(0, '#FFE14D'); g.addColorStop(1, '#FFC300');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = 'rgba(255,255,255,0.35)'; // lingkaran sorot di belakang emoji
+  ctx.beginPath(); ctx.arc(W * 0.8, H * 0.47, H * 0.36, 0, 7); ctx.fill();
+  ctx.fillStyle = '#111827'; ctx.fillRect(0, H - 22 * U, W, 22 * U); // garis bawah tegas
+  const n = th.baris.length, size = n > 2 ? 135 : 165;
   th.baris.forEach((b, i) => {
     const o = typeof b === 'string' ? { teks: b } : b;
-    text(o.teks, 70 * U, H * 0.22 + i * 190 * U, 170 * U, o.warna ? col(o.warna) : '#ffffff', { align: 'left', w: 900, maxW: W * 0.6 });
+    text(o.teks.toUpperCase(), 60 * U, H * (n > 2 ? 0.2 : 0.27) + i * size * 1.12 * U, size * U, o.warna ? '#D90429' : '#111827', { align: 'left', w: 900, maxW: W * 0.56 });
   });
-  if (th.sorot) { ctx.save(); ctx.translate(W * 0.77, H * 0.78); ctx.rotate(-0.06); pill(th.sorot, 0, 0, 64 * U, c); ctx.restore(); }
-  (th.emojis || []).forEach((e, i) => emoji(e, W * (0.78 + (i - (th.emojis.length - 1) / 2) * 0.13), H * 0.42 + (i % 2) * 40 * U, 260 * U));
+  if (th.sorot) { ctx.save(); ctx.translate(60 * U, H * 0.82); ctx.rotate(-0.03); pill(th.sorot.toUpperCase(), 0, 0, 58 * U, '#111827', '#FFE14D', 'left'); ctx.restore(); }
+  (th.emojis || []).slice(0, 2).forEach((e, i, a) => emoji(e, W * (0.8 + (i - (a.length - 1) / 2) * 0.12), H * 0.47 + (i % 2) * 40 * U, (a.length > 1 ? 230 : 300) * U));
 }
 </script>
 </body>

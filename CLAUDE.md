@@ -46,20 +46,29 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
 - Buka dengan `hook` yang menyentuh masalah penonton dalam 10 detik pertama.
 
 ## Aturan pertumbuhan channel (wajib di setiap episode)
-1. **30 detik pertama** (≤ 70 kata): adegan 0 = `hook` berisi masalah spesifik penonton + angka. Adegan 1 = janji
-   manfaat/daftar isi, plus satu "rasa penasaran" yang baru terjawab di akhir ("di akhir ada satu kesalahan yang…").
-   Tanpa salam pembuka/perkenalan channel. Jangan minta like/subscribe di awal.
+1. **Pembukaan cepat (data k002: 60% penonton pergi di menit pertama, yang lewat menit 1 menonton sampai habis):**
+   - Adegan 0 = `hook` ≤ 25 kata: masalah penonton + **angka mengejutkan tampil di 5 detik pertama** (di `items`).
+   - **TANPA daftar isi / "di video ini kita akan bahas…".** Paling banyak 1 kalimat (≤ 15 kata) berisi janji +
+     rasa penasaran ("di akhir ada satu kesalahan yang…"), boleh digabung ke baris terakhir hook.
+   - Isi pertama (simulasi/angka) **sudah dimulai sebelum detik ke-20**.
+   - Tanpa salam pembuka/perkenalan channel. Jangan minta like/subscribe di awal.
 2. **Retensi**: visual berganti paling lama tiap ±20 detik (adegan baru atau item baru muncul). Tiap 2–3 menit sisipkan
    `hook`/`angka` yang mengejutkan sebagai penyegar.
 3. **Judul** `youtube.judul`: ≤ 60 karakter, kata kunci yang dicari orang di depan, ada angka/situasi spesifik, wajib
    sesuai isi (tanpa clickbait palsu). Tambah `judul_alternatif`: 2 judul dengan sudut berbeda (penasaran vs manfaat).
-4. **Thumbnail**: `thumbnail` berupa array **2 varian** untuk uji A/B. Maks 2 baris × 4 kata, jangan mengulang judul
-   persis, 1 emoji besar, warna kontras (`red`/`gold` = masalah, `green` = solusi).
+4. **Thumbnail** (desain terang otomatis: latar kuning, teks hitam, baris ber-`warna` jadi merah): array **2 varian**
+   untuk uji A/B. **Total ≤ 6 kata dalam 2 baris**, harus ada **angka** (Rp/%, tahun), baris 2 = kejutan/pertanyaan
+   (beri `warna`), `sorot` ≤ 3 kata, 1 emoji besar. Jangan mengulang judul persis.
 5. **Shorts**: 3 per episode, masing-masing 30–60 detik, tiap entri `shorts` punya `"judul"` (≤ 60 karakter, diakhiri `#shorts`). Setiap Shorts diawali adegan `hook` khusus dengan
    `"hanya_shorts": true` (1 kalimat tanya ≤ 12 kata, tidak tampil di video panjang), lalu 1–2 adegan isi.
    **Pola terbukti (data k001):** Shorts "Rp1 Juta per Bulan, 10 Tahun Jadi Berapa?" (pertanyaan → angka mengejutkan
    terjawab di akhir) ditonton 10× lebih banyak dari Shorts lain. Setiap Shorts wajib: pertanyaan berisi angka di
    detik pertama, lalu adegan `angka`/`garis`/`rumus` yang menjawabnya dengan angka konkret. Jawaban di akhir, bukan di awal.
+   **Sudut judul Shorts (data 9 Shorts minggu 1):** pemenang = "bahaya?" / "kok bisa…?" / "jadi berapa (jangka panjang)?"
+   tentang uang pribadi (gaji, cicilan, tabungan, utang): "Telat Bayar Paylater Sekali, Bahaya?" 817 views,
+   "Rp1 Juta per Bulan, 10 Tahun Jadi Berapa?" 982, "Cicilan Paylater Kecil, Kok Gaji Habis?" 313.
+   Yang kalah = soal hitungan belanja "total bayarnya berapa?" (50–61 views). Hindari sudut "hitung total" biasa;
+   ubah jadi takut rugi / kok bisa / hasil mengejutkan.
 6. **Akhir video**: adegan `penutup` diberi `"jeda_akhir": 18` (ruang layar akhir/end screen). Baris terakhir mengajak
    menonton video berikutnya + subscribe, singkat.
    Kalimat penutup khas channel (wajib, paling akhir): **"Ingat, apa pun keputusan keuanganmu, hitung dulu."**
