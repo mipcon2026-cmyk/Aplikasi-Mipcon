@@ -25,98 +25,157 @@
       ]
     },
     {
-      "type": "poin",
-      "judul": "Bunga yang berbunga (ilustrasi 6%/tahun)",
+      "type": "batang",
+      "bab": "Bunga biasa vs bunga majemuk",
+      "judul": "Hasil per tahun dari Rp10 jt (6%/tahun)",
       "format": "rp",
       "warna": "blue",
-      "catatan_kecil": "Ilustrasi, bukan jaminan imbal hasil.",
+      "maks": 3500000,
+      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
       "items": [
         {
-          "ikon": "1️⃣",
-          "teks": "Tahun 1: Rp10 jt × 6%",
-          "nilai": 600000
+          "label": "Tahun ke-1",
+          "nilai": 600000,
+          "warna": "blue"
         },
         {
-          "ikon": "2️⃣",
-          "teks": "Tahun 2: Rp10,6 jt × 6%",
-          "nilai": 636000
+          "label": "Tahun ke-10",
+          "nilai": 1013687,
+          "warna": "blue"
         },
         {
-          "ikon": "3️⃣",
-          "teks": "Tahun 3: Rp11,24 jt × 6%",
-          "nilai": 674160,
+          "label": "Tahun ke-20",
+          "nilai": 1815360,
+          "warna": "green"
+        },
+        {
+          "label": "Tahun ke-30",
+          "nilai": 3251033,
           "warna": "green"
         }
       ],
       "baris": [
-        "Bayangin bola salju yang digelindingin dari atas bukit. Awalnya kecil, tapi tiap putaran nempel salju baru, jadi makin besar, dan makin besar lagi. Itu bunga majemuk: hasil investasimu ikut menghasilkan.",
+        "Bayangin bola salju yang digelindingin dari atas bukit. Awalnya kecil, tapi tiap putaran nempel salju baru, jadi makin besar. Itu bunga majemuk: hasil investasimu ikut menghasilkan.",
         {
-          "teks": "Contohnya, kamu punya sepuluh juta rupiah dengan imbal hasil ilustrasi enam persen setahun. Tahun pertama, hasilnya enam ratus ribu.",
+          "teks": "Contohnya, sepuluh juta rupiah dengan ilustrasi enam persen setahun. Di tahun pertama, hasilnya enam ratus ribu.",
           "muncul": 1
         },
         {
-          "teks": "Kalau hasil itu nggak diambil, tahun kedua yang berkembang bukan sepuluh juta lagi, tapi sepuluh koma enam juta. Hasilnya jadi enam ratus tiga puluh enam ribu.",
+          "teks": "Kalau hasilnya nggak diambil dan terus diputar, di tahun kesepuluh hasil setahunnya udah sekitar satu juta.",
           "muncul": 2
         },
         {
-          "teks": "Tahun ketiga, enam ratus tujuh puluh empat ribu. Naiknya pelan banget di awal. Makanya banyak orang nggak sabar dan berhenti. Padahal keajaibannya baru kelihatan setelah belasan sampai puluhan tahun.",
-          "muncul": 3
-        }
-      ],
-      "bab": "Bunga biasa vs bunga majemuk"
-    },
-    {
-      "type": "rumus",
-      "judul": "Rp10 juta, 30 tahun, 6%/tahun",
-      "warna": "green",
-      "catatan_kecil": "Ilustrasi, bukan jaminan. Belum memperhitungkan biaya, pajak, dan inflasi.",
-      "items": [
-        {
-          "teks": "Bunga biasa: Rp10 jt + (6% × 30 tahun)",
-          "hasil": "Rp28 jt"
-        },
-        {
-          "teks": "Bunga majemuk: Rp10 jt × 1,06³⁰",
-          "hasil": "Rp57,4 jt",
-          "warna": "green"
-        },
-        {
-          "teks": "Selisih",
-          "hasil": "+ Rp29,4 jt",
-          "warna": "gold"
-        }
-      ],
-      "baris": [
-        "Sekarang lihat bedanya dalam jangka panjang. Uang sepuluh juta rupiah, dibiarkan tiga puluh tahun, dengan ilustrasi enam persen setahun.",
-        {
-          "teks": "Kalau pakai bunga biasa, hasilnya cuma dihitung dari modal awal. Enam ratus ribu dikali tiga puluh tahun, delapan belas juta. Totalnya dua puluh delapan juta rupiah.",
-          "muncul": 1
-        },
-        {
-          "teks": "Kalau pakai bunga majemuk, hasilnya ikut berkembang tiap tahun. Totalnya jadi sekitar lima puluh tujuh koma empat juta rupiah.",
-          "muncul": 2
-        },
-        {
-          "teks": "Modalnya sama, waktunya sama, tapi selisihnya dua puluh sembilan koma empat juta. Lebih dari dua kali modal awalmu, cuma karena hasilnya nggak diambil.",
+          "teks": "Tahun kedua puluh, sekitar satu koma delapan juta.",
           "muncul": 3
         },
-        "Dan ingat, ini cuma dari sepuluh juta sekali setor, tanpa tambahan apa pun. Bayangin kalau kamu nambah setoran tiap bulan. Itu yang akan kita lihat sebentar lagi."
+        {
+          "teks": "Dan di tahun ketiga puluh, sekitar tiga koma dua juta, cuma dalam setahun itu aja. Padahal modalnya nggak nambah sepeser pun. Lihat batangnya, makin lama makin tinggi. Makanya banyak orang nyerah di awal, padahal keajaibannya baru kelihatan belakangan.",
+          "muncul": 4
+        }
       ]
     },
     {
-      "type": "angka",
-      "label": "Aturan 72: 72 ÷ 6% = uang jadi 2× dalam",
-      "nilai": "± 12 tahun",
-      "warna": "gold",
-      "catatan": "Cara cepat menghitung kapan uang berlipat dua",
-      "catatan_kecil": "Perkiraan kasar untuk imbal hasil tetap. Ilustrasi, bukan jaminan.",
-      "baris": [
-        "Ada cara cepat buat ngitung kekuatan bunga majemuk, namanya aturan tujuh puluh dua. Bagi angka tujuh puluh dua dengan persentase imbal hasil per tahun.",
+      "type": "garis",
+      "judul": "Rp10 juta: bunga biasa vs majemuk",
+      "format": "jt",
+      "maks": 60000000,
+      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan. Belum memperhitungkan biaya, pajak, dan inflasi.",
+      "x": [
+        "0",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30 thn"
+      ],
+      "items": [
         {
-          "teks": "Tujuh puluh dua dibagi enam, hasilnya dua belas. Artinya, dengan enam persen setahun, uangmu kira-kira jadi dua kali lipat dalam dua belas tahun. Dua puluh empat tahun, empat kali lipat. Tiga puluh enam tahun, delapan kali lipat. Dan di sinilah umur mulai jadi penting banget.",
+          "label": "Bunga biasa",
+          "warna": "blue",
+          "data": [
+            10000000,
+            13000000,
+            16000000,
+            19000000,
+            22000000,
+            25000000,
+            28000000
+          ]
+        },
+        {
+          "label": "Bunga majemuk",
+          "warna": "green",
+          "data": [
+            10000000,
+            13400000,
+            17900000,
+            24000000,
+            32100000,
+            42900000,
+            57400000
+          ]
+        }
+      ],
+      "baris": [
+        "Sekarang lihat dalam bentuk grafik. Sepuluh juta rupiah, dibiarkan tiga puluh tahun, ilustrasi enam persen setahun.",
+        {
+          "teks": "Garis biru itu bunga biasa. Hasilnya cuma dihitung dari modal awal, jadi naiknya lurus. Di tahun ketiga puluh, totalnya dua puluh delapan juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau itu bunga majemuk. Awalnya nempel sama garis biru, tapi lama-lama melengkung ke atas. Di tahun ketiga puluh, sekitar lima puluh tujuh koma empat juta.",
           "muncul": 2
         },
-        "Jadi yang bikin beda besar bukan cuma persentasenya, tapi berapa kali uangmu sempat berlipat. Dan itu ditentukan oleh satu hal: kapan kamu mulai."
+        "Modal sama, waktu sama, tapi jaraknya dua puluh sembilan juta lebih. Lihat ujung kanannya: makin lama, celahnya makin lebar. Dan ini cuma dari sepuluh juta sekali setor. Bayangin kalau ditambah setoran tiap bulan."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Aturan 72: 72 ÷ 6% ≈ 12 tahun berlipat 2×",
+      "format": "jt",
+      "warna": "gold",
+      "maks": 80000000,
+      "catatan_kecil": "Perkiraan kasar, ilustrasi 6%/tahun. Bukan jaminan.",
+      "items": [
+        {
+          "label": "Sekarang",
+          "nilai": 10000000,
+          "warna": "blue"
+        },
+        {
+          "label": "12 tahun",
+          "nilai": 20000000,
+          "warna": "blue"
+        },
+        {
+          "label": "24 tahun",
+          "nilai": 40000000,
+          "warna": "green"
+        },
+        {
+          "label": "36 tahun",
+          "nilai": 80000000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Ada cara cepat buat ngitung kekuatannya, namanya aturan tujuh puluh dua. Tujuh puluh dua dibagi enam persen, hasilnya dua belas. Artinya, uangmu kira-kira berlipat dua tiap dua belas tahun. Sepuluh juta hari ini,",
+          "muncul": 1
+        },
+        {
+          "teks": "dua belas tahun lagi jadi sekitar dua puluh juta,",
+          "muncul": 2
+        },
+        {
+          "teks": "dua puluh empat tahun lagi empat puluh juta,",
+          "muncul": 3
+        },
+        {
+          "teks": "dan tiga puluh enam tahun lagi sekitar delapan puluh juta. Tiap dua belas tahun, batangnya dua kali lebih tinggi. Jadi yang bikin beda besar adalah berapa kali uangmu sempat berlipat, dan itu ditentukan oleh kapan kamu mulai.",
+          "muncul": 4
+        }
       ]
     },
     {
@@ -236,66 +295,77 @@
       ]
     },
     {
-      "type": "angka",
-      "label": "Saldo Andi di umur 55",
-      "nilai": 623800000,
-      "format": "rp",
+      "type": "donut",
+      "judul": "Saldo Andi di umur 55",
+      "tengah": "Rp623,8 jt",
       "warna": "green",
-      "catatan": "Dari total setoran Rp198 juta",
-      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan. Belum dikurangi inflasi.",
-      "baris": [
-        "Jadi, berapa saldo Andi di umur lima puluh lima? Ingat, dia nggak setor jutaan. Cuma lima ratus ribu sebulan, kira-kira seharga dua kali nongkrong di kafe tiap minggu. Tapi dia setor terus, tanpa putus, selama tiga puluh tiga tahun.",
-        {
-          "teks": "saldonya sekitar enam ratus dua puluh tiga koma delapan juta rupiah. Padahal uang yang dia setor sendiri cuma seratus sembilan puluh delapan juta. Sisanya, lebih dari empat ratus juta, adalah hasil dari bunga majemuk.",
-          "muncul": 2
-        },
-        "Tentu, di dunia nyata imbal hasil naik turun tiap tahun, dan nilai uang juga tergerus inflasi. Tapi polanya tetap sama: makin lama uangnya bekerja, makin besar efek bola saljunya."
-      ]
-    },
-    {
-      "type": "rumus",
-      "judul": "Andi vs Budi di umur 55",
-      "warna": "gold",
       "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
       "items": [
         {
-          "teks": "Saldo Andi (setor Rp198 jt)",
-          "hasil": "Rp623,8 jt",
-          "warna": "green"
+          "label": "Uang yang disetor sendiri",
+          "nilai": 198000000,
+          "warna": "blue",
+          "sub": "Rp198 jt"
         },
         {
-          "teks": "Saldo Budi (setor Rp138 jt)",
-          "hasil": "Rp297,6 jt",
+          "label": "Hasil bunga majemuk",
+          "nilai": 425800000,
+          "warna": "green",
+          "sub": "Rp425,8 jt"
+        }
+      ],
+      "baris": [
+        "Jadi, berapa saldo Andi di umur lima puluh lima? Totalnya sekitar enam ratus dua puluh tiga koma delapan juta rupiah. Tapi coba lihat isinya.",
+        "Bagian biru itu uang yang dia setor sendiri, lima ratus ribu sebulan selama tiga puluh tiga tahun. Totalnya seratus sembilan puluh delapan juta.",
+        "Bagian hijau, yang jauh lebih besar, sekitar empat ratus dua puluh lima juta, itu hasil bunga majemuk. Lebih dari dua pertiga saldonya bukan dari kantong Andi, tapi dari waktu yang bekerja untuknya. Tentu di dunia nyata imbal hasil naik turun dan ada inflasi, tapi polanya tetap sama."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Disetor vs saldo di umur 55",
+      "format": "jt",
+      "warna": "gold",
+      "maks": 650000000,
+      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
+      "items": [
+        {
+          "label": "Andi disetor",
+          "nilai": 198000000,
           "warna": "blue"
         },
         {
-          "teks": "Selisih setoran: cuma Rp60 jt",
-          "hasil": "Rp60 jt"
+          "label": "Andi saldo",
+          "nilai": 623800000,
+          "warna": "green"
         },
         {
-          "teks": "Selisih hasil akhir",
-          "hasil": "Rp326,2 jt",
+          "label": "Budi disetor",
+          "nilai": 138000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Budi saldo",
+          "nilai": 297600000,
           "warna": "gold"
         }
       ],
       "baris": [
         {
-          "teks": "Saldo Andi, enam ratus dua puluh tiga koma delapan juta.",
+          "teks": "Sekarang jejerin Andi dan Budi. Andi setor seratus sembilan puluh delapan juta,",
           "muncul": 1
         },
         {
-          "teks": "Saldo Budi, dua ratus sembilan puluh tujuh koma enam juta. Kurang dari setengahnya Andi.",
+          "teks": "saldonya enam ratus dua puluh tiga koma delapan juta. Batangnya lebih dari tiga kali lipat.",
           "muncul": 2
         },
         {
-          "teks": "Padahal, beda setorannya cuma enam puluh juta rupiah.",
+          "teks": "Budi setor seratus tiga puluh delapan juta. Batangnya nggak beda jauh dari Andi, cuma kurang enam puluh juta.",
           "muncul": 3
         },
         {
-          "teks": "Tapi beda hasil akhirnya tiga ratus dua puluh enam juta. Sepuluh tahun lebih awal itu nilainya lebih dari lima kali lipat uang yang disetor selama sepuluh tahun itu.",
+          "teks": "Tapi saldonya cuma dua ratus sembilan puluh tujuh koma enam juta. Kurang dari setengah batang hijau Andi. Beda setoran enam puluh juta, beda hasil tiga ratus dua puluh enam juta. Jadi kalau ditanya kapan waktu terbaik mulai investasi? Sepuluh tahun lalu. Waktu terbaik kedua? Hari ini.",
           "muncul": 4
-        },
-        "Jadi kalau ditanya, kapan waktu terbaik mulai investasi? Jawabannya sepuluh tahun lalu. Waktu terbaik kedua? Hari ini."
+        }
       ]
     },
     {
@@ -310,21 +380,34 @@
       ]
     },
     {
-      "type": "angka",
-      "label": "Agar Budi menyamai Andi, setoran per bulan",
-      "nilai": 1048000,
+      "type": "batang",
+      "judul": "Setoran/bulan agar saldo umur 55 = Rp623,8 jt",
       "format": "rp",
       "warna": "blue",
-      "catatan": "Lebih dari 2× setoran Andi, karena waktunya lebih pendek",
-      "catatan_kecil": "Ilustrasi 6%/tahun selama 23 tahun, bukan jaminan.",
-      "baris": [
-        "Nggak ada kata terlambat, tapi ada harganya. Kalau Budi mau punya saldo yang sama dengan Andi di umur lima puluh lima, dengan waktu dua puluh tiga tahun,",
+      "maks": 1200000,
+      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
+      "items": [
         {
-          "teks": "dia harus setor sekitar satu juta empat puluh delapan ribu rupiah sebulan. Lebih dari dua kali lipat setoran Andi. Waktu yang hilang harus dibayar dengan setoran yang lebih besar.",
+          "label": "Mulai umur 22",
+          "nilai": 500000,
+          "warna": "green"
+        },
+        {
+          "label": "Mulai umur 32",
+          "nilai": 1048000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Nggak ada kata terlambat, tapi ada harganya. Andi, yang mulai umur dua puluh dua, cukup setor lima ratus ribu sebulan buat punya enam ratus dua puluh tiga juta di umur lima puluh lima.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau Budi mau saldo yang sama, karena waktunya tinggal dua puluh tiga tahun, dia harus setor sekitar satu juta empat puluh delapan ribu sebulan. Batangnya lebih dari dua kali lipat. Waktu yang hilang harus dibayar pakai setoran yang lebih besar.",
           "muncul": 2
         },
-        "Jadi kalau kamu baru mulai sekarang, nggak usah nyesel. Hari ini tetap lebih baik daripada lima tahun lagi.",
-        "Satu trik lagi buat yang mulai telat: perpanjang waktunya. Kalau kamu masih bisa terus investasi sampai umur enam puluh, lima tahun tambahan itu bisa bikin hasil akhirnya naik cukup jauh."
+        "Jadi kalau kamu baru mulai sekarang, nggak usah nyesel. Hari ini tetap lebih murah daripada lima tahun lagi. Satu trik lagi: kalau masih bisa terus investasi sampai umur enam puluh, lima tahun tambahan itu bisa bikin hasil akhirnya naik cukup jauh."
       ]
     },
     {
@@ -388,65 +471,114 @@
       ]
     },
     {
-      "type": "angka",
-      "label": "Utang Rp5 juta, bunga 2%/bulan, dibiarkan 2 tahun",
-      "nilai": 8040000,
-      "format": "rp",
-      "warna": "red",
-      "catatan": "Bunga ikut dikenai bunga, tiap bulan",
+      "type": "garis",
+      "judul": "Tagihan Rp5 juta, bunga 2%/bulan, tidak dibayar",
+      "format": "jt",
+      "maks": 10000000,
       "catatan_kecil": "Ilustrasi sederhana. Ketentuan bunga dan denda berbeda tiap penyedia.",
-      "baris": [
-        "Kalau di investasi bunga majemuk itu teman, di utang dia musuh. Misalnya kamu punya tagihan lima juta rupiah dengan bunga ilustrasi dua persen per bulan, dan kamu cuma bayar minimum atau malah nggak bayar.",
+      "x": [
+        "0",
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21",
+        "24 bln"
+      ],
+      "items": [
         {
-          "teks": "Bunga yang nggak dibayar ikut dikenai bunga lagi. Dalam dua tahun, tagihannya bisa jadi sekitar delapan juta empat puluh ribu rupiah. Bola saljunya sama, tapi menggelinding ke arah yang salah. Makanya, lunasi utang konsumtif dulu sebelum fokus investasi.",
-          "muncul": 2
-        },
-        "Prinsipnya simpel: jangan biarkan bola salju utang menggelinding, sementara bola salju investasimu baru mulai. Hentikan dulu yang merugikan, baru kembangkan yang menguntungkan."
+          "label": "Tagihan",
+          "warna": "red",
+          "data": [
+            5000000,
+            5310000,
+            5630000,
+            5980000,
+            6340000,
+            6730000,
+            7140000,
+            7580000,
+            8040000
+          ]
+        }
+      ],
+      "baris": [
+        "Kalau di investasi bunga majemuk itu teman, di utang dia musuh. Misalnya kamu punya tagihan lima juta rupiah dengan bunga ilustrasi dua persen per bulan, dan kamu nggak bayar.",
+        "Lihat garis merahnya. Bunga yang nggak dibayar ikut dikenai bunga lagi, jadi garisnya juga melengkung ke atas, persis kayak investasi tadi, tapi arahnya merugikan kamu. Dalam dua tahun, tagihannya jadi sekitar delapan juta empat puluh ribu rupiah.",
+        "Prinsipnya simpel: jangan biarkan bola salju utang menggelinding, sementara bola salju investasimu baru mulai. Lunasi dulu utang konsumtif, baru kembangkan investasi."
       ]
     },
     {
-      "type": "rumus",
+      "type": "garis",
       "bab": "Setor 10 tahun, lalu berhenti",
-      "judul": "Citra: setor 10 tahun, lalu berhenti",
-      "warna": "gold",
-      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
+      "judul": "Setor 10 tahun lalu stop vs setor 23 tahun",
+      "format": "jt",
+      "maks": 350000000,
+      "catatan_kecil": "Ilustrasi 6%/tahun, Rp500 rb/bulan. Bukan jaminan.",
+      "x": [
+        "22",
+        "25",
+        "28",
+        "31",
+        "34",
+        "37",
+        "40",
+        "43",
+        "46",
+        "49",
+        "52",
+        "55"
+      ],
       "items": [
         {
-          "teks": "Citra setor umur 22–32, Rp500 rb/bulan",
-          "hasil": "Rp60 jt"
+          "label": "Citra: setor 22–32 lalu STOP (Rp60 jt)",
+          "warna": "green",
+          "data": [
+            0,
+            19800000,
+            43400000,
+            71700000,
+            92800000,
+            111100000,
+            132900000,
+            159100000,
+            190400000,
+            227800000,
+            272600000,
+            326200000
+          ]
         },
         {
-          "teks": "Berhenti setor, dibiarkan sampai umur 55",
-          "hasil": "23 tahun"
-        },
-        {
-          "teks": "Budi: setor umur 32–55 (Rp138 jt)",
-          "hasil": "Rp297,6 jt",
-          "warna": "blue"
-        },
-        {
-          "teks": "Citra di umur 55",
-          "hasil": "Rp326,2 jt",
-          "warna": "green"
+          "label": "Budi: setor 32–55 (Rp138 jt)",
+          "warna": "blue",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            12800000,
+            35100000,
+            61700000,
+            93600000,
+            131800000,
+            177500000,
+            232200000,
+            297600000
+          ]
         }
       ],
       "baris": [
         {
-          "teks": "Nah, ini cerita yang dijanjikan di awal. Ada orang ketiga, namanya Citra. Dia juga setor lima ratus ribu sebulan, mulai umur dua puluh dua. Tapi cuma sepuluh tahun, sampai umur tiga puluh dua. Total setorannya enam puluh juta.",
+          "teks": "Nah, ini cerita yang dijanjikan di awal. Ada orang ketiga, Citra. Garis hijau. Dia setor lima ratus ribu sebulan mulai umur dua puluh dua, tapi cuma sepuluh tahun. Di umur tiga puluh dua dia berhenti setor sama sekali. Total setorannya enam puluh juta. Lihat, garisnya tetap naik sendiri.",
           "muncul": 1
         },
         {
-          "teks": "Setelah itu dia berhenti setor sama sekali. Uangnya dibiarkan berkembang sampai umur lima puluh lima.",
+          "teks": "Garis biru itu Budi. Dia baru mulai di umur tiga puluh dua, tepat saat Citra berhenti, dan setor terus selama dua puluh tiga tahun. Total setorannya seratus tiga puluh delapan juta.",
           "muncul": 2
         },
-        {
-          "teks": "Bandingkan dengan Budi, yang justru mulai setor di umur tiga puluh dua dan terus setor dua puluh tiga tahun. Total setoran Budi seratus tiga puluh delapan juta, saldonya dua ratus sembilan puluh tujuh koma enam juta.",
-          "muncul": 3
-        },
-        {
-          "teks": "Dan saldo Citra di umur lima puluh lima? Sekitar tiga ratus dua puluh enam koma dua juta. Lebih besar dari Budi, padahal setorannya kurang dari setengahnya. Itulah kekuatan waktu.",
-          "muncul": 4
-        }
+        "Perhatikan, garis biru terus mengejar, tapi sampai umur lima puluh lima nggak pernah berhasil nyusul. Citra berakhir di sekitar tiga ratus dua puluh enam juta, Budi dua ratus sembilan puluh tujuh juta. Setor kurang dari setengahnya, tapi hasilnya lebih besar. Itulah kekuatan waktu."
       ]
     },
     {
@@ -508,20 +640,74 @@
       ]
     },
     {
-      "type": "angka",
+      "type": "garis",
       "hanya_shorts": true,
-      "label": "Rp500 rb/bulan, umur 22–55",
-      "nilai": 623800000,
-      "format": "rp",
-      "warna": "green",
-      "catatan": "Padahal total setorannya cuma Rp198 juta",
+      "judul": "Rp500 rb/bulan mulai umur 22",
+      "format": "jt",
+      "maks": 650000000,
       "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
-      "baris": [
-        "Setor lima ratus ribu tiap bulan, tanpa putus, dari umur dua puluh dua sampai lima puluh lima. Dengan ilustrasi imbal hasil enam persen setahun,",
+      "x": [
+        "22",
+        "25",
+        "28",
+        "31",
+        "34",
+        "37",
+        "40",
+        "43",
+        "46",
+        "49",
+        "52",
+        "55"
+      ],
+      "items": [
         {
-          "teks": "saldonya sekitar enam ratus dua puluh tiga juta rupiah. Padahal uang yang kamu setor cuma seratus sembilan puluh delapan juta. Sisanya hasil bunga majemuk.",
-          "muncul": 2
+          "label": "Uang yang disetor",
+          "warna": "blue",
+          "data": [
+            0,
+            18000000,
+            36000000,
+            54000000,
+            72000000,
+            90000000,
+            108000000,
+            126000000,
+            144000000,
+            162000000,
+            180000000,
+            198000000
+          ]
+        },
+        {
+          "label": "Saldo investasi",
+          "warna": "green",
+          "data": [
+            0,
+            19800000,
+            43400000,
+            71700000,
+            105600000,
+            146100000,
+            194600000,
+            252700000,
+            322200000,
+            405300000,
+            504800000,
+            623800000
+          ]
         }
+      ],
+      "baris": [
+        {
+          "teks": "Garis biru: uang yang kamu setor. Lima ratus ribu sebulan, naiknya lurus, sampai seratus sembilan puluh delapan juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau: saldo investasimu. Awalnya nempel, lalu melengkung ke atas. Di umur lima puluh lima, sekitar enam ratus dua puluh tiga juta.",
+          "muncul": 2
+        },
+        "Jarak antara dua garis itu, lebih dari empat ratus juta, adalah hasil bunga majemuk."
       ]
     },
     {
@@ -636,41 +822,70 @@
       ]
     },
     {
-      "type": "rumus",
+      "type": "garis",
       "hanya_shorts": true,
-      "judul": "Mulai umur 22 vs 32, setor Rp500 rb/bulan",
-      "warna": "red",
-      "catatan_kecil": "Ilustrasi 6%/tahun sampai umur 55. Bukan jaminan.",
+      "judul": "Rp500 rb/bulan sampai umur 55",
+      "format": "jt",
+      "maks": 650000000,
+      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
+      "x": [
+        "22",
+        "25",
+        "28",
+        "31",
+        "34",
+        "37",
+        "40",
+        "43",
+        "46",
+        "49",
+        "52",
+        "55"
+      ],
       "items": [
         {
-          "teks": "Mulai umur 22",
-          "hasil": "Rp623,8 jt",
-          "warna": "green"
+          "label": "Mulai umur 22",
+          "warna": "green",
+          "data": [
+            0,
+            19800000,
+            43400000,
+            71700000,
+            105600000,
+            146100000,
+            194600000,
+            252700000,
+            322200000,
+            405300000,
+            504800000,
+            623800000
+          ]
         },
         {
-          "teks": "Mulai umur 32",
-          "hasil": "Rp297,6 jt",
-          "warna": "blue"
-        },
-        {
-          "teks": "Selisih",
-          "hasil": "Rp326,2 jt",
-          "warna": "red"
+          "label": "Mulai umur 32",
+          "warna": "red",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            12800000,
+            35100000,
+            61700000,
+            93600000,
+            131800000,
+            177500000,
+            232200000,
+            297600000
+          ]
         }
       ],
       "baris": [
         {
-          "teks": "Dua orang setor lima ratus ribu sebulan sampai umur lima puluh lima. Yang mulai umur dua puluh dua, saldonya sekitar enam ratus dua puluh tiga juta.",
-          "muncul": 1
-        },
-        {
-          "teks": "Yang mulai umur tiga puluh dua, cuma dua ratus sembilan puluh tujuh juta.",
+          "teks": "Garis hijau mulai investasi umur dua puluh dua. Garis merah mulai umur tiga puluh dua. Setorannya sama.",
           "muncul": 2
         },
-        {
-          "teks": "Telat sepuluh tahun, selisihnya tiga ratus dua puluh enam juta rupiah.",
-          "muncul": 3
-        }
+        "Di umur lima puluh lima, hijau sekitar enam ratus dua puluh tiga juta, merah cuma dua ratus sembilan puluh tujuh juta. Telat sepuluh tahun, selisihnya tiga ratus dua puluh enam juta."
       ]
     }
   ],
