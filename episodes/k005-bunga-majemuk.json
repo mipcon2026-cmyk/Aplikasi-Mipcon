@@ -530,47 +530,90 @@
       "warna": "gold",
       "ikon": "⏳",
       "items": [
-        "Setor cuma 10 tahun,",
+        "Setor Rp60 juta",
+        "vs setor Rp138 juta,",
         {
-          "teks": "kok bisa lebih kaya?",
+          "teks": "kok yang sedikit menang?",
           "warna": "gold"
         }
       ],
       "baris": [
         {
-          "teks": "Setor sepuluh tahun, kok bisa ngalahin yang setor dua puluh tiga tahun?",
-          "muncul": 2
+          "teks": "Setor enam puluh juta ngalahin seratus tiga puluh delapan juta. Kok bisa?",
+          "muncul": 3
         }
       ]
     },
     {
-      "type": "rumus",
+      "type": "garis",
       "hanya_shorts": true,
-      "judul": "Citra vs Budi di umur 55",
-      "warna": "gold",
-      "catatan_kecil": "Ilustrasi 6%/tahun, Rp500 rb/bulan. Bukan jaminan.",
+      "judul": "Rp500 rb/bulan · saldo menurut umur",
+      "format": "jt",
+      "maks": 350000000,
+      "x": [
+        "22",
+        "25",
+        "28",
+        "31",
+        "34",
+        "37",
+        "40",
+        "43",
+        "46",
+        "49",
+        "52",
+        "55"
+      ],
+      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
       "items": [
         {
-          "teks": "Citra: setor umur 22–32 (Rp60 jt), lalu berhenti",
-          "hasil": "Rp326,2 jt",
-          "warna": "green"
+          "label": "Setor 10 thn lalu STOP (Rp60 jt)",
+          "warna": "green",
+          "data": [
+            0,
+            19800000,
+            43400000,
+            71700000,
+            92800000,
+            111100000,
+            132900000,
+            159100000,
+            190400000,
+            227800000,
+            272600000,
+            326200000
+          ]
         },
         {
-          "teks": "Budi: setor umur 32–55 (Rp138 jt)",
-          "hasil": "Rp297,6 jt",
-          "warna": "blue"
+          "label": "Setor 23 thn (Rp138 jt)",
+          "warna": "blue",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            12800000,
+            35100000,
+            61700000,
+            93600000,
+            131800000,
+            177500000,
+            232200000,
+            297600000
+          ]
         }
       ],
       "baris": [
-        "Citra dan Budi sama-sama setor lima ratus ribu sebulan.",
         {
-          "teks": "Citra mulai umur dua puluh dua, setor sepuluh tahun, lalu berhenti. Saldonya di umur lima puluh lima sekitar tiga ratus dua puluh enam juta.",
+          "teks": "Sama-sama lima ratus ribu sebulan. Garis hijau mulai umur dua puluh dua, setor sepuluh tahun, lalu berhenti.",
           "muncul": 1
         },
         {
-          "teks": "Budi baru mulai umur tiga puluh dua, setor dua puluh tiga tahun. Saldonya cuma dua ratus sembilan puluh tujuh juta. Waktu menang.",
+          "teks": "Garis biru mulai umur tiga puluh dua, setor dua puluh tiga tahun.",
           "muncul": 2
-        }
+        },
+        "Di umur lima puluh lima, yang setor enam puluh juta punya tiga ratus dua puluh enam juta. Yang setor seratus tiga puluh delapan juta, cuma dua ratus sembilan puluh tujuh juta.",
+        "Rahasianya bukan besar setoran, tapi kapan kamu mulai."
       ]
     },
     {
@@ -644,7 +687,7 @@
         18,
         19
       ],
-      "judul": "Setor Cuma 10 Tahun, Kok Bisa Lebih Kaya? #shorts"
+      "judul": "Setor Rp60 Juta Kalahkan Rp138 Juta, Kok Bisa? #shorts"
     },
     {
       "adegan": [

@@ -1,5 +1,5 @@
 NASKAH REKAMAN — Bunga Majemuk: Kenapa Mulai Umur 20-an Penting
-Total 68 baris. Bacalah dengan santai, yakin, dan jelas — seperti menjelaskan ke teman sambil ngopi. Tempo sedang, jangan terburu-buru.
+Total 69 baris. Bacalah dengan santai, yakin, dan jelas — seperti menjelaskan ke teman sambil ngopi. Tempo sedang, jangan terburu-buru.
 
 CARA 1 (paling mudah): rekam semuanya dalam SATU file, beri jeda ±2 detik di antara setiap baris.
    Simpan sebagai: rekaman/k005.m4a
@@ -66,11 +66,12 @@ CARA 2: rekam per baris, simpan dengan nomor barisnya.
 [058] Lima ratus ribu sebulan sejak umur dua puluh dua, jadi berapa?
 [059] Setor lima ratus ribu tiap bulan, tanpa putus, dari umur dua puluh dua sampai lima puluh lima. Dengan ilustrasi imbal hasil enam persen setahun,
 [060] saldonya sekitar enam ratus dua puluh tiga juta rupiah. Padahal uang yang kamu setor cuma seratus sembilan puluh delapan juta. Sisanya hasil bunga majemuk.
-[061] Setor sepuluh tahun, kok bisa ngalahin yang setor dua puluh tiga tahun?
-[062] Citra dan Budi sama-sama setor lima ratus ribu sebulan.
-[063] Citra mulai umur dua puluh dua, setor sepuluh tahun, lalu berhenti. Saldonya di umur lima puluh lima sekitar tiga ratus dua puluh enam juta.
-[064] Budi baru mulai umur tiga puluh dua, setor dua puluh tiga tahun. Saldonya cuma dua ratus sembilan puluh tujuh juta. Waktu menang.
-[065] Telat mulai investasi sepuluh tahun, ruginya berapa?
-[066] Dua orang setor lima ratus ribu sebulan sampai umur lima puluh lima. Yang mulai umur dua puluh dua, saldonya sekitar enam ratus dua puluh tiga juta.
-[067] Yang mulai umur tiga puluh dua, cuma dua ratus sembilan puluh tujuh juta.
-[068] Telat sepuluh tahun, selisihnya tiga ratus dua puluh enam juta rupiah.
+[061] Setor enam puluh juta ngalahin seratus tiga puluh delapan juta. Kok bisa?
+[062] Sama-sama lima ratus ribu sebulan. Garis hijau mulai umur dua puluh dua, setor sepuluh tahun, lalu berhenti.
+[063] Garis biru mulai umur tiga puluh dua, setor dua puluh tiga tahun.
+[064] Di umur lima puluh lima, yang setor enam puluh juta punya tiga ratus dua puluh enam juta. Yang setor seratus tiga puluh delapan juta, cuma dua ratus sembilan puluh tujuh juta.
+[065] Rahasianya bukan besar setoran, tapi kapan kamu mulai.
+[066] Telat mulai investasi sepuluh tahun, ruginya berapa?
+[067] Dua orang setor lima ratus ribu sebulan sampai umur lima puluh lima. Yang mulai umur dua puluh dua, saldonya sekitar enam ratus dua puluh tiga juta.
+[068] Yang mulai umur tiga puluh dua, cuma dua ratus sembilan puluh tujuh juta.
+[069] Telat sepuluh tahun, selisihnya tiga ratus dua puluh enam juta rupiah.
