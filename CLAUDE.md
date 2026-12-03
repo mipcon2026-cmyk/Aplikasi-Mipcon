@@ -52,14 +52,19 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
      rasa penasaran ("di akhir ada satu kesalahan yang…"), boleh digabung ke baris terakhir hook.
    - Isi pertama (simulasi/angka) **sudah dimulai sebelum detik ke-20**.
    - Tanpa salam pembuka/perkenalan channel. Jangan minta like/subscribe di awal.
-2. **Retensi**: visual berganti paling lama tiap ±20 detik (adegan baru atau item baru muncul). Tiap 2–3 menit sisipkan
+2. **Visual dulu, bukan hafalan angka (permintaan pemilik, k005):** setiap perbandingan/pertumbuhan angka WAJIB
+   jadi grafik: pertumbuhan waktu → `garis` (mis. disetor vs saldo, mulai 22 vs 32, utang membengkak); perbandingan
+   2–6 nilai → `batang`; komposisi (uang sendiri vs hasil bunga) → `donut`. `rumus`/`angka` hanya untuk 1 hitungan
+   sederhana. Narasi menunjuk ke visual ("garis hijau…", "batangnya dua kali lebih tinggi"). Shorts juga: adegan
+   jawaban sebaiknya `garis`/`batang` dengan 2 seri/kontras jelas.
+3. **Retensi**: visual berganti paling lama tiap ±20 detik (adegan baru atau item baru muncul). Tiap 2–3 menit sisipkan
    `hook`/`angka` yang mengejutkan sebagai penyegar.
-3. **Judul** `youtube.judul`: ≤ 60 karakter, kata kunci yang dicari orang di depan, ada angka/situasi spesifik, wajib
+4. **Judul** `youtube.judul`: ≤ 60 karakter, kata kunci yang dicari orang di depan, ada angka/situasi spesifik, wajib
    sesuai isi (tanpa clickbait palsu). Tambah `judul_alternatif`: 2 judul dengan sudut berbeda (penasaran vs manfaat).
-4. **Thumbnail** (desain terang otomatis: latar kuning, teks hitam, baris ber-`warna` jadi merah): array **2 varian**
+5. **Thumbnail** (desain terang otomatis: latar kuning, teks hitam, baris ber-`warna` jadi merah): array **2 varian**
    untuk uji A/B. **Total ≤ 6 kata dalam 2 baris**, harus ada **angka** (Rp/%, tahun), baris 2 = kejutan/pertanyaan
    (beri `warna`), `sorot` ≤ 3 kata, 1 emoji besar. Jangan mengulang judul persis.
-5. **Shorts**: 3 per episode, **target 25–35 detik** (maks 40 dtk; sudah termasuk layar penutup 3 dtk otomatis). Data FB/IG minggu 1: rata-rata ditonton hanya 7–12 dtk, Shorts terpendek (0:33) retensinya terbaik. Pakai 1 adegan isi saja (bukan 2) dan baris narasi pendek, tiap entri `shorts` punya `"judul"` (≤ 60 karakter, diakhiri `#shorts`). Setiap Shorts diawali adegan `hook` khusus dengan
+6. **Shorts**: 3 per episode, **target 25–35 detik** (maks 40 dtk; sudah termasuk layar penutup 3 dtk otomatis). Data FB/IG minggu 1: rata-rata ditonton hanya 7–12 dtk, Shorts terpendek (0:33) retensinya terbaik. Pakai 1 adegan isi saja (bukan 2) dan baris narasi pendek, tiap entri `shorts` punya `"judul"` (≤ 60 karakter, diakhiri `#shorts`). Setiap Shorts diawali adegan `hook` khusus dengan
    `"hanya_shorts": true` (1 kalimat tanya ≤ 12 kata, tidak tampil di video panjang), lalu 1–2 adegan isi.
    **Pola terbukti (data k001):** Shorts "Rp1 Juta per Bulan, 10 Tahun Jadi Berapa?" (pertanyaan → angka mengejutkan
    terjawab di akhir) ditonton 10× lebih banyak dari Shorts lain. Setiap Shorts wajib: pertanyaan berisi angka di
@@ -69,10 +74,10 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
    "Rp1 Juta per Bulan, 10 Tahun Jadi Berapa?" 982, "Cicilan Paylater Kecil, Kok Gaji Habis?" 313.
    Yang kalah = soal hitungan belanja "total bayarnya berapa?" (50–61 views). Hindari sudut "hitung total" biasa;
    ubah jadi takut rugi / kok bisa / hasil mengejutkan.
-6. **Akhir video**: adegan `penutup` diberi `"jeda_akhir": 18` (ruang layar akhir/end screen). Baris terakhir mengajak
+7. **Akhir video**: adegan `penutup` diberi `"jeda_akhir": 18` (ruang layar akhir/end screen). Baris terakhir mengajak
    menonton video berikutnya + subscribe, singkat.
    Kalimat penutup khas channel (wajib, paling akhir): **"Ingat, apa pun keputusan keuanganmu, hitung dulu."**
-7. `youtube.komentar_sematan`: 1 pertanyaan yang memancing penonton menjawab di komentar.
+8. `youtube.komentar_sematan`: 1 pertanyaan yang memancing penonton menjawab di komentar.
    `youtube.playlist`: nama playlist sesuai pilar (mis. "Atur Gaji & Budget", "Utang & Cicilan", "Bisnis & UMKM").
    150 karakter pertama `deskripsi` memuat kata kunci utama + manfaat.
 
