@@ -10,82 +10,18 @@
       "warna": "gold",
       "ikon": "⏳",
       "items": [
-        "Rp500 ribu/bulan, sama persis.",
-        "Mulai umur 22 vs 32,",
+        "Rp500 rb/bulan, sama persis",
         {
-          "teks": "selisihnya Rp326 juta.",
+          "teks": "Umur 22 vs 32: beda Rp326 jt",
           "warna": "gold"
         }
       ],
       "baris": [
         {
-          "teks": "Dua orang investasi lima ratus ribu sebulan. Sama persis. Yang satu mulai umur dua puluh dua, satunya umur tiga puluh dua.",
+          "teks": "Investasi lima ratus ribu sebulan. Mulai umur dua puluh dua atau tiga puluh dua, bedanya tiga ratus dua puluh enam juta.",
           "muncul": 2
         },
-        {
-          "teks": "Di umur lima puluh lima, selisihnya sekitar tiga ratus dua puluh enam juta.",
-          "muncul": 3
-        }
-      ]
-    },
-    {
-      "type": "poin",
-      "judul": "Yang akan kita bahas",
-      "warna": "blue",
-      "items": [
-        {
-          "ikon": "❄️",
-          "teks": "Bunga biasa vs bunga majemuk"
-        },
-        {
-          "ikon": "📈",
-          "teks": "Simulasi umur 22 vs 32"
-        },
-        {
-          "ikon": "🐢",
-          "teks": "Kalau mulainya telat"
-        },
-        {
-          "ikon": "⚠️",
-          "teks": "Majemuk juga bisa melawanmu"
-        },
-        {
-          "ikon": "❓",
-          "teks": "Setor 10 tahun, kalahkan 23 tahun?"
-        }
-      ],
-      "baris": [
-        {
-          "teks": "Kita bahas bunga biasa lawan majemuk,",
-          "muncul": 1
-        },
-        {
-          "teks": "simulasi dua puluh dua lawan tiga puluh dua,",
-          "muncul": 2
-        },
-        {
-          "teks": "kalau mulainya telat,",
-          "muncul": 3
-        },
-        {
-          "teks": "sisi gelap bunga majemuk.",
-          "muncul": 4
-        },
-        {
-          "teks": "Di akhir, ada yang setor sepuluh tahun, tapi ngalahin yang setor dua puluh tiga tahun.",
-          "muncul": 5
-        }
-      ]
-    },
-    {
-      "type": "judul",
-      "bab": "Bunga biasa vs bunga majemuk",
-      "nomor": "BAGIAN 1",
-      "judul_besar": "Bunga biasa vs bunga majemuk",
-      "ikon": "❄️",
-      "warna": "blue",
-      "baris": [
-        "Bagian pertama. Sebenarnya, bunga majemuk itu apa sih?"
+        "Di akhir, ada yang setor cuma sepuluh tahun, tapi menang."
       ]
     },
     {
@@ -126,7 +62,8 @@
           "teks": "Tahun ketiga, enam ratus tujuh puluh empat ribu. Naiknya pelan banget di awal. Makanya banyak orang nggak sabar dan berhenti. Padahal keajaibannya baru kelihatan setelah belasan sampai puluhan tahun.",
           "muncul": 3
         }
-      ]
+      ],
+      "bab": "Bunga biasa vs bunga majemuk"
     },
     {
       "type": "rumus",
@@ -162,7 +99,8 @@
         {
           "teks": "Modalnya sama, waktunya sama, tapi selisihnya dua puluh sembilan koma empat juta. Lebih dari dua kali modal awalmu, cuma karena hasilnya nggak diambil.",
           "muncul": 3
-        }
+        },
+        "Dan ingat, ini cuma dari sepuluh juta sekali setor, tanpa tambahan apa pun. Bayangin kalau kamu nambah setoran tiap bulan. Itu yang akan kita lihat sebentar lagi."
       ]
     },
     {
@@ -177,18 +115,19 @@
         {
           "teks": "Tujuh puluh dua dibagi enam, hasilnya dua belas. Artinya, dengan enam persen setahun, uangmu kira-kira jadi dua kali lipat dalam dua belas tahun. Dua puluh empat tahun, empat kali lipat. Tiga puluh enam tahun, delapan kali lipat. Dan di sinilah umur mulai jadi penting banget.",
           "muncul": 2
-        }
+        },
+        "Jadi yang bikin beda besar bukan cuma persentasenya, tapi berapa kali uangmu sempat berlipat. Dan itu ditentukan oleh satu hal: kapan kamu mulai."
       ]
     },
     {
       "type": "judul",
       "bab": "Simulasi umur 22 vs 32",
-      "nomor": "BAGIAN 2",
+      "nomor": "BAGIAN 1",
       "judul_besar": "Umur 22 vs umur 32",
       "ikon": "📈",
       "warna": "green",
       "baris": [
-        "Bagian kedua. Kita simulasikan dua orang, Andi dan Budi."
+        "Bagian pertama. Kita simulasikan dua orang, Andi dan Budi."
       ]
     },
     {
@@ -362,12 +301,12 @@
     {
       "type": "judul",
       "bab": "Kalau mulainya telat",
-      "nomor": "BAGIAN 3",
+      "nomor": "BAGIAN 2",
       "judul_besar": "Kalau mulainya telat?",
       "ikon": "🐢",
       "warna": "blue",
       "baris": [
-        "Bagian ketiga. Terus, gimana kalau kamu udah lewat umur dua puluhan? Telat dong?"
+        "Bagian kedua. Terus, gimana kalau kamu udah lewat umur dua puluhan? Telat dong?"
       ]
     },
     {
@@ -440,12 +379,12 @@
     {
       "type": "judul",
       "bab": "Majemuk juga bisa melawanmu",
-      "nomor": "BAGIAN 4",
+      "nomor": "BAGIAN 3",
       "judul_besar": "Majemuk juga bisa melawanmu",
       "ikon": "⚠️",
       "warna": "red",
       "baris": [
-        "Bagian keempat. Hati-hati, bunga majemuk juga bisa bekerja melawanmu."
+        "Bagian ketiga. Hati-hati, bunga majemuk juga bisa bekerja melawanmu."
       ]
     },
     {
@@ -569,20 +508,18 @@
       ]
     },
     {
-      "type": "hook",
+      "type": "angka",
       "hanya_shorts": true,
-      "warna": "gold",
-      "ikon": "⏳",
-      "items": [
-        "Setor Rp60 juta vs Rp138 juta,",
-        {
-          "teks": "siapa lebih kaya?",
-          "warna": "gold"
-        }
-      ],
+      "label": "Rp500 rb/bulan, umur 22–55",
+      "nilai": 623800000,
+      "format": "rp",
+      "warna": "green",
+      "catatan": "Padahal total setorannya cuma Rp198 juta",
+      "catatan_kecil": "Ilustrasi 6%/tahun, bukan jaminan.",
       "baris": [
+        "Setor lima ratus ribu tiap bulan, tanpa putus, dari umur dua puluh dua sampai lima puluh lima. Dengan ilustrasi imbal hasil enam persen setahun,",
         {
-          "teks": "Setor enam puluh juta atau seratus tiga puluh delapan juta, siapa menang?",
+          "teks": "saldonya sekitar enam ratus dua puluh tiga juta rupiah. Padahal uang yang kamu setor cuma seratus sembilan puluh delapan juta. Sisanya hasil bunga majemuk.",
           "muncul": 2
         }
       ]
@@ -590,19 +527,106 @@
     {
       "type": "hook",
       "hanya_shorts": true,
-      "warna": "blue",
-      "ikon": "❄️",
+      "warna": "gold",
+      "ikon": "⏳",
       "items": [
-        "Rp10 juta, 30 tahun:",
+        "Setor cuma 10 tahun,",
         {
-          "teks": "biasa vs majemuk, beda berapa?",
-          "warna": "blue"
+          "teks": "kok bisa lebih kaya?",
+          "warna": "gold"
         }
       ],
       "baris": [
         {
-          "teks": "Sepuluh juta tiga puluh tahun, bunga biasa atau majemuk, beda berapa?",
+          "teks": "Setor sepuluh tahun, kok bisa ngalahin yang setor dua puluh tiga tahun?",
           "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "rumus",
+      "hanya_shorts": true,
+      "judul": "Citra vs Budi di umur 55",
+      "warna": "gold",
+      "catatan_kecil": "Ilustrasi 6%/tahun, Rp500 rb/bulan. Bukan jaminan.",
+      "items": [
+        {
+          "teks": "Citra: setor umur 22–32 (Rp60 jt), lalu berhenti",
+          "hasil": "Rp326,2 jt",
+          "warna": "green"
+        },
+        {
+          "teks": "Budi: setor umur 32–55 (Rp138 jt)",
+          "hasil": "Rp297,6 jt",
+          "warna": "blue"
+        }
+      ],
+      "baris": [
+        "Citra dan Budi sama-sama setor lima ratus ribu sebulan.",
+        {
+          "teks": "Citra mulai umur dua puluh dua, setor sepuluh tahun, lalu berhenti. Saldonya di umur lima puluh lima sekitar tiga ratus dua puluh enam juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Budi baru mulai umur tiga puluh dua, setor dua puluh tiga tahun. Saldonya cuma dua ratus sembilan puluh tujuh juta. Waktu menang.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "red",
+      "ikon": "⚠️",
+      "items": [
+        "Telat mulai investasi 10 tahun,",
+        {
+          "teks": "ruginya berapa?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Telat mulai investasi sepuluh tahun, ruginya berapa?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "rumus",
+      "hanya_shorts": true,
+      "judul": "Mulai umur 22 vs 32, setor Rp500 rb/bulan",
+      "warna": "red",
+      "catatan_kecil": "Ilustrasi 6%/tahun sampai umur 55. Bukan jaminan.",
+      "items": [
+        {
+          "teks": "Mulai umur 22",
+          "hasil": "Rp623,8 jt",
+          "warna": "green"
+        },
+        {
+          "teks": "Mulai umur 32",
+          "hasil": "Rp297,6 jt",
+          "warna": "blue"
+        },
+        {
+          "teks": "Selisih",
+          "hasil": "Rp326,2 jt",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Dua orang setor lima ratus ribu sebulan sampai umur lima puluh lima. Yang mulai umur dua puluh dua, saldonya sekitar enam ratus dua puluh tiga juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Yang mulai umur tiga puluh dua, cuma dua ratus sembilan puluh tujuh juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Telat sepuluh tahun, selisihnya tiga ratus dua puluh enam juta rupiah.",
+          "muncul": 3
         }
       ]
     }
@@ -610,24 +634,24 @@
   "shorts": [
     {
       "adegan": [
-        18,
-        9
+        16,
+        17
       ],
-      "judul": "Rp500 Ribu/Bulan dari Umur 22, Umur 55 Jadi? #shorts"
+      "judul": "Rp500 Ribu/Bulan dari Umur 22, Umur 55 Jadi Berapa? #shorts"
     },
     {
       "adegan": [
-        19,
-        16
+        18,
+        19
       ],
-      "judul": "Setor Rp60 Juta vs Rp138 Juta, Siapa Menang? #shorts"
+      "judul": "Setor Cuma 10 Tahun, Kok Bisa Lebih Kaya? #shorts"
     },
     {
       "adegan": [
         20,
-        4
+        21
       ],
-      "judul": "Rp10 Juta 30 Tahun: Bunga Biasa vs Majemuk #shorts"
+      "judul": "Telat Mulai Investasi 10 Tahun, Bahaya? #shorts"
     }
   ],
   "thumbnail": [
@@ -635,11 +659,11 @@
       "baris": [
         "TELAT 10 TAHUN",
         {
-          "teks": "RUGI RP326 JUTA",
-          "warna": "gold"
+          "teks": "RUGI RP326 JT?",
+          "warna": "red"
         }
       ],
-      "sorot": "UMUR 22 VS 32",
+      "sorot": "BUNGA MAJEMUK",
       "emojis": [
         "⏳"
       ],
@@ -647,13 +671,13 @@
     },
     {
       "baris": [
-        "RP500 RIBU/BULAN",
+        "RP500 RB/BULAN",
         {
-          "teks": "JADI RP623 JUTA",
+          "teks": "JADI RP623 JT?",
           "warna": "green"
         }
       ],
-      "sorot": "BUNGA MAJEMUK",
+      "sorot": "MULAI UMUR 22",
       "emojis": [
         "📈"
       ],
