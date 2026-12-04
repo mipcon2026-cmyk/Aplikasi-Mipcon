@@ -17,7 +17,7 @@ Tanggal hari raya 2027 masih perkiraan.
 | k003 | Sab 28 Nov 2026 | Harbolnas 12.12: Belanja Tanpa Menyesal | Belanja cerdas | Anggaran belanja sebelum promo, aturan tunggu 24 jam, hitung diskon asli vs harga coret | selesai |
 | k004 | Sel 01 Dec 2026 | Dana Darurat Disimpan di Mana? | Tabungan | Bandingkan tabungan, deposito, RDPU: likuiditas, risiko, imbal hasil (ilustrasi) | video siap |
 | k005 | Sab 05 Dec 2026 | Bunga Majemuk: Kenapa Mulai Umur 20-an Penting | Investasi | Grafik mulai umur 22 vs 32 dengan setoran sama; peran waktu | video siap |
-| k006 | Sel 08 Dec 2026 | Mencatat Pengeluaran 5 Menit Sehari | Budget | Metode catat harian, kategori sederhana, review mingguan | belum |
+| k006 | Sel 08 Dec 2026 | Mencatat Pengeluaran 5 Menit Sehari | Budget | Metode catat harian, kategori sederhana, review mingguan | video siap |
 | k007 | Sab 12 Dec 2026 | Melunasi Utang: Snowball vs Avalanche | Utang | Simulasi 3 utang, urutan pelunasan, total bunga yang dihemat | belum |
 | k008 | Sel 15 Dec 2026 | Liburan Akhir Tahun Tanpa Utang (Sinking Fund) | Tabungan | Konsep sinking fund, hitung tabungan per bulan untuk tujuan tertentu | belum |
 | k009 | Sab 19 Dec 2026 | Hitung HPP & Harga Jual (Contoh Usaha Kopi) | Bisnis/UMKM | Rincian bahan per cup, biaya tetap, margin, harga jual | belum |
