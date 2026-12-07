@@ -1,0 +1,905 @@
+{
+  "id": "k007",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Melunasi Utang: Snowball vs Avalanche",
+  "musik_seed": 83,
+  "adegan": [
+    {
+      "type": "hook",
+      "warna": "red",
+      "ikon": "⛓️",
+      "items": [
+        "Utang Rp15 juta, bayar minimum:",
+        {
+          "teks": "lunas 43 bulan lagi",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Utang lima belas juta, bayarnya minimum terus. Lunasnya baru empat puluh tiga bulan lagi, hampir empat tahun.",
+          "muncul": 2
+        },
+        "Di akhir, ada satu kebiasaan yang bikin strategi apa pun gagal."
+      ]
+    },
+    {
+      "type": "donut",
+      "bab": "Utangmu yang mana dulu?",
+      "judul": "Contoh: 3 utang, total Rp15 juta",
+      "tengah": "Rp15 jt",
+      "warna": "red",
+      "catatan_kecil": "Contoh ilustrasi. Bunga per bulan dihitung dari sisa utang.",
+      "items": [
+        {
+          "label": "Cicilan HP · 1%/bln",
+          "nilai": 2000000,
+          "warna": "blue",
+          "sub": "Rp2 jt"
+        },
+        {
+          "label": "Paylater · 2,5%/bln",
+          "nilai": 4000000,
+          "warna": "red",
+          "sub": "Rp4 jt"
+        },
+        {
+          "label": "Kartu kredit · 1,75%/bln",
+          "nilai": 9000000,
+          "warna": "gold",
+          "sub": "Rp9 jt"
+        }
+      ],
+      "baris": [
+        "Kita pakai contoh yang sering banget kejadian. Bagian biru, cicilan HP dua juta rupiah, bunganya satu persen sebulan, minimal bayar seratus lima puluh ribu.",
+        "Bagian merah, paylater empat juta, bunganya paling tinggi, dua setengah persen sebulan, minimal dua ratus ribu.",
+        "Dan bagian kuning, yang paling besar, kartu kredit sembilan juta, bunga satu koma tujuh lima persen sebulan, minimal tiga ratus ribu. Totalnya lima belas juta rupiah. Kalau semuanya cuma dibayar minimum, sebulan keluar enam ratus lima puluh ribu.",
+        "Kalau kamu punya utang lain, coba ganti angka-angkanya dengan utangmu sendiri. Caranya tetap sama."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Sisa utang Rp15 juta per bulan",
+      "format": "jt",
+      "maks": 16000000,
+      "catatan_kecil": "Ilustrasi. Bunga dihitung bulanan dari sisa utang.",
+      "x": [
+        "0",
+        "6",
+        "12",
+        "18",
+        "24",
+        "30",
+        "36",
+        "42 bln"
+      ],
+      "items": [
+        {
+          "label": "Bayar minimum Rp650 rb",
+          "warna": "red",
+          "data": [
+            15000000,
+            12700000,
+            10100000,
+            7800000,
+            5600000,
+            3400000,
+            1900000,
+            300000
+          ]
+        },
+        {
+          "label": "Bayar Rp1,2 jt/bulan",
+          "warna": "green",
+          "data": [
+            15000000,
+            9200000,
+            2800000,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Lihat garis merah. Kalau cuma bayar minimum, utangnya turun pelan banget. Setahun lewat, masih sepuluh juta. Baru lunas di bulan keempat puluh tiga.",
+          "muncul": 1
+        },
+        {
+          "teks": "Sekarang garis hijau. Bayarnya dinaikkan jadi satu koma dua juta sebulan, cuma tambah lima ratus lima puluh ribu dari minimum. Garisnya langsung nukik, dan lunas di bulan kelima belas.",
+          "muncul": 2
+        },
+        "Dari hampir empat tahun jadi satu tahun tiga bulan. Itu langkah paling penting di video ini: bayar lebih dari minimum. Pertanyaan berikutnya, kelebihan lima ratus lima puluh ribu itu ditaruh ke utang yang mana dulu?"
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Total bunga yang dibayar",
+      "format": "jt",
+      "warna": "red",
+      "maks": 6000000,
+      "catatan_kecil": "Ilustrasi, dari utang Rp15 juta di contoh ini.",
+      "items": [
+        {
+          "label": "Bayar minimum (43 bulan)",
+          "nilai": 5645165,
+          "warna": "red"
+        },
+        {
+          "label": "Bayar Rp1,2 jt (15 bulan)",
+          "nilai": 2237449,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Bedanya juga kelihatan di bunga. Batang merah, bayar minimum, total bunganya lima koma enam juta rupiah. Lebih dari sepertiga utang awalmu, cuma buat bunga.",
+          "muncul": 1
+        },
+        {
+          "teks": "Batang hijau, bayar satu koma dua juta sebulan, bunganya sekitar dua koma dua juta. Hemat sekitar tiga koma empat juta, cuma karena bayar lebih banyak sedikit tiap bulan.",
+          "muncul": 2
+        },
+        "Tiga koma empat juta itu bisa jadi dana darurat lapis pertama, atau modal awal investasi rutin. Dan itu cuma dari mengubah cara bayar, bukan dari nambah penghasilan."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Metode snowball",
+      "nomor": "BAGIAN 1",
+      "judul_besar": "Metode snowball: kecil dulu",
+      "ikon": "⛄",
+      "warna": "blue",
+      "baris": [
+        "Bagian pertama. Metode snowball, atau bola salju. Lunasi yang paling kecil dulu."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Snowball: urut dari saldo terkecil",
+      "format": "jt",
+      "warna": "blue",
+      "maks": 10000000,
+      "catatan_kecil": "Ilustrasi. Utang lain tetap dibayar minimum.",
+      "items": [
+        {
+          "label": "1. Cicilan HP · lunas bln 3",
+          "nilai": 2000000,
+          "warna": "green"
+        },
+        {
+          "label": "2. Paylater · lunas bln 8",
+          "nilai": 4000000,
+          "warna": "blue"
+        },
+        {
+          "label": "3. Kartu kredit · lunas bln 15",
+          "nilai": 9000000,
+          "warna": "blue"
+        }
+      ],
+      "baris": [
+        "Caranya, semua utang tetap dibayar minimum, biar nggak telat. Lalu semua uang lebihnya, lima ratus lima puluh ribu itu, ditumpuk ke utang yang saldonya paling kecil.",
+        {
+          "teks": "Di contoh kita, cicilan HP dua juta. Hasilnya, cicilan HP lunas di bulan ketiga. Cepat banget.",
+          "muncul": 1
+        },
+        {
+          "teks": "Begitu lunas, uang yang tadinya buat cicilan HP ikut digelindingkan ke paylater. Bolanya makin besar, dan paylater lunas di bulan kedelapan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Terakhir, semuanya dipusatkan ke kartu kredit, dan lunas di bulan kelima belas.",
+          "muncul": 3
+        },
+        "Hampir setahun lebih cepat dibanding bayar minimum, dengan uang tambahan yang sama setiap bulannya."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "4 langkah snowball",
+      "warna": "blue",
+      "items": [
+        {
+          "ikon": "📝",
+          "teks": "Tulis semua utang: saldo, bunga, minimum"
+        },
+        {
+          "ikon": "🔢",
+          "teks": "Urutkan dari saldo terkecil"
+        },
+        {
+          "ikon": "🎯",
+          "teks": "Semua bayar minimum, sisa ke utang #1"
+        },
+        {
+          "ikon": "⛄",
+          "teks": "Lunas? Gelindingkan ke utang berikutnya"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Biar gampang dipraktikkan, ini empat langkahnya. Pertama, tulis semua utangmu di satu tempat: berapa sisanya, berapa bunganya, berapa minimal bayarnya. Banyak orang kaget, ternyata utangnya lebih banyak dari yang dia kira.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kedua, urutkan dari saldo paling kecil.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ketiga, semua utang dibayar minimum tepat waktu, lalu seluruh sisa anggaran utang dipukul ke utang nomor satu.",
+          "muncul": 3
+        },
+        {
+          "teks": "Keempat, begitu satu lunas, jangan dipakai buat jajan. Gelindingkan semua uangnya ke utang berikutnya. Makin lama, bolanya makin besar.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "label": "Snowball: utang pertama lunas di",
+      "nilai": "bulan ke-3",
+      "warna": "green",
+      "catatan": "Kemenangan cepat bikin semangat bertahan",
+      "baris": [
+        "Kelebihan snowball bukan di hitungan, tapi di psikologi.",
+        {
+          "teks": "Di bulan ketiga, satu utang udah hilang dari hidupmu. Satu tagihan berkurang, satu notifikasi berhenti. Rasa menang kecil ini yang bikin banyak orang bertahan sampai semua utangnya lunas, daripada nyerah di tengah jalan.",
+          "muncul": 2
+        },
+        "Riset soal kebiasaan juga sering menemukan hal yang sama: orang lebih gampang konsisten kalau sering merasakan hasil kecil. Jadi jangan remehkan kemenangan kecil."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Metode avalanche",
+      "nomor": "BAGIAN 2",
+      "judul_besar": "Metode avalanche: bunga tertinggi dulu",
+      "ikon": "🏔️",
+      "warna": "red",
+      "baris": [
+        "Bagian kedua. Metode avalanche, atau longsoran. Lunasi yang bunganya paling tinggi dulu."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Avalanche: urut dari bunga tertinggi",
+      "format": "jt",
+      "warna": "red",
+      "maks": 10000000,
+      "catatan_kecil": "Ilustrasi. Utang lain tetap dibayar minimum.",
+      "items": [
+        {
+          "label": "1. Paylater 2,5%/bln · lunas bln 6",
+          "nilai": 4000000,
+          "warna": "red"
+        },
+        {
+          "label": "2. Kartu kredit 1,75%/bln",
+          "nilai": 9000000,
+          "warna": "gold"
+        },
+        {
+          "label": "3. Cicilan HP 1%/bln",
+          "nilai": 2000000,
+          "warna": "blue"
+        }
+      ],
+      "baris": [
+        "Aturan dasarnya sama: semua tetap dibayar minimum. Bedanya, uang lebih ditumpuk ke utang yang bunganya paling tinggi, bukan yang saldonya paling kecil.",
+        {
+          "teks": "Di contoh kita, paylater dengan bunga dua setengah persen sebulan. Paylater lunas di bulan keenam.",
+          "muncul": 1
+        },
+        {
+          "teks": "Lalu pindah ke kartu kredit,",
+          "muncul": 2
+        },
+        {
+          "teks": "dan terakhir cicilan HP yang bunganya paling kecil. Semua lunas juga di bulan kelima belas. Kemenangan pertamanya memang datang lebih lambat, bulan keenam, bukan bulan ketiga.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Sisa utang: snowball vs avalanche",
+      "format": "jt",
+      "maks": 16000000,
+      "catatan_kecil": "Ilustrasi, bayar Rp1,2 jt/bulan.",
+      "x": [
+        "0",
+        "3",
+        "6",
+        "9",
+        "12",
+        "15 bln"
+      ],
+      "items": [
+        {
+          "label": "Snowball",
+          "warna": "blue",
+          "data": [
+            15000000,
+            12200000,
+            9200000,
+            6100000,
+            2800000,
+            0
+          ]
+        },
+        {
+          "label": "Avalanche",
+          "warna": "red",
+          "data": [
+            15000000,
+            12200000,
+            9200000,
+            6000000,
+            2600000,
+            0
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau dua metode ini digambar, hasilnya menarik. Garis biru snowball,",
+          "muncul": 1
+        },
+        {
+          "teks": "garis merah avalanche. Hampir nempel dari awal sampai akhir. Cuma di bulan kesembilan sampai kedua belas, garis merah sedikit lebih rendah, karena bunga paylater yang paling mahal dimatikan lebih dulu.",
+          "muncul": 2
+        },
+        "Artinya, dengan anggaran yang sama, dua metode ini sama-sama lunas di bulan kelima belas. Bedanya kecil banget. Yang bikin beda besar justru keputusan buat bayar lebih dari minimum tadi."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Mana yang lebih untung?",
+      "nomor": "BAGIAN 3",
+      "judul_besar": "Mana yang lebih untung?",
+      "ikon": "⚖️",
+      "warna": "gold",
+      "baris": [
+        "Bagian ketiga. Jadi, mana yang lebih untung?"
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Total bunga, 3 cara bayar",
+      "format": "jt",
+      "warna": "gold",
+      "maks": 6000000,
+      "catatan_kecil": "Ilustrasi dari contoh utang Rp15 juta.",
+      "items": [
+        {
+          "label": "Bayar minimum",
+          "nilai": 5645165,
+          "warna": "red"
+        },
+        {
+          "label": "Snowball",
+          "nilai": 2237449,
+          "warna": "blue"
+        },
+        {
+          "label": "Avalanche",
+          "nilai": 2067091,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Lihat tiga batang ini. Bayar minimum, bunganya lima koma enam juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Snowball, dua koma dua juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Avalanche, dua koma satu juta. Secara hitungan, avalanche paling hemat, sekitar seratus tujuh puluh ribu lebih murah dari snowball.",
+          "muncul": 3
+        },
+        "Tapi perhatikan jaraknya. Beda snowball dan avalanche cuma seratus tujuh puluh ribu. Beda keduanya dengan bayar minimum, lebih dari tiga juta. Jadi keputusan paling penting bukan milih metode, tapi berhenti bayar minimum."
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Pilih yang mana?",
+      "kiri": {
+        "judul": "Snowball",
+        "ikon": "⛄",
+        "warna": "blue"
+      },
+      "kanan": {
+        "judul": "Avalanche",
+        "ikon": "🏔️",
+        "warna": "red"
+      },
+      "items": [
+        {
+          "kiri": "Butuh motivasi cepat",
+          "kanan": "Disiplin, fokus angka"
+        },
+        {
+          "kiri": "Banyak utang kecil",
+          "kanan": "Ada utang berbunga tinggi"
+        },
+        {
+          "kiri": "Menang pertama bln ke-3",
+          "kanan": "Hemat bunga paling besar"
+        },
+        {
+          "kiri": "Sedikit lebih mahal",
+          "kanan": "Menang pertama lebih lama"
+        }
+      ],
+      "baris": [
+        "Jadi pilih snowball kalau kamu butuh motivasi cepat, gampang nyerah kalau hasilnya nggak kelihatan. Pilih avalanche kalau kamu disiplin dan lebih semangat lihat angka bunga yang dihemat.",
+        "Snowball cocok kalau utangmu banyak dan kecil-kecil. Avalanche cocok kalau ada satu utang dengan bunga jauh lebih tinggi dari yang lain.",
+        "Snowball kasih kemenangan pertama di bulan ketiga. Avalanche kasih penghematan bunga paling besar.",
+        "Dan ingat, dua-duanya jauh lebih baik dari bayar minimum. Metode terbaik adalah metode yang bisa kamu jalani sampai selesai.",
+        "Kalau masih bingung, ada jalan tengah: mulai pakai snowball untuk satu utang paling kecil biar dapat semangat, lalu sisanya pakai avalanche."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Dari mana Rp550 ribu?",
+      "nomor": "BAGIAN 4",
+      "judul_besar": "Dari mana Rp550 ribu tambahan?",
+      "ikon": "🔍",
+      "warna": "green",
+      "baris": [
+        "Bagian keempat. Terus, uang tambahan lima ratus lima puluh ribu itu dari mana?"
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Sumber uang tambahan",
+      "format": "rp",
+      "warna": "green",
+      "catatan_kecil": "Contoh ilustrasi, sesuaikan dengan kondisimu.",
+      "items": [
+        {
+          "ikon": "☕",
+          "teks": "Kurangi kopi & jajan harian",
+          "nilai": 250000
+        },
+        {
+          "ikon": "📱",
+          "teks": "Cabut langganan yang jarang dipakai",
+          "nilai": 150000
+        },
+        {
+          "ikon": "🛍️",
+          "teks": "Tunda belanja online",
+          "nilai": 150000
+        }
+      ],
+      "total": {
+        "teks": "Total tambahan per bulan",
+        "nilai": 550000
+      },
+      "baris": [
+        {
+          "teks": "Ingat video sebelumnya soal mencatat pengeluaran? Kebocoran kecil itu sumbernya. Kurangi kopi dan jajan harian separuhnya, dapat dua ratus lima puluh ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Cabut langganan yang jarang dipakai, seratus lima puluh ribu.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tunda belanja online selama masa pelunasan, seratus lima puluh ribu lagi.",
+          "muncul": 3
+        },
+        {
+          "teks": "Totalnya lima ratus lima puluh ribu, tanpa harus nambah penghasilan. Kalau dapat bonus, THR, atau penghasilan sampingan, langsung masukkan ke utang yang lagi kamu serang. Garisnya bakal nukik lebih tajam lagi.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Biar nggak telat bayar",
+      "warna": "green",
+      "items": [
+        {
+          "ikon": "🔁",
+          "teks": "Aktifkan autodebet untuk pembayaran minimum"
+        },
+        {
+          "ikon": "📅",
+          "teks": "Jatuh tempo diatur sesudah tanggal gajian"
+        },
+        {
+          "ikon": "🔒",
+          "teks": "Kunci limit paylater & kartu kredit"
+        },
+        {
+          "ikon": "📞",
+          "teks": "Berat? Hubungi penyedia, tanya restrukturisasi"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Satu hal lagi yang sering bikin rencana berantakan: telat bayar. Dendanya bikin utang nambah, dan catatan telat bisa masuk ke riwayat kredit. Pertama, aktifkan autodebet untuk pembayaran minimum, biar nggak pernah kelewat.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kedua, kalau bisa, minta tanggal jatuh tempo diatur beberapa hari setelah gajian.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ketiga, kunci atau turunkan limit paylater dan kartu kredit selama masa pelunasan.",
+          "muncul": 3
+        },
+        {
+          "teks": "Dan keempat, kalau ternyata minimum pun udah berat, jangan menghilang. Hubungi penyedianya dan tanyakan opsi keringanan atau restrukturisasi. Pakai jalur resmi, dan jangan pernah gali lubang tutup lubang pakai pinjaman ilegal.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "bab": "Kebiasaan yang bikin gagal",
+      "judul": "Lama lunas kalau sambil nambah utang baru",
+      "format": "",
+      "warna": "red",
+      "maks": 30,
+      "catatan_kecil": "Ilustrasi: metode snowball, bayar Rp1,2 jt/bulan, utang baru masuk ke paylater tiap bulan.",
+      "items": [
+        {
+          "label": "Tanpa utang baru (bulan)",
+          "nilai": 15,
+          "warna": "green"
+        },
+        {
+          "label": "+ Rp300 rb/bulan (bulan)",
+          "nilai": 21,
+          "warna": "gold"
+        },
+        {
+          "label": "+ Rp500 rb/bulan (bulan)",
+          "nilai": 28,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Nah, ini kebiasaan yang dijanjikan di awal: sambil melunasi, tetap nambah utang baru. Misalnya, masih checkout pakai paylater tiap bulan. Tanpa utang baru, lunas di bulan kelima belas.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau tiap bulan nambah tiga ratus ribu, lunasnya mundur jadi bulan kedua puluh satu.",
+          "muncul": 2
+        },
+        {
+          "teks": "Nambah lima ratus ribu sebulan, mundur lagi jadi bulan kedua puluh delapan, hampir dua kali lipat. Ibaratnya ngisi ember yang bocor. Jadi selama masa pelunasan, kunci dulu paylater dan kartu kredit. Bayar pakai uang yang ada aja.",
+          "muncul": 3
+        },
+        "Kalau ada kebutuhan mendadak, pakai dana darurat, bukan utang baru. Itu sebabnya dana darurat lapis pertama tetap penting, walaupun kamu lagi fokus melunasi utang."
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "Ringkasan",
+      "warna": "green",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi keuangan, bukan nasihat keuangan pribadi. Angka bunga hanya ilustrasi; cek ketentuan masing-masing penyedia yang terdaftar dan diawasi OJK.",
+      "items": [
+        "Jangan cuma bayar minimum",
+        "Semua utang tetap bayar minimum, sisanya fokus 1 utang",
+        "Snowball = motivasi, avalanche = hemat bunga",
+        "Cari tambahan dari kebocoran kecil",
+        "Stop utang baru selama melunasi"
+      ],
+      "baris": [
+        {
+          "teks": "Kita ringkas. Satu, jangan cuma bayar minimum.",
+          "muncul": 1
+        },
+        {
+          "teks": "Dua, semua utang tetap dibayar minimum biar nggak telat, tapi sisa uangnya difokuskan ke satu utang.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tiga, pilih snowball kalau butuh motivasi, avalanche kalau mau paling hemat.",
+          "muncul": 3
+        },
+        {
+          "teks": "Empat, cari uang tambahan dari kebocoran kecil.",
+          "muncul": 4
+        },
+        {
+          "teks": "Dan lima, berhenti nambah utang baru selama masa pelunasan.",
+          "muncul": 5
+        },
+        "Kalau kamu pengin liburan akhir tahun tanpa nambah utang, tonton video berikutnya, dan subscribe biar nggak ketinggalan.",
+        "Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "red",
+      "ikon": "⛓️",
+      "items": [
+        "Utang Rp15 juta, bayar minimum,",
+        {
+          "teks": "kapan lunasnya?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Utang lima belas juta, bayar minimum, kapan lunasnya?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "hanya_shorts": true,
+      "judul": "Sisa utang Rp15 juta",
+      "format": "jt",
+      "maks": 16000000,
+      "catatan_kecil": "Ilustrasi.",
+      "x": [
+        "0",
+        "6",
+        "12",
+        "18",
+        "24",
+        "30",
+        "36",
+        "42 bln"
+      ],
+      "items": [
+        {
+          "label": "Bayar minimum Rp650 rb",
+          "warna": "red",
+          "data": [
+            15000000,
+            12700000,
+            10100000,
+            7800000,
+            5600000,
+            3400000,
+            1900000,
+            300000
+          ]
+        },
+        {
+          "label": "Bayar Rp1,2 jt",
+          "warna": "green",
+          "data": [
+            15000000,
+            9200000,
+            2800000,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Garis merah, bayar minimum enam ratus lima puluh ribu. Turunnya pelan, baru lunas di bulan keempat puluh tiga.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, bayar satu koma dua juta. Lunas di bulan kelima belas.",
+          "muncul": 2
+        },
+        "Tapi urutan bayarnya juga nentuin. Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "red",
+      "ikon": "⚠️",
+      "items": [
+        "Bayar minimum utang Rp15 juta,",
+        {
+          "teks": "bahaya?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Bayar minimum utang lima belas juta, emang bahaya?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Total bunga utang Rp15 juta",
+      "format": "jt",
+      "warna": "red",
+      "maks": 6000000,
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Bayar Rp1,2 jt/bulan",
+          "nilai": 2237449,
+          "warna": "green"
+        },
+        {
+          "label": "Bayar minimum",
+          "nilai": 5645165,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau bayar satu koma dua juta sebulan, total bunganya sekitar dua koma dua juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau cuma bayar minimum, bunganya lima koma enam juta. Lebih dari sepertiga utangmu, habis buat bunga.",
+          "muncul": 2
+        },
+        "Ada satu kebiasaan yang bikin ini makin parah. Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "gold",
+      "ikon": "⛄",
+      "items": [
+        "Lunasi utang kecil dulu,",
+        {
+          "teks": "kok bisa lebih boros?",
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Lunasi utang paling kecil dulu, kok bisa lebih boros?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Total bunga, utang Rp15 juta",
+      "format": "jt",
+      "warna": "gold",
+      "maks": 2500000,
+      "catatan_kecil": "Ilustrasi, bayar Rp1,2 jt/bulan.",
+      "items": [
+        {
+          "label": "Snowball (kecil dulu)",
+          "nilai": 2237449,
+          "warna": "blue"
+        },
+        {
+          "label": "Avalanche (bunga tinggi dulu)",
+          "nilai": 2067091,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Lunasi yang saldonya paling kecil dulu, total bunganya dua koma dua juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Lunasi yang bunganya paling tinggi dulu, dua koma satu juta. Hemat seratus tujuh puluh ribu.",
+          "muncul": 2
+        },
+        "Tapi yang kecil dulu justru menang di satu hal. Lengkapnya di video Hitung Dulu."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        19,
+        20
+      ],
+      "judul": "Utang Rp15 Juta Bayar Minimum, Kapan Lunasnya? #shorts"
+    },
+    {
+      "adegan": [
+        21,
+        22
+      ],
+      "judul": "Bayar Minimum Utang Rp15 Juta, Bahaya? #shorts"
+    },
+    {
+      "adegan": [
+        23,
+        24
+      ],
+      "judul": "Lunasi Utang Kecil Dulu, Kok Bisa Lebih Boros? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "BAYAR MINIMUM",
+        {
+          "teks": "UTANG RP15 JT, BAHAYA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "SNOWBALL VS AVALANCHE",
+      "emojis": [
+        "⛓️"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "UTANG RP15 JUTA",
+        {
+          "teks": "LUNAS KAPAN?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "LUNASI UTANG",
+      "emojis": [
+        "📉"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "SNOWBALL VS AVALANCHE",
+        {
+          "teks": "HEMAT RP3,6 JT?",
+          "warna": "green"
+        }
+      ],
+      "sorot": "LUNASI UTANG",
+      "emojis": [
+        "⛄"
+      ],
+      "warna": "green"
+    }
+  ],
+  "youtube": {
+    "judul": "Cara Melunasi Utang: Bayar Minimum Rp15 Juta, Bahaya?",
+    "judul_alternatif": [
+      "Utang Rp15 Juta Bayar Minimum, Lunas 43 Bulan? Ini Hitungannya",
+      "Snowball vs Avalanche: Cara Lunasi Utang Lebih Cepat"
+    ],
+    "deskripsi": "Cara melunasi utang lebih cepat: simulasi utang Rp15 juta (cicilan HP, paylater, kartu kredit), bahaya bayar minimum, dan perbandingan metode snowball vs avalanche.\n\nDi video ini kita hitung berapa lama utang Rp15 juta lunas kalau cuma bayar minimum (43 bulan, bunga Rp5,6 juta) dibanding bayar Rp1,2 juta per bulan (15 bulan), cara kerja metode snowball (utang terkecil dulu) dan avalanche (bunga tertinggi dulu), mana yang lebih hemat, cara mencari tambahan Rp550 ribu per bulan, dan satu kebiasaan yang bikin strategi apa pun gagal.\n\nDisclaimer: Video ini adalah konten edukasi keuangan, bukan nasihat keuangan pribadi atau rekomendasi produk tertentu. Semua angka bunga hanya ilustrasi; ketentuan sebenarnya berbeda tiap penyedia. Gunakan layanan keuangan yang terdaftar dan diawasi OJK.",
+    "hashtag": [
+      "#lunasiutang",
+      "#keuangan",
+      "#utang"
+    ],
+    "tag": [
+      "cara melunasi utang",
+      "melunasi utang",
+      "snowball vs avalanche",
+      "debt snowball",
+      "debt avalanche",
+      "bayar minimum kartu kredit",
+      "utang paylater",
+      "utang kartu kredit",
+      "bebas utang",
+      "keuangan pribadi",
+      "mengatur keuangan"
+    ],
+    "komentar_sematan": "Kalau kamu lagi melunasi utang, pilih yang mana: snowball (kecil dulu) atau avalanche (bunga tinggi dulu)? Tulis alasanmu di komentar 👇",
+    "playlist": "Utang & Cicilan"
+  }
+}
