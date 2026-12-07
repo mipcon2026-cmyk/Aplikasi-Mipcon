@@ -64,7 +64,7 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
    **Data minggu 2 (CTR video panjang cuma 1,4%):** pakai sudut Shorts pemenang di judul, mis. "Mencatat Pengeluaran:
    Jajan Rp30 Ribu Sehari, Setahun Jadi Berapa?" (kata kunci tetap di depan, lalu pertanyaan + angka). Tambah `judul_alternatif`: 2 judul dengan sudut berbeda (penasaran vs manfaat).
 5. **Thumbnail** (desain terang otomatis: latar kuning, teks hitam, baris ber-`warna` jadi merah): array **3 varian**
-   untuk "Test & compare" YouTube; minimal 1 varian memakai kalimat Shorts pemenang ("JADI BERAPA?", "KOK BISA?", "BAHAYA?") + angka besar. **Total ≤ 6 kata dalam 2 baris**, harus ada **angka** (Rp/%, tahun), baris 2 = kejutan/pertanyaan
+   untuk "Test & compare" YouTube (belum tersedia di channel ini → uji manual bergantian 7 hari); varian PERTAMA (`thumbnail.png`) wajib memakai kalimat Shorts pemenang, jangan membocorkan jawaban ("JADI BERAPA?", "KOK BISA?", "BAHAYA?") + angka besar. **Total ≤ 6 kata dalam 2 baris**, harus ada **angka** (Rp/%, tahun), baris 2 = kejutan/pertanyaan
    (beri `warna`), `sorot` ≤ 3 kata, 1 emoji besar. Jangan mengulang judul persis.
 6. **Shorts**: 3 per episode, **target 25–35 detik** (maks 40 dtk; sudah termasuk layar penutup 3 dtk otomatis). Data FB/IG minggu 1: rata-rata ditonton hanya 7–12 dtk, Shorts terpendek (0:33) retensinya terbaik. Pakai 1 adegan isi saja (bukan 2) dan baris narasi pendek, tiap entri `shorts` punya `"judul"` (≤ 60 karakter, diakhiri `#shorts`). Setiap Shorts diawali adegan `hook` khusus dengan
    `"hanya_shorts": true` (1 kalimat tanya ≤ 12 kata, tidak tampil di video panjang), lalu 1–2 adegan isi.

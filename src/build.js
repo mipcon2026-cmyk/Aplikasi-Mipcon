@@ -184,7 +184,7 @@ function metadata(tl) {
     '[Description]  (klik kotak → Ctrl+A → Delete → tempel semua teks di bawah)', desc, '',
     ...([].concat(ep.thumbnail).length > 1
       ? ['[Thumbnail]  klik "Test & compare" → upload ' + [].concat(ep.thumbnail).map((_, i) => i ? `thumbnail-${i + 1}.png` : 'thumbnail.png').join(', ') + ' → Done',
-         '             (tidak ada tombol Test & compare? upload thumbnail.png saja; aktifkan fitur lanjutan di youtube.com/verify)']
+         '             (tidak ada Test & compare? upload thumbnail.png; 7 hari kemudian catat CTR di Insights → Reach, ganti ke thumbnail-2.png, bandingkan)']
       : ['[Thumbnail]  Upload file → thumbnail.png']),
     ...(m.playlist ? [`[Playlists]  Select → centang "${m.playlist}" (jika belum ada: Create playlist, Public) → Done`] : []),
     `[Audience]  ${anak ? '"Yes, it\'s made for kids"' : '"No, it\'s not made for kids"'}`,
