@@ -103,7 +103,7 @@ function timeline(sceneIdx, endcard = false) {
   }
   if (endcard) { // layar penutup Shorts: arahkan penonton (juga di FB/IG/TikTok) ke channel YouTube
     scenes.push({ type: 'hook', warna: 'green', bab: 'Tonton video lengkapnya', lines: [], start: t, end: t + 3.2,
-      items: ['Video lengkapnya di YouTube 👇', { teks: ep.channel || 'Hitung Dulu', warna: 'green' }, { teks: '@hitungduluid', warna: 'gold' }] });
+      items: ['Jawaban lengkap + grafiknya 👇', { teks: ep.judul || ep.channel || 'Hitung Dulu', warna: 'green' }, { teks: 'YouTube @hitungduluid', warna: 'gold' }] });
     effects.push({ t: t + 0.05, kind: 'whoosh' });
     t += 3.2;
   }
@@ -182,7 +182,10 @@ function metadata(tl) {
     `1) VIDEO PANJANG: pilih file ${ep.id}.mp4`, sub,
     '[Title]', m.judul, '',
     '[Description]  (klik kotak → Ctrl+A → Delete → tempel semua teks di bawah)', desc, '',
-    `[Thumbnail]  Upload file → thumbnail.png${[].concat(ep.thumbnail).length > 1 ? '   (jika ada "Test & compare", tambahkan thumbnail-2.png)' : ''}`,
+    ...([].concat(ep.thumbnail).length > 1
+      ? ['[Thumbnail]  klik "Test & compare" → upload ' + [].concat(ep.thumbnail).map((_, i) => i ? `thumbnail-${i + 1}.png` : 'thumbnail.png').join(', ') + ' → Done',
+         '             (tidak ada tombol Test & compare? upload thumbnail.png saja; aktifkan fitur lanjutan di youtube.com/verify)']
+      : ['[Thumbnail]  Upload file → thumbnail.png']),
     ...(m.playlist ? [`[Playlists]  Select → centang "${m.playlist}" (jika belum ada: Create playlist, Public) → Done`] : []),
     `[Audience]  ${anak ? '"Yes, it\'s made for kids"' : '"No, it\'s not made for kids"'}`,
     '[Show more]', '  Paid promotion: No   ·   Altered content (jika ada): No',
@@ -194,10 +197,12 @@ function metadata(tl) {
     ...(ep.shorts || []).flatMap((sh, i) => [
       `${i + 2}) SHORTS ${i + 1}: pilih file ${ep.id}-shorts-${i + 1}.mp4`, sub,
       '[Title]', sh.judul || m.judul + ' #shorts',
-      '[Description]  biarkan isi bawaan',
+      '[Description]', `Jawaban lengkap + grafiknya: ${m.judul} (klik link video terkait di layar Shorts ini) 👆\n\nKonten edukasi keuangan, angka hanya ilustrasi.\n${(m.hashtag || []).slice(0, 2).join(' ')} #shorts`,
       `[Audience]  ${anak ? '"Yes, it\'s made for kids"' : '"No, it\'s not made for kids"'}`,
       '[Related video]  pilih video panjang episode ini (jika belum bisa dipilih, isi nanti setelah video panjang tayang)',
-      `[Visibility]  Schedule → ${day(air, shortSlots[i] ? shortSlots[i][0] : i + 1, shortSlots[i] ? shortSlots[i][1] : '12:00 PM')}`, '']),
+      `[Visibility]  Schedule → ${day(air, shortSlots[i] ? shortSlots[i][0] : i + 1, shortSlots[i] ? shortSlots[i][1] : '12:00 PM')}`,
+      ...(anak ? [] : ['[Komentar sematan Shorts]  setelah Shorts tayang: tulis komentar → titik tiga (⋮) → Pin',
+        `Penjelasan lengkap + grafiknya ada di video "${m.judul}" (klik link video terkait di layar Shorts ini) 👆`]), '']),
     ...(anak || !(ep.shorts || []).length ? [] : [
       'TIKTOK + FACEBOOK/INSTAGRAM REELS  (file Shorts yang sama, tayang 1 hari setelah YouTube)', sub,
       'TikTok: tiktok.com/upload → pilih file → tempel caption → Settings: nyalakan "AI-generated content" → Schedule',

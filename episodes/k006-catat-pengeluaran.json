@@ -877,6 +877,20 @@
         "☕"
       ],
       "warna": "gold"
+    },
+    {
+      "baris": [
+        "JAJAN RP30 RB/HARI",
+        {
+          "teks": "SETAHUN JADI BERAPA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "CATAT 5 MENIT",
+      "emojis": [
+        "☕"
+      ],
+      "warna": "red"
     }
   ],
   "youtube": {

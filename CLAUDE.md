@@ -60,9 +60,11 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
 3. **Retensi**: visual berganti paling lama tiap ±20 detik (adegan baru atau item baru muncul). Tiap 2–3 menit sisipkan
    `hook`/`angka` yang mengejutkan sebagai penyegar.
 4. **Judul** `youtube.judul`: ≤ 60 karakter, kata kunci yang dicari orang di depan, ada angka/situasi spesifik, wajib
-   sesuai isi (tanpa clickbait palsu). Tambah `judul_alternatif`: 2 judul dengan sudut berbeda (penasaran vs manfaat).
-5. **Thumbnail** (desain terang otomatis: latar kuning, teks hitam, baris ber-`warna` jadi merah): array **2 varian**
-   untuk uji A/B. **Total ≤ 6 kata dalam 2 baris**, harus ada **angka** (Rp/%, tahun), baris 2 = kejutan/pertanyaan
+   sesuai isi (tanpa clickbait palsu).
+   **Data minggu 2 (CTR video panjang cuma 1,4%):** pakai sudut Shorts pemenang di judul, mis. "Mencatat Pengeluaran:
+   Jajan Rp30 Ribu Sehari, Setahun Jadi Berapa?" (kata kunci tetap di depan, lalu pertanyaan + angka). Tambah `judul_alternatif`: 2 judul dengan sudut berbeda (penasaran vs manfaat).
+5. **Thumbnail** (desain terang otomatis: latar kuning, teks hitam, baris ber-`warna` jadi merah): array **3 varian**
+   untuk "Test & compare" YouTube; minimal 1 varian memakai kalimat Shorts pemenang ("JADI BERAPA?", "KOK BISA?", "BAHAYA?") + angka besar. **Total ≤ 6 kata dalam 2 baris**, harus ada **angka** (Rp/%, tahun), baris 2 = kejutan/pertanyaan
    (beri `warna`), `sorot` ≤ 3 kata, 1 emoji besar. Jangan mengulang judul persis.
 6. **Shorts**: 3 per episode, **target 25–35 detik** (maks 40 dtk; sudah termasuk layar penutup 3 dtk otomatis). Data FB/IG minggu 1: rata-rata ditonton hanya 7–12 dtk, Shorts terpendek (0:33) retensinya terbaik. Pakai 1 adegan isi saja (bukan 2) dan baris narasi pendek, tiap entri `shorts` punya `"judul"` (≤ 60 karakter, diakhiri `#shorts`). Setiap Shorts diawali adegan `hook` khusus dengan
    `"hanya_shorts": true` (1 kalimat tanya ≤ 12 kata, tidak tampil di video panjang), lalu 1–2 adegan isi.
@@ -74,6 +76,10 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
    "Rp1 Juta per Bulan, 10 Tahun Jadi Berapa?" 982, "Cicilan Paylater Kecil, Kok Gaji Habis?" 313.
    Yang kalah = soal hitungan belanja "total bayarnya berapa?" (50–61 views). Hindari sudut "hitung total" biasa;
    ubah jadi takut rugi / kok bisa / hasil mengejutkan.
+   **Shorts → video panjang (data minggu 2: Shorts 4.500 views, video panjang cuma 103; jam tonton Shorts TIDAK dihitung
+   untuk monetisasi):** baris terakhir adegan jawaban Shorts = 1 kalimat (≤ 15 kata) yang membuka rasa penasaran baru
+   yang hanya dijawab di video panjang, mis. "Tapi ada cara bikin bocornya tinggal separuh. Lengkapnya di video Hitung Dulu."
+   Layar penutup 3 dtk otomatis menampilkan `judul` episode; kartu upload otomatis berisi deskripsi & komentar sematan Shorts.
 7. **Akhir video**: adegan `penutup` diberi `"jeda_akhir": 18` (ruang layar akhir/end screen). Baris terakhir mengajak
    menonton video berikutnya + subscribe, singkat.
    Kalimat penutup khas channel (wajib, paling akhir): **"Ingat, apa pun keputusan keuanganmu, hitung dulu."**
