@@ -1,0 +1,898 @@
+{
+  "id": "k008",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Liburan Tanpa Utang dengan Sinking Fund",
+  "musik_seed": 97,
+  "adegan": [
+    {
+      "type": "hook",
+      "warna": "red",
+      "ikon": "🏖️",
+      "items": [
+        "Liburan Rp6 juta pakai paylater,",
+        {
+          "teks": "bayarnya Rp8,2 juta",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Liburan akhir tahun enam juta, dibayar pakai paylater dua belas bulan. Totalnya bisa jadi delapan koma dua juta.",
+          "muncul": 2
+        },
+        "Di akhir, ada satu kesalahan yang bikin tabungan liburan habis duluan."
+      ]
+    },
+    {
+      "type": "batang",
+      "bab": "Liburan pakai utang",
+      "judul": "Liburan Rp6 juta, total yang dibayar",
+      "format": "jt",
+      "warna": "red",
+      "maks": 9000000,
+      "catatan_kecil": "Ilustrasi: paylater bunga flat 3%/bulan × 12 + biaya layanan 1%, sama seperti video paylater.",
+      "items": [
+        {
+          "label": "Bayar tunai (dari tabungan)",
+          "nilai": 6000000,
+          "warna": "green"
+        },
+        {
+          "label": "Paylater 12 bulan",
+          "nilai": 8220000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kita mulai dari dua batang ini. Batang hijau, liburan enam juta yang dibayar tunai dari tabungan. Ya enam juta, selesai.",
+          "muncul": 1
+        },
+        {
+          "teks": "Batang merah, liburan yang sama, tapi dibayar pakai paylater dua belas bulan. Pakai angka ilustrasi dari video paylater kemarin, bunga flat tiga persen sebulan ditambah biaya layanan, totalnya delapan juta dua ratus dua puluh ribu rupiah.",
+          "muncul": 2
+        },
+        "Selisihnya dua koma dua juta. Itu cukup buat satu liburan pendek lagi, atau buat ongkos mudik. Dan yang lebih nggak enak, liburannya cuma beberapa hari, tapi cicilannya ngikutin kamu setahun penuh."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Uang keluar: nabung dulu vs utang dulu",
+      "format": "jt",
+      "maks": 9000000,
+      "catatan_kecil": "Ilustrasi. Nabung Rp500 rb/bulan sebelum liburan vs cicilan Rp685 rb/bulan sesudah liburan.",
+      "x": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12 bln"
+      ],
+      "items": [
+        {
+          "label": "Nabung dulu Rp500 rb/bln",
+          "warna": "green",
+          "data": [
+            500000,
+            1000000,
+            1500000,
+            2000000,
+            2500000,
+            3000000,
+            3500000,
+            4000000,
+            4500000,
+            5000000,
+            5500000,
+            6000000
+          ]
+        },
+        {
+          "label": "Cicil sesudahnya Rp685 rb/bln",
+          "warna": "red",
+          "data": [
+            685000,
+            1370000,
+            2055000,
+            2740000,
+            3425000,
+            4110000,
+            4795000,
+            5480000,
+            6165000,
+            6850000,
+            7535000,
+            8220000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Sekarang lihat uang yang keluar dari kantongmu selama dua belas bulan. Garis hijau, kamu nabung lima ratus ribu sebulan sebelum liburan. Naiknya pelan dan berhenti di enam juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah, kamu liburan duluan, terus nyicil enam ratus delapan puluh lima ribu sebulan sesudahnya. Garisnya lebih curam, dan berhenti di delapan koma dua juta.",
+          "muncul": 2
+        },
+        "Waktunya sama-sama dua belas bulan, liburannya juga sama persis. Bedanya cuma urutan: nabung dulu baru berangkat, atau berangkat dulu baru bayar. Cara pertama punya nama, namanya sinking fund.",
+        "Dan perhatikan juga perasaannya. Garis hijau berakhir dengan liburan yang udah lunas. Garis merah dimulai dengan liburan, lalu disusul dua belas bulan tagihan."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Apa itu sinking fund?",
+      "nomor": "BAGIAN 1",
+      "judul_besar": "Apa itu sinking fund?",
+      "ikon": "🪣",
+      "warna": "blue",
+      "baris": [
+        "Bagian pertama. Sebenarnya, sinking fund itu apa?"
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Sinking fund = tabungan bertujuan",
+      "warna": "blue",
+      "items": [
+        {
+          "ikon": "🎯",
+          "teks": "Tujuannya jelas: liburan Desember"
+        },
+        {
+          "ikon": "💰",
+          "teks": "Jumlahnya jelas: Rp6 juta"
+        },
+        {
+          "ikon": "📅",
+          "teks": "Waktunya jelas: 12 bulan lagi"
+        },
+        {
+          "ikon": "🔁",
+          "teks": "Disisihkan rutin tiap gajian"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Sinking fund itu tabungan yang punya satu tujuan khusus. Bedanya dengan dana darurat, sinking fund dipakai untuk pengeluaran yang pasti datang, bukan kejadian tiba-tiba. Syarat pertama, tujuannya jelas, misalnya liburan keluarga bulan Desember.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kedua, jumlahnya jelas. Bukan cuma pengin liburan, tapi tahu biayanya, misalnya enam juta rupiah.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ketiga, waktunya jelas. Dua belas bulan lagi.",
+          "muncul": 3
+        },
+        {
+          "teks": "Dan keempat, disisihkan rutin, tiap kali gajian, sebelum uangnya kepakai buat hal lain. Kedengarannya simpel, tapi justru langkah-langkah ini yang sering dilewatkan.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Sinking fund vs dana darurat",
+      "kiri": {
+        "judul": "Sinking fund",
+        "ikon": "🪣",
+        "warna": "blue"
+      },
+      "kanan": {
+        "judul": "Dana darurat",
+        "ikon": "🛟",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Pengeluaran pasti datang",
+          "kanan": "Kejadian tak terduga"
+        },
+        {
+          "kiri": "Tanggal & jumlah jelas",
+          "kanan": "Tanggal tidak tahu"
+        },
+        {
+          "kiri": "Habis dipakai = berhasil",
+          "kanan": "Dipakai = isi ulang"
+        },
+        {
+          "kiri": "Liburan, Lebaran, pajak",
+          "kanan": "PHK, sakit, motor rusak"
+        }
+      ],
+      "baris": [
+        "Banyak orang bingung, apa bedanya sinking fund sama dana darurat. Sinking fund buat pengeluaran yang pasti datang. Dana darurat buat kejadian yang nggak bisa ditebak.",
+        "Sinking fund punya tanggal dan jumlah yang jelas. Dana darurat, kamu nggak pernah tahu kapan dipakainya.",
+        "Sinking fund justru berhasil kalau habis dipakai sesuai tujuan. Dana darurat kalau kepakai, harus diisi ulang.",
+        "Contohnya, liburan, Lebaran, dan pajak motor masuk sinking fund. Kena PHK, sakit, atau motor rusak berat, itu dana darurat. Dua-duanya penting, dan jangan sampai saling pinjam."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Rincian liburan keluarga Rp6 juta",
+      "format": "jt",
+      "warna": "blue",
+      "maks": 2500000,
+      "catatan_kecil": "Contoh ilustrasi, sesuaikan dengan tujuanmu.",
+      "items": [
+        {
+          "label": "Transport pulang-pergi",
+          "nilai": 2400000,
+          "warna": "blue"
+        },
+        {
+          "label": "Penginapan 3 malam",
+          "nilai": 1800000,
+          "warna": "blue"
+        },
+        {
+          "label": "Makan",
+          "nilai": 1200000,
+          "warna": "gold"
+        },
+        {
+          "label": "Tiket wisata & oleh-oleh",
+          "nilai": 600000,
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Supaya angkanya nggak asal tebak, pecah dulu jadi rincian. Transport pulang-pergi untuk sekeluarga, misalnya dua koma empat juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Penginapan tiga malam, enam ratus ribu semalam, satu koma delapan juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Makan selama di sana, satu koma dua juta.",
+          "muncul": 3
+        },
+        {
+          "teks": "Tiket wisata dan oleh-oleh, enam ratus ribu. Totalnya enam juta. Dengan rincian kayak gini, kamu juga langsung kelihatan bagian mana yang bisa dihemat, misalnya cari penginapan yang lebih murah atau berangkat di luar tanggal ramai.",
+          "muncul": 4
+        },
+        "Tambahkan juga cadangan kecil, sekitar sepuluh persen, buat biaya tak terduga di perjalanan. Biar nggak ada drama gesek kartu kredit di tempat wisata."
+      ]
+    },
+    {
+      "type": "rumus",
+      "judul": "Berapa yang disisihkan tiap bulan?",
+      "warna": "green",
+      "items": [
+        {
+          "teks": "Rp6.000.000 ÷ 12 bulan",
+          "hasil": "Rp500.000/bulan",
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        "Lalu rumusnya cuma satu: total biaya dibagi jumlah bulan sampai berangkat.",
+        {
+          "teks": "Enam juta dibagi dua belas bulan, lima ratus ribu rupiah sebulan. Kalau gajimu lima juta, itu sepuluh persen, masih masuk di pos keinginan dari aturan lima puluh, tiga puluh, dua puluh. Jadi liburannya nggak ganggu kebutuhan pokok, dan nggak ngambil dari dana darurat.",
+          "muncul": 1
+        }
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Telat mulai? Ini akibatnya",
+      "nomor": "BAGIAN 2",
+      "judul_besar": "Telat mulai? Ini akibatnya",
+      "ikon": "⏰",
+      "warna": "red",
+      "baris": [
+        "Bagian kedua. Gimana kalau baru ingat nabung di tengah tahun?"
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Target Rp6 juta di Desember, setoran per bulan",
+      "format": "rp",
+      "warna": "red",
+      "maks": 2200000,
+      "catatan_kecil": "Ilustrasi sederhana tanpa bunga tabungan.",
+      "items": [
+        {
+          "label": "Mulai Januari (12 bulan)",
+          "nilai": 500000,
+          "warna": "green"
+        },
+        {
+          "label": "Mulai Juli (6 bulan)",
+          "nilai": 1000000,
+          "warna": "gold"
+        },
+        {
+          "label": "Mulai Oktober (3 bulan)",
+          "nilai": 2000000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Target sama, enam juta di bulan Desember. Kalau mulai dari Januari, cukup lima ratus ribu sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau baru mulai Juli, waktunya tinggal enam bulan, setorannya jadi satu juta sebulan. Dua kali lipat.",
+          "muncul": 2
+        },
+        {
+          "teks": "Dan kalau baru ingat di bulan Oktober, tinggal tiga bulan, harus nyisihin dua juta sebulan. Empat kali lipat dari yang mulai Januari. Buat kebanyakan orang, angka ini udah nggak masuk akal, dan di sinilah paylater mulai kelihatan menggoda.",
+          "muncul": 3
+        },
+        "Jadi rahasia sinking fund bukan di besarnya setoran, tapi di mulai lebih awal. Waktu yang panjang bikin setoran tiap bulannya terasa ringan."
+      ]
+    },
+    {
+      "type": "hook",
+      "warna": "gold",
+      "ikon": "📆",
+      "items": [
+        "Liburan Desember 2027?",
+        {
+          "teks": "Mulai bulan depan: Rp500 rb",
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kabar baiknya, sekarang udah Desember. Artinya, kalau kamu mau liburan di akhir tahun depan, waktumu masih dua belas bulan penuh.",
+          "muncul": 1
+        },
+        {
+          "teks": "Mulai gajian bulan depan, sisihkan lima ratus ribu, dan liburan tahun depan bisa dibayar tunai tanpa satu rupiah pun bunga.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Mulai minggu ini, 3 langkah",
+      "warna": "gold",
+      "items": [
+        {
+          "ikon": "📝",
+          "teks": "Tulis 1 tujuan + biaya + bulan berangkat"
+        },
+        {
+          "ikon": "➗",
+          "teks": "Bagi biaya dengan jumlah bulan"
+        },
+        {
+          "ikon": "🔁",
+          "teks": "Pasang autodebet di gajian berikutnya"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Biar nggak cuma jadi niat, lakukan tiga langkah ini minggu ini juga. Satu, tulis satu tujuan, perkiraan biayanya, dan bulan berangkatnya. Satu aja dulu, jangan langsung lima.",
+          "muncul": 1
+        },
+        {
+          "teks": "Dua, bagi biayanya dengan jumlah bulan sampai berangkat. Itu setoranmu.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tiga, pasang autodebet ke rekening terpisah, mulai gajian berikutnya. Selesai. Sisanya biar waktu yang bekerja.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Bukan cuma liburan",
+      "nomor": "BAGIAN 3",
+      "judul_besar": "Bukan cuma buat liburan",
+      "ikon": "🗂️",
+      "warna": "green",
+      "baris": [
+        "Bagian ketiga. Sinking fund ini bukan cuma buat liburan."
+      ]
+    },
+    {
+      "type": "donut",
+      "judul": "Pengeluaran tahunan yang pasti datang",
+      "tengah": "Rp10,8 jt",
+      "warna": "green",
+      "catatan_kecil": "Contoh ilustrasi.",
+      "items": [
+        {
+          "label": "Liburan akhir tahun",
+          "nilai": 6000000,
+          "warna": "blue",
+          "sub": "Rp6 jt"
+        },
+        {
+          "label": "Lebaran & mudik",
+          "nilai": 3000000,
+          "warna": "green",
+          "sub": "Rp3 jt"
+        },
+        {
+          "label": "Pajak & servis motor",
+          "nilai": 1200000,
+          "warna": "gold",
+          "sub": "Rp1,2 jt"
+        },
+        {
+          "label": "Kado & ulang tahun",
+          "nilai": 600000,
+          "warna": "purple",
+          "sub": "Rp0,6 jt"
+        }
+      ],
+      "baris": [
+        "Coba ingat-ingat, pengeluaran apa aja yang datangnya pasti tiap tahun, tapi selalu bikin kaget. Bagian biru, liburan akhir tahun, enam juta.",
+        "Bagian hijau, Lebaran dan mudik, misalnya tiga juta, di luar THR.",
+        "Bagian kuning, pajak dan servis motor, satu koma dua juta setahun.",
+        "Dan bagian ungu, kado ulang tahun, kondangan, dan acara keluarga, enam ratus ribu. Totalnya sepuluh koma delapan juta rupiah setahun. Bukan kejadian darurat, karena kamu tahu semuanya pasti datang.",
+        "Kalau ditulis, kamu bisa siap jauh-jauh hari."
+      ]
+    },
+    {
+      "type": "angka",
+      "label": "Rp10,8 juta ÷ 12 bulan",
+      "nilai": 900000,
+      "format": "rp",
+      "warna": "green",
+      "catatan": "Disisihkan tiap bulan, semua pengeluaran tahunan aman",
+      "baris": [
+        "Kalau semua itu dibagi dua belas bulan,",
+        {
+          "teks": "hasilnya sembilan ratus ribu rupiah sebulan. Kelihatannya besar, tapi bandingkan dengan alternatifnya: tiap bulan tertentu kamu panik, ambil dana darurat, atau gesek kartu kredit. Dengan sinking fund, bulan Lebaran dan bulan liburan rasanya sama tenangnya dengan bulan biasa.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Setoran bulanan per tujuan (total Rp900 rb)",
+      "format": "rp",
+      "warna": "green",
+      "maks": 550000,
+      "catatan_kecil": "Contoh ilustrasi.",
+      "items": [
+        {
+          "label": "Liburan",
+          "nilai": 500000,
+          "warna": "blue"
+        },
+        {
+          "label": "Lebaran & mudik",
+          "nilai": 250000,
+          "warna": "green"
+        },
+        {
+          "label": "Pajak & servis motor",
+          "nilai": 100000,
+          "warna": "gold"
+        },
+        {
+          "label": "Kado & acara",
+          "nilai": 50000,
+          "warna": "purple"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau dipecah per tujuan, kelihatan lebih jelas. Liburan lima ratus ribu sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Lebaran dan mudik dua ratus lima puluh ribu.",
+          "muncul": 2
+        },
+        {
+          "teks": "Pajak dan servis motor seratus ribu.",
+          "muncul": 3
+        },
+        {
+          "teks": "Kado dan acara keluarga lima puluh ribu. Masing-masing punya kantongnya sendiri. Jadi waktu tagihan pajak motor datang, kamu tinggal ambil dari kantong pajak motor, tanpa ganggu tabungan liburan.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Cara menyimpan sinking fund",
+      "warna": "green",
+      "items": [
+        {
+          "ikon": "🏦",
+          "teks": "Pisahkan dari rekening gaji"
+        },
+        {
+          "ikon": "🏷️",
+          "teks": "Beri nama: \"Liburan Des 2027\""
+        },
+        {
+          "ikon": "🔁",
+          "teks": "Autodebet di tanggal gajian"
+        },
+        {
+          "ikon": "🚫",
+          "teks": "Jangan dipakai untuk tujuan lain"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Supaya berhasil, ada empat aturan menyimpan. Satu, pisahkan dari rekening gaji. Bisa rekening tabungan kedua, atau fitur kantong terpisah yang sekarang banyak tersedia di bank yang diawasi OJK.",
+          "muncul": 1
+        },
+        {
+          "teks": "Dua, kasih nama yang jelas, misalnya liburan Desember dua ribu dua puluh tujuh. Uang yang punya nama jauh lebih susah dipakai buat jajan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tiga, pasang autodebet di tanggal gajian. Kamu nggak perlu ingat, dan nggak perlu tergoda.",
+          "muncul": 3
+        },
+        {
+          "teks": "Dan empat, jangan dipakai buat tujuan lain. Kalau ada kejadian darurat, pakai dana darurat, bukan uang liburan.",
+          "muncul": 4
+        },
+        "Kalau tujuannya masih lama, misalnya lebih dari setahun, sebagian bisa ditaruh di produk berisiko rendah yang terdaftar dan diawasi OJK. Tapi untuk tujuan di bawah setahun, cukup tabungan terpisah aja."
+      ]
+    },
+    {
+      "type": "batang",
+      "bab": "Kesalahan yang bikin habis duluan",
+      "judul": "Saldo tabungan liburan di bulan Desember",
+      "format": "jt",
+      "warna": "red",
+      "maks": 6500000,
+      "catatan_kecil": "Ilustrasi: kepakai rata-rata Rp150 rb/bulan kalau dicampur rekening harian.",
+      "items": [
+        {
+          "label": "Rekening terpisah",
+          "nilai": 6000000,
+          "warna": "green"
+        },
+        {
+          "label": "Dicampur rekening harian",
+          "nilai": 4200000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Nah, ini kesalahan yang dijanjikan di awal: tabungan liburan dicampur di rekening harian. Kalau dipisah, di bulan Desember saldonya utuh, enam juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau dicampur, tiap bulan pasti ada aja yang kepakai tanpa sadar. Ongkir, jajan, promo. Anggap rata-rata seratus lima puluh ribu sebulan. Di bulan Desember, yang tersisa cuma empat koma dua juta.",
+          "muncul": 2
+        },
+        "Kurang satu koma delapan juta, dan biasanya kekurangannya ditutup pakai paylater. Kita balik lagi ke batang merah di awal video. Jadi pisahkan dari hari pertama.",
+        "Satu kebiasaan kecil, dampaknya satu koma delapan juta. Itulah kenapa rekening terpisah jadi aturan nomor satu."
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "Ringkasan",
+      "warna": "green",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi keuangan, bukan rekomendasi produk tertentu. Angka bunga dan biaya hanya ilustrasi.",
+      "items": [
+        "Nabung dulu, baru liburan",
+        "Tentukan tujuan, jumlah, dan waktu",
+        "Total biaya ÷ jumlah bulan = setoran",
+        "Mulai lebih awal, setoran lebih ringan",
+        "Simpan di rekening terpisah + autodebet"
+      ],
+      "baris": [
+        {
+          "teks": "Kita ringkas. Satu, nabung dulu, baru liburan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Dua, tentukan tujuan, jumlah, dan waktunya dengan jelas.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tiga, total biaya dibagi jumlah bulan, itu setoranmu.",
+          "muncul": 3
+        },
+        {
+          "teks": "Empat, mulai lebih awal supaya setorannya ringan.",
+          "muncul": 4
+        },
+        {
+          "teks": "Dan lima, simpan di rekening terpisah dengan autodebet.",
+          "muncul": 5
+        },
+        "Kalau kamu punya usaha kecil atau pengin jualan kopi, video berikutnya kita hitung harga pokok dan harga jualnya. Subscribe biar nggak ketinggalan.",
+        "Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "red",
+      "ikon": "🏖️",
+      "items": [
+        "Liburan Rp6 juta pakai paylater,",
+        {
+          "teks": "bahaya?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Liburan enam juta pakai paylater, emang bahaya?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Liburan Rp6 juta",
+      "format": "jt",
+      "warna": "red",
+      "maks": 9000000,
+      "catatan_kecil": "Ilustrasi: bunga flat 3%/bulan × 12 + biaya layanan 1%.",
+      "items": [
+        {
+          "label": "Bayar tunai",
+          "nilai": 6000000,
+          "warna": "green"
+        },
+        {
+          "label": "Paylater 12 bulan",
+          "nilai": 8220000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau bayar tunai dari tabungan, enam juta. Selesai.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau pakai paylater dua belas bulan, totalnya delapan koma dua juta. Liburannya tiga hari, cicilannya setahun.",
+          "muncul": 2
+        },
+        "Padahal ada cara liburan tanpa bunga sama sekali. Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "green",
+      "ikon": "🪣",
+      "items": [
+        "Nabung Rp500 ribu/bulan,",
+        {
+          "teks": "Desember jadi berapa?",
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Nabung lima ratus ribu sebulan, Desember jadi berapa?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "hanya_shorts": true,
+      "judul": "Nabung Rp500 rb/bulan",
+      "format": "jt",
+      "maks": 7000000,
+      "catatan_kecil": "Ilustrasi, tanpa bunga tabungan.",
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Tabungan liburan",
+          "warna": "green",
+          "data": [
+            500000,
+            1000000,
+            1500000,
+            2000000,
+            2500000,
+            3000000,
+            3500000,
+            4000000,
+            4500000,
+            5000000,
+            5500000,
+            6000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Mulai Januari, sisihkan lima ratus ribu tiap gajian. Garisnya naik pelan, tiap bulan.",
+          "muncul": 1
+        },
+        "Di bulan Desember, enam juta rupiah. Cukup buat liburan keluarga, dibayar tunai, tanpa bunga.",
+        "Tapi ada satu kesalahan yang bikin tabungan ini habis duluan. Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "gold",
+      "ikon": "⏰",
+      "items": [
+        "Baru mulai nabung Oktober,",
+        {
+          "teks": "kok berat banget?",
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Baru mulai nabung liburan bulan Oktober, kok berat banget?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Target Rp6 juta di Desember",
+      "format": "rp",
+      "warna": "gold",
+      "maks": 2200000,
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Mulai Januari",
+          "nilai": 500000,
+          "warna": "green"
+        },
+        {
+          "label": "Mulai Juli",
+          "nilai": 1000000,
+          "warna": "gold"
+        },
+        {
+          "label": "Mulai Oktober",
+          "nilai": 2000000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Target enam juta. Mulai Januari, cukup lima ratus ribu sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Mulai Juli, satu juta sebulan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Mulai Oktober, dua juta sebulan. Empat kali lipat.",
+          "muncul": 3
+        },
+        "Untungnya, ada cara bikin semua pengeluaran tahunan terasa ringan. Lengkapnya di video Hitung Dulu."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        19,
+        20
+      ],
+      "judul": "Liburan Rp6 Juta Pakai Paylater, Bahaya? #shorts"
+    },
+    {
+      "adegan": [
+        21,
+        22
+      ],
+      "judul": "Nabung Rp500 Ribu/Bulan, Desember Jadi Berapa? #shorts"
+    },
+    {
+      "adegan": [
+        23,
+        24
+      ],
+      "judul": "Baru Nabung Liburan Bulan Oktober, Kok Berat? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "LIBURAN RP6 JT PAYLATER",
+        {
+          "teks": "BAHAYA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "SINKING FUND",
+      "emojis": [
+        "🏖️"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "NABUNG RP500 RB/BULAN",
+        {
+          "teks": "DESEMBER LIBURAN?",
+          "warna": "green"
+        }
+      ],
+      "sorot": "SINKING FUND",
+      "emojis": [
+        "🪣"
+      ],
+      "warna": "green"
+    },
+    {
+      "baris": [
+        "LIBURAN RP6 JUTA",
+        {
+          "teks": "BAYAR RP8,2 JT?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "TANPA UTANG",
+      "emojis": [
+        "✈️"
+      ],
+      "warna": "red"
+    }
+  ],
+  "youtube": {
+    "judul": "Liburan Akhir Tahun Pakai Paylater Rp6 Juta, Bahaya?",
+    "judul_alternatif": [
+      "Liburan Rp6 Juta Tanpa Utang: Cara Hitung Sinking Fund",
+      "Nabung Rp500 Ribu/Bulan, Desember Bisa Liburan Tunai"
+    ],
+    "deskripsi": "Liburan akhir tahun tanpa utang dengan sinking fund: bandingkan liburan Rp6 juta pakai paylater vs nabung dulu, cara hitung setoran bulanan, dan cara menyimpannya.\n\nDi video ini kita hitung liburan Rp6 juta yang dicicil paylater 12 bulan (total Rp8,2 juta) dibanding nabung Rp500 ribu per bulan, apa itu sinking fund, contoh rincian biaya liburan, akibat telat mulai menabung, sinking fund untuk pengeluaran tahunan lain (Lebaran, pajak motor, kado), cara menyimpannya, dan satu kesalahan yang bikin tabungan liburan habis duluan.\n\nDisclaimer: Video ini adalah konten edukasi keuangan, bukan rekomendasi produk tertentu. Angka bunga, biaya layanan, dan harga hanya ilustrasi. Gunakan layanan keuangan yang terdaftar dan diawasi OJK.",
+    "hashtag": [
+      "#sinkingfund",
+      "#keuangan",
+      "#liburanhemat"
+    ],
+    "tag": [
+      "sinking fund",
+      "liburan akhir tahun",
+      "liburan tanpa utang",
+      "nabung untuk liburan",
+      "liburan pakai paylater",
+      "cara menabung",
+      "tabungan bertujuan",
+      "pengeluaran tahunan",
+      "mengatur keuangan",
+      "keuangan pribadi",
+      "budget liburan"
+    ],
+    "komentar_sematan": "Tahun depan kamu mau nabung untuk tujuan apa? Liburan, mudik, gadget, atau yang lain? Tulis tujuan dan targetnya di komentar 👇",
+    "playlist": "Tabungan & Dana Darurat"
+  }
+}
