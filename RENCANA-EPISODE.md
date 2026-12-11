@@ -19,7 +19,7 @@ Tanggal hari raya 2027 masih perkiraan.
 | k005 | Sab 05 Dec 2026 | Bunga Majemuk: Kenapa Mulai Umur 20-an Penting | Investasi | Grafik mulai umur 22 vs 32 dengan setoran sama; peran waktu | selesai |
 | k006 | Sel 08 Dec 2026 | Mencatat Pengeluaran 5 Menit Sehari | Budget | Metode catat harian, kategori sederhana, review mingguan | selesai |
 | k007 | Sab 12 Dec 2026 | Melunasi Utang: Snowball vs Avalanche | Utang | Simulasi 3 utang, urutan pelunasan, total bunga yang dihemat | video siap |
-| k008 | Sel 15 Dec 2026 | Liburan Akhir Tahun Tanpa Utang (Sinking Fund) | Tabungan | Konsep sinking fund, hitung tabungan per bulan untuk tujuan tertentu | belum |
+| k008 | Sel 15 Dec 2026 | Liburan Akhir Tahun Tanpa Utang (Sinking Fund) | Tabungan | Konsep sinking fund, hitung tabungan per bulan untuk tujuan tertentu | video siap |
 | k009 | Sab 19 Dec 2026 | Hitung HPP & Harga Jual (Contoh Usaha Kopi) | Bisnis/UMKM | Rincian bahan per cup, biaya tetap, margin, harga jual | belum |
 | k010 | Sel 22 Dec 2026 | Evaluasi Keuangan Akhir Tahun: 5 Pertanyaan | Budget | Net worth sederhana, rasio tabungan, utang, tujuan tercapai | belum |
 | k011 | Sab 26 Dec 2026 | Resolusi Keuangan yang Realistis | Perencanaan | Tujuan SMART, pecah tujuan tahunan jadi bulanan | belum |
