@@ -1,0 +1,81 @@
+NASKAH REKAMAN — Hitung HPP & Harga Jual Usaha Kopi
+Total 73 baris. Bacalah dengan santai, yakin, dan jelas — seperti menjelaskan ke teman sambil ngopi. Tempo sedang, jangan terburu-buru.
+
+CARA 1 (paling mudah): rekam semuanya dalam SATU file, beri jeda ±2 detik di antara setiap baris.
+   Simpan sebagai: rekaman/k009.m4a
+CARA 2: rekam per baris, simpan dengan nomor barisnya.
+   Contoh: rekaman/k009/001.m4a, rekaman/k009/002.m4a, ...
+
+[001] Jual es kopi lima belas ribu, sehari laku tiga puluh cup. Kelihatannya laris. Tapi akhir bulan, malah rugi.
+[002] Di akhir, ada satu cara hitung harga yang bikin banyak usaha rugi tanpa sadar.
+[003] Kita mulai dari bahan untuk satu cup es kopi susu. Batang paling tinggi, espresso delapan belas gram. Kalau biji kopinya dua ratus lima puluh ribu sekilo, itu empat ribu lima ratus rupiah per cup.
+[004] Susu seratus lima puluh mili, tiga ribu rupiah.
+[005] Cup, tutup, dan sedotan, seribu lima ratus. Ini yang sering lupa dihitung.
+[006] Gula aren seribu,
+[007] dan es batu lima ratus. Totalnya sepuluh ribu lima ratus rupiah per cup. Banyak orang berhenti di sini, lalu mikir, jual lima belas ribu udah untung empat ribu lima ratus. Padahal hitungannya belum selesai.
+[008] Selain bahan, ada biaya yang tetap keluar tiap bulan, laku atau nggak laku. Bagian biru, gaji satu barista, dua juta rupiah. Kalau kamu yang jaga sendiri, tetap hitung gajimu, karena waktumu juga ada harganya.
+[009] Bagian kuning, sewa tempat atau booth, satu setengah juta.
+[010] Bagian hijau, listrik dan air, lima ratus ribu.
+[011] Dan bagian ungu, penyusutan mesin. Mesin kopi dua belas juta yang dipakai dua tahun, berarti tiap bulan nilainya turun lima ratus ribu. Kalau nggak disisihkan, waktu mesinnya rusak, kamu nggak punya uang buat ganti. Totalnya empat setengah juta rupiah sebulan.
+[012] Biaya tetap ini harus dibagi ke setiap cup yang terjual. Misalnya kamu jual tiga puluh cup sehari, buka dua puluh enam hari sebulan. Itu tujuh ratus delapan puluh cup.
+[013] Empat setengah juta dibagi tujuh ratus delapan puluh, sekitar lima ribu delapan ratus rupiah per cup. Jadi setiap cup yang kamu jual, harus ikut nanggung lima ribu delapan ratus rupiah biaya tetap.
+[014] Sekarang gabungkan. Bahan sepuluh ribu lima ratus,
+[015] ditambah biaya tetap lima ribu delapan ratus,
+[016] jadi harga pokok penjualan, atau HPP, sekitar enam belas ribu tiga ratus rupiah per cup.
+[017] Sekarang lihat batang terakhir, harga jual lima belas ribu. Lebih pendek dari HPP. Artinya, setiap cup yang kamu jual, kamu rugi sekitar seribu tiga ratus rupiah. Makin laris, makin rugi.
+[018] Kalau dihitung sebulan, hasilnya bikin kaget.
+[019] Rugi sekitar sembilan ratus sembilan puluh ribu rupiah sebulan. Padahal tiap hari laris, tiga puluh cup. Ini yang bikin banyak usaha kopi tutup dalam setahun: bukan karena sepi, tapi karena harganya salah dari awal.
+[020] Kabar baiknya, ini bisa diperbaiki cuma dengan menghitung ulang. Yuk kita cari harga yang tepat.
+[021] Bagian pertama. Jadi, harga jualnya harus berapa?
+[022] Kita coba beberapa harga, dengan penjualan yang sama, tujuh ratus delapan puluh cup sebulan. Jual delapan belas ribu, labanya cuma sekitar satu koma tiga juta sebulan.
+[023] Jual dua puluh ribu, sekitar dua koma sembilan juta.
+[024] Jual dua puluh lima ribu, labanya lompat jadi sekitar enam koma delapan juta.
+[025] Dan tiga puluh ribu, sepuluh koma tujuh juta. Selisih harga lima ribu per cup, bedanya bisa hampir empat juta sebulan. Tentu harga tinggi cuma bisa jalan kalau pembelinya mau bayar segitu, jadi tetap cek harga kompetitor di sekitarmu.
+[026] Kalau takut harga naik bikin pembeli kabur, naikkan nilainya juga: ukuran gelas yang lebih pas, rasa yang konsisten, atau pelayanan yang cepat.
+[027] Cara hitung yang lebih aman: mulai dari HPP penuh, lalu tentukan margin, yaitu berapa persen dari harga jual yang mau kamu jadikan laba.
+[028] Kalau mau margin tiga puluh lima persen, rumusnya HPP dibagi satu dikurangi nol koma tiga lima. Enam belas ribu tiga ratus dibagi nol koma enam lima, sekitar dua puluh lima ribu rupiah. Dari dua puluh lima ribu itu, sekitar delapan ribu tujuh ratus adalah laba per cup.
+[029] Biar kebayang, coba lihat ke mana perginya uang dua puluh lima ribu dari satu cup. Bagian biru, sepuluh ribu lima ratus, balik lagi buat beli bahan.
+[030] Bagian kuning, lima ribu delapan ratus, buat bayar sewa, gaji, listrik, dan tabungan ganti mesin.
+[031] Dan bagian hijau, delapan ribu tujuh ratus, itu laba yang benar-benar milik usahamu. Sebagian bisa diputar buat promosi atau tambah menu, sebagian jadi keuntungan pemilik. Jangan dicampur dengan uang pribadi, ya.
+[032] Bagian kedua. Dengan harga dua puluh lima ribu, sehari harus laku berapa supaya nggak rugi?
+[033] Lihat garis merah, total biaya. Garis ini nggak mulai dari nol, tapi dari empat setengah juta, karena biaya tetap tetap keluar walaupun nggak ada yang beli.
+[034] Garis hijau, pendapatan. Mulai dari nol, tapi naiknya lebih curam, karena tiap cup kamu dapat dua puluh lima ribu, sementara biaya bahannya cuma sepuluh ribu lima ratus.
+[035] Dua garis ini bersilangan di sekitar dua belas cup sehari. Itu titik impas. Di bawah dua belas cup, kamu rugi. Di atas dua belas cup, setiap cup tambahan jadi laba. Jadi target harianmu jelas: minimal dua belas cup cuma buat balik modal.
+[036] Harga jual juga menentukan seberapa keras kamu harus jualan. Kalau jual dua puluh ribu, titik impasnya sekitar delapan belas cup sehari.
+[037] Dua puluh lima ribu, sekitar dua belas cup.
+[038] Tiga puluh ribu, cuma sekitar sembilan cup. Makin tipis laba per cup, makin banyak yang harus terjual cuma buat balik modal. Harga murah bukan berarti usahamu lebih aman, justru sebaliknya.
+[039] Titik impas ini bisa langsung dipakai. Pertama, jadikan target harian minimal. Tulis di tempat yang kelihatan: dua belas cup.
+[040] Kedua, catat penjualan tiap hari, jangan cuma kira-kira.
+[041] Ketiga, kalau tiga hari berturut-turut di bawah target, langsung evaluasi. Lokasinya, jam bukanya, atau promosinya.
+[042] Dan keempat, kalau mau titik impasnya turun, kecilkan biaya tetap, misalnya cari sewa yang lebih murah. Jangan turunkan kualitas bahan, karena itu yang bikin pembeli balik lagi.
+[043] Dengan angka yang jelas, kamu bisa ambil keputusan pakai data, bukan pakai perasaan.
+[044] Bagian ketiga. Kalau jualan lewat aplikasi ojek online, hitungannya beda lagi.
+[045] Jual langsung di booth dua puluh lima ribu, laba per cup sekitar delapan ribu tujuh ratus.
+[046] Tapi lewat aplikasi, ada potongan komisi. Anggap dua puluh persen, ini angka ilustrasi. Harga dua puluh lima ribu, yang kamu terima cuma dua puluh ribu. Labanya tinggal tiga ribu tujuh ratus. Turun lebih dari setengah.
+[047] Makanya banyak usaha pasang harga lebih tinggi di aplikasi, misalnya tiga puluh ribu. Setelah dipotong, terima dua puluh empat ribu, labanya tujuh ribu tujuh ratus. Mendekati jual langsung. Selalu hitung potongan aplikasi sebelum menentukan harga di sana.
+[048] Dan jangan lupa promo diskon di aplikasi. Kalau ikut promo, potongannya biasanya ditanggung sebagian oleh penjual, jadi labanya bisa makin tipis lagi.
+[049] Nah, ini kesalahan yang dijanjikan di awal: menghitung harga dari biaya bahan aja. Di kiri, bahan sepuluh ribu lima ratus. Di kanan, HPP penuh enam belas ribu tiga ratus, sudah termasuk biaya tetap.
+[050] Cara di kiri, bahan ditambah empat puluh persen, hasilnya empat belas ribu tujuh ratus. Kedengarannya untung empat puluh persen. Cara di kanan, HPP penuh dengan margin tiga puluh lima persen, dua puluh lima ribu.
+[051] Padahal empat belas ribu tujuh ratus itu masih di bawah HPP. Setiap cup rugi. Sementara di kanan, setiap cup benar-benar untung sekitar delapan ribu tujuh ratus.
+[052] Yang bikin bahaya, cara di kiri terasa untung setiap hari, karena uang di laci selalu lebih banyak dari belanja bahan. Kerugiannya baru kelihatan waktu bayar sewa, gaji, dan mesin rusak. Jadi selalu hitung dari HPP penuh.
+[053] Kita ringkas. Satu, hitung bahan per cup sampai detail, termasuk cup dan sedotan.
+[054] Dua, masukkan biaya tetap, termasuk gajimu sendiri dan penyusutan mesin.
+[055] Tiga, tentukan harga dari HPP penuh dibagi satu dikurangi margin.
+[056] Empat, ketahui titik impas harianmu.
+[057] Dan lima, hitung potongan aplikasi sebelum jualan online.
+[058] Akhir tahun udah dekat. Di video berikutnya, kita evaluasi keuangan setahun lewat lima pertanyaan sederhana. Subscribe biar nggak ketinggalan.
+[059] Ingat, apa pun keputusan keuanganmu, hitung dulu.
+[060] Jual kopi lima belas ribu, laku tiga puluh cup, kok rugi?
+[061] Bahan satu cup, sepuluh ribu lima ratus.
+[062] Tapi ada sewa, gaji, listrik, dan mesin. Dibagi per cup, lima ribu delapan ratus.
+[063] Total enam belas ribu tiga ratus. Dijual lima belas ribu, tiap cup rugi.
+[064] Terus harganya harus berapa? Lengkapnya di video Hitung Dulu.
+[065] Jual kopi dua puluh lima ribu, sehari harus laku berapa?
+[066] Garis merah, total biaya. Mulai empat setengah juta, karena sewa dan gaji tetap jalan.
+[067] Garis hijau, pendapatan. Dua garis ini bersilangan di sekitar dua belas cup sehari. Di bawah itu rugi, di atasnya untung.
+[068] Tapi ada satu cara hitung harga yang bikin rugi tanpa sadar. Lengkapnya di video Hitung Dulu.
+[069] Harga jual dari bahan ditambah empat puluh persen, bahaya?
+[070] Bahan sepuluh ribu lima ratus, ditambah empat puluh persen, jadi empat belas ribu tujuh ratus.
+[071] Padahal HPP penuhnya, termasuk sewa dan gaji, enam belas ribu tiga ratus. Harga jualnya di bawah modal.
+[072] Harga yang aman, sekitar dua puluh lima ribu.
+[073] Kalau jualan lewat ojol, hitungannya beda lagi. Lengkapnya di video Hitung Dulu.

@@ -1,0 +1,892 @@
+{
+  "id": "k009",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Hitung HPP & Harga Jual Usaha Kopi",
+  "musik_seed": 101,
+  "adegan": [
+    {
+      "type": "hook",
+      "warna": "red",
+      "ikon": "☕",
+      "items": [
+        "Kopi Rp15 ribu, laku 30 cup/hari,",
+        {
+          "teks": "kok malah rugi?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Jual es kopi lima belas ribu, sehari laku tiga puluh cup. Kelihatannya laris. Tapi akhir bulan, malah rugi.",
+          "muncul": 2
+        },
+        "Di akhir, ada satu cara hitung harga yang bikin banyak usaha rugi tanpa sadar."
+      ]
+    },
+    {
+      "type": "batang",
+      "bab": "Biaya bahan per cup",
+      "judul": "Bahan 1 cup es kopi susu",
+      "format": "rp",
+      "warna": "blue",
+      "maks": 5000,
+      "catatan_kecil": "Contoh ilustrasi. Harga bahan berbeda tiap daerah dan pemasok.",
+      "items": [
+        {
+          "label": "Espresso 18 g",
+          "nilai": 4500,
+          "warna": "blue"
+        },
+        {
+          "label": "Susu 150 ml",
+          "nilai": 3000,
+          "warna": "blue"
+        },
+        {
+          "label": "Cup, tutup, sedotan",
+          "nilai": 1500,
+          "warna": "gold"
+        },
+        {
+          "label": "Gula aren",
+          "nilai": 1000,
+          "warna": "gold"
+        },
+        {
+          "label": "Es batu",
+          "nilai": 500,
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kita mulai dari bahan untuk satu cup es kopi susu. Batang paling tinggi, espresso delapan belas gram. Kalau biji kopinya dua ratus lima puluh ribu sekilo, itu empat ribu lima ratus rupiah per cup.",
+          "muncul": 1
+        },
+        {
+          "teks": "Susu seratus lima puluh mili, tiga ribu rupiah.",
+          "muncul": 2
+        },
+        {
+          "teks": "Cup, tutup, dan sedotan, seribu lima ratus. Ini yang sering lupa dihitung.",
+          "muncul": 3
+        },
+        {
+          "teks": "Gula aren seribu,",
+          "muncul": 4
+        },
+        {
+          "teks": "dan es batu lima ratus. Totalnya sepuluh ribu lima ratus rupiah per cup. Banyak orang berhenti di sini, lalu mikir, jual lima belas ribu udah untung empat ribu lima ratus. Padahal hitungannya belum selesai.",
+          "muncul": 5
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "bab": "Biaya tetap yang sering lupa",
+      "judul": "Biaya tetap per bulan",
+      "tengah": "Rp4,5 jt",
+      "warna": "gold",
+      "catatan_kecil": "Contoh ilustrasi untuk booth kopi kecil.",
+      "items": [
+        {
+          "label": "Gaji 1 barista",
+          "nilai": 2000000,
+          "warna": "blue",
+          "sub": "Rp2 jt"
+        },
+        {
+          "label": "Sewa tempat",
+          "nilai": 1500000,
+          "warna": "gold",
+          "sub": "Rp1,5 jt"
+        },
+        {
+          "label": "Listrik & air",
+          "nilai": 500000,
+          "warna": "green",
+          "sub": "Rp500 rb"
+        },
+        {
+          "label": "Penyusutan mesin",
+          "nilai": 500000,
+          "warna": "purple",
+          "sub": "Rp500 rb"
+        }
+      ],
+      "baris": [
+        "Selain bahan, ada biaya yang tetap keluar tiap bulan, laku atau nggak laku. Bagian biru, gaji satu barista, dua juta rupiah. Kalau kamu yang jaga sendiri, tetap hitung gajimu, karena waktumu juga ada harganya.",
+        "Bagian kuning, sewa tempat atau booth, satu setengah juta.",
+        "Bagian hijau, listrik dan air, lima ratus ribu.",
+        "Dan bagian ungu, penyusutan mesin. Mesin kopi dua belas juta yang dipakai dua tahun, berarti tiap bulan nilainya turun lima ratus ribu. Kalau nggak disisihkan, waktu mesinnya rusak, kamu nggak punya uang buat ganti. Totalnya empat setengah juta rupiah sebulan."
+      ]
+    },
+    {
+      "type": "rumus",
+      "judul": "Biaya tetap per cup",
+      "warna": "gold",
+      "catatan_kecil": "30 cup/hari × 26 hari buka = 780 cup/bulan.",
+      "items": [
+        {
+          "teks": "Rp4.500.000 ÷ 780 cup",
+          "hasil": "± Rp5.800/cup",
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        "Biaya tetap ini harus dibagi ke setiap cup yang terjual. Misalnya kamu jual tiga puluh cup sehari, buka dua puluh enam hari sebulan. Itu tujuh ratus delapan puluh cup.",
+        {
+          "teks": "Empat setengah juta dibagi tujuh ratus delapan puluh, sekitar lima ribu delapan ratus rupiah per cup. Jadi setiap cup yang kamu jual, harus ikut nanggung lima ribu delapan ratus rupiah biaya tetap.",
+          "muncul": 1
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "HPP sebenarnya per cup",
+      "format": "rp",
+      "warna": "red",
+      "maks": 17000,
+      "catatan_kecil": "Ilustrasi pada penjualan 30 cup/hari.",
+      "items": [
+        {
+          "label": "Bahan",
+          "nilai": 10500,
+          "warna": "blue"
+        },
+        {
+          "label": "Biaya tetap",
+          "nilai": 5800,
+          "warna": "gold"
+        },
+        {
+          "label": "HPP total",
+          "nilai": 16300,
+          "warna": "red"
+        },
+        {
+          "label": "Harga jual awal",
+          "nilai": 15000,
+          "warna": "purple"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Sekarang gabungkan. Bahan sepuluh ribu lima ratus,",
+          "muncul": 1
+        },
+        {
+          "teks": "ditambah biaya tetap lima ribu delapan ratus,",
+          "muncul": 2
+        },
+        {
+          "teks": "jadi harga pokok penjualan, atau HPP, sekitar enam belas ribu tiga ratus rupiah per cup.",
+          "muncul": 3
+        },
+        {
+          "teks": "Sekarang lihat batang terakhir, harga jual lima belas ribu. Lebih pendek dari HPP. Artinya, setiap cup yang kamu jual, kamu rugi sekitar seribu tiga ratus rupiah. Makin laris, makin rugi.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "label": "Jual Rp15 rb × 780 cup: rugi per bulan",
+      "nilai": "± Rp990 ribu",
+      "warna": "red",
+      "catatan": "Padahal setiap hari laku 30 cup",
+      "baris": [
+        "Kalau dihitung sebulan, hasilnya bikin kaget.",
+        {
+          "teks": "Rugi sekitar sembilan ratus sembilan puluh ribu rupiah sebulan. Padahal tiap hari laris, tiga puluh cup. Ini yang bikin banyak usaha kopi tutup dalam setahun: bukan karena sepi, tapi karena harganya salah dari awal.",
+          "muncul": 2
+        },
+        "Kabar baiknya, ini bisa diperbaiki cuma dengan menghitung ulang. Yuk kita cari harga yang tepat."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Menentukan harga jual",
+      "nomor": "BAGIAN 1",
+      "judul_besar": "Menentukan harga jual",
+      "ikon": "🏷️",
+      "warna": "green",
+      "baris": [
+        "Bagian pertama. Jadi, harga jualnya harus berapa?"
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Laba per bulan di berbagai harga (780 cup)",
+      "format": "jt",
+      "warna": "green",
+      "maks": 11000000,
+      "catatan_kecil": "Ilustrasi: HPP total ± Rp16.300/cup, 780 cup/bulan.",
+      "items": [
+        {
+          "label": "Jual Rp18 rb",
+          "nilai": 1350000,
+          "warna": "gold"
+        },
+        {
+          "label": "Jual Rp20 rb",
+          "nilai": 2910000,
+          "warna": "gold"
+        },
+        {
+          "label": "Jual Rp25 rb",
+          "nilai": 6810000,
+          "warna": "green"
+        },
+        {
+          "label": "Jual Rp30 rb",
+          "nilai": 10710000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kita coba beberapa harga, dengan penjualan yang sama, tujuh ratus delapan puluh cup sebulan. Jual delapan belas ribu, labanya cuma sekitar satu koma tiga juta sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Jual dua puluh ribu, sekitar dua koma sembilan juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Jual dua puluh lima ribu, labanya lompat jadi sekitar enam koma delapan juta.",
+          "muncul": 3
+        },
+        {
+          "teks": "Dan tiga puluh ribu, sepuluh koma tujuh juta. Selisih harga lima ribu per cup, bedanya bisa hampir empat juta sebulan. Tentu harga tinggi cuma bisa jalan kalau pembelinya mau bayar segitu, jadi tetap cek harga kompetitor di sekitarmu.",
+          "muncul": 4
+        },
+        "Kalau takut harga naik bikin pembeli kabur, naikkan nilainya juga: ukuran gelas yang lebih pas, rasa yang konsisten, atau pelayanan yang cepat."
+      ]
+    },
+    {
+      "type": "rumus",
+      "judul": "Harga jual dari HPP + margin",
+      "warna": "green",
+      "catatan_kecil": "Margin = bagian dari harga jual yang jadi laba.",
+      "items": [
+        {
+          "teks": "HPP Rp16.300 ÷ (1 − margin 35%)",
+          "hasil": "± Rp25.000",
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        "Cara hitung yang lebih aman: mulai dari HPP penuh, lalu tentukan margin, yaitu berapa persen dari harga jual yang mau kamu jadikan laba.",
+        {
+          "teks": "Kalau mau margin tiga puluh lima persen, rumusnya HPP dibagi satu dikurangi nol koma tiga lima. Enam belas ribu tiga ratus dibagi nol koma enam lima, sekitar dua puluh lima ribu rupiah. Dari dua puluh lima ribu itu, sekitar delapan ribu tujuh ratus adalah laba per cup.",
+          "muncul": 1
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "judul": "Ke mana uang Rp25.000 per cup?",
+      "tengah": "Rp25 rb",
+      "warna": "green",
+      "catatan_kecil": "Ilustrasi pada penjualan 30 cup/hari.",
+      "items": [
+        {
+          "label": "Bahan",
+          "nilai": 10500,
+          "warna": "blue",
+          "sub": "Rp10.500"
+        },
+        {
+          "label": "Biaya tetap",
+          "nilai": 5800,
+          "warna": "gold",
+          "sub": "Rp5.800"
+        },
+        {
+          "label": "Laba",
+          "nilai": 8700,
+          "warna": "green",
+          "sub": "Rp8.700"
+        }
+      ],
+      "baris": [
+        "Biar kebayang, coba lihat ke mana perginya uang dua puluh lima ribu dari satu cup. Bagian biru, sepuluh ribu lima ratus, balik lagi buat beli bahan.",
+        "Bagian kuning, lima ribu delapan ratus, buat bayar sewa, gaji, listrik, dan tabungan ganti mesin.",
+        "Dan bagian hijau, delapan ribu tujuh ratus, itu laba yang benar-benar milik usahamu. Sebagian bisa diputar buat promosi atau tambah menu, sebagian jadi keuntungan pemilik. Jangan dicampur dengan uang pribadi, ya."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Titik impas",
+      "nomor": "BAGIAN 2",
+      "judul_besar": "Sehari harus laku berapa?",
+      "ikon": "⚖️",
+      "warna": "blue",
+      "baris": [
+        "Bagian kedua. Dengan harga dua puluh lima ribu, sehari harus laku berapa supaya nggak rugi?"
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Pendapatan vs total biaya per bulan (Rp25 rb/cup)",
+      "format": "jt",
+      "maks": 20000000,
+      "catatan_kecil": "Ilustrasi: biaya tetap Rp4,5 jt + bahan Rp10.500/cup, buka 26 hari.",
+      "x": [
+        "0",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30 cup/hari"
+      ],
+      "items": [
+        {
+          "label": "Total biaya",
+          "warna": "red",
+          "data": [
+            4500000,
+            5865000,
+            7230000,
+            8595000,
+            9960000,
+            11325000,
+            12690000
+          ]
+        },
+        {
+          "label": "Pendapatan",
+          "warna": "green",
+          "data": [
+            0,
+            3250000,
+            6500000,
+            9750000,
+            13000000,
+            16250000,
+            19500000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Lihat garis merah, total biaya. Garis ini nggak mulai dari nol, tapi dari empat setengah juta, karena biaya tetap tetap keluar walaupun nggak ada yang beli.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, pendapatan. Mulai dari nol, tapi naiknya lebih curam, karena tiap cup kamu dapat dua puluh lima ribu, sementara biaya bahannya cuma sepuluh ribu lima ratus.",
+          "muncul": 2
+        },
+        "Dua garis ini bersilangan di sekitar dua belas cup sehari. Itu titik impas. Di bawah dua belas cup, kamu rugi. Di atas dua belas cup, setiap cup tambahan jadi laba. Jadi target harianmu jelas: minimal dua belas cup cuma buat balik modal."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Titik impas harian di berbagai harga",
+      "format": "",
+      "warna": "blue",
+      "maks": 20,
+      "catatan_kecil": "Ilustrasi: biaya tetap Rp4,5 jt/bulan, bahan Rp10.500/cup, buka 26 hari.",
+      "items": [
+        {
+          "label": "Jual Rp20 rb (cup/hari)",
+          "nilai": 18,
+          "warna": "red"
+        },
+        {
+          "label": "Jual Rp25 rb (cup/hari)",
+          "nilai": 12,
+          "warna": "gold"
+        },
+        {
+          "label": "Jual Rp30 rb (cup/hari)",
+          "nilai": 9,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Harga jual juga menentukan seberapa keras kamu harus jualan. Kalau jual dua puluh ribu, titik impasnya sekitar delapan belas cup sehari.",
+          "muncul": 1
+        },
+        {
+          "teks": "Dua puluh lima ribu, sekitar dua belas cup.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tiga puluh ribu, cuma sekitar sembilan cup. Makin tipis laba per cup, makin banyak yang harus terjual cuma buat balik modal. Harga murah bukan berarti usahamu lebih aman, justru sebaliknya.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Cara pakai titik impas",
+      "warna": "blue",
+      "items": [
+        {
+          "ikon": "🎯",
+          "teks": "Target harian minimal: 12 cup"
+        },
+        {
+          "ikon": "📊",
+          "teks": "Catat penjualan tiap hari"
+        },
+        {
+          "ikon": "🔔",
+          "teks": "3 hari di bawah target? Evaluasi"
+        },
+        {
+          "ikon": "💡",
+          "teks": "Turunkan biaya tetap, bukan kualitas"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Titik impas ini bisa langsung dipakai. Pertama, jadikan target harian minimal. Tulis di tempat yang kelihatan: dua belas cup.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kedua, catat penjualan tiap hari, jangan cuma kira-kira.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ketiga, kalau tiga hari berturut-turut di bawah target, langsung evaluasi. Lokasinya, jam bukanya, atau promosinya.",
+          "muncul": 3
+        },
+        {
+          "teks": "Dan keempat, kalau mau titik impasnya turun, kecilkan biaya tetap, misalnya cari sewa yang lebih murah. Jangan turunkan kualitas bahan, karena itu yang bikin pembeli balik lagi.",
+          "muncul": 4
+        },
+        "Dengan angka yang jelas, kamu bisa ambil keputusan pakai data, bukan pakai perasaan."
+      ]
+    },
+    {
+      "type": "judul",
+      "bab": "Jualan lewat ojol",
+      "nomor": "BAGIAN 3",
+      "judul_besar": "Jualan lewat ojol, hati-hati",
+      "ikon": "🛵",
+      "warna": "gold",
+      "baris": [
+        "Bagian ketiga. Kalau jualan lewat aplikasi ojek online, hitungannya beda lagi."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Laba per cup lewat aplikasi ojol",
+      "format": "rp",
+      "warna": "gold",
+      "maks": 9000,
+      "catatan_kecil": "Ilustrasi potongan aplikasi 20%. Besaran sebenarnya berbeda tiap aplikasi dan program.",
+      "items": [
+        {
+          "label": "Jual langsung Rp25 rb",
+          "nilai": 8700,
+          "warna": "green"
+        },
+        {
+          "label": "Ojol Rp25 rb (diterima Rp20 rb)",
+          "nilai": 3700,
+          "warna": "red"
+        },
+        {
+          "label": "Ojol Rp30 rb (diterima Rp24 rb)",
+          "nilai": 7700,
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Jual langsung di booth dua puluh lima ribu, laba per cup sekitar delapan ribu tujuh ratus.",
+          "muncul": 1
+        },
+        {
+          "teks": "Tapi lewat aplikasi, ada potongan komisi. Anggap dua puluh persen, ini angka ilustrasi. Harga dua puluh lima ribu, yang kamu terima cuma dua puluh ribu. Labanya tinggal tiga ribu tujuh ratus. Turun lebih dari setengah.",
+          "muncul": 2
+        },
+        {
+          "teks": "Makanya banyak usaha pasang harga lebih tinggi di aplikasi, misalnya tiga puluh ribu. Setelah dipotong, terima dua puluh empat ribu, labanya tujuh ribu tujuh ratus. Mendekati jual langsung. Selalu hitung potongan aplikasi sebelum menentukan harga di sana.",
+          "muncul": 3
+        },
+        "Dan jangan lupa promo diskon di aplikasi. Kalau ikut promo, potongannya biasanya ditanggung sebagian oleh penjual, jadi labanya bisa makin tipis lagi."
+      ]
+    },
+    {
+      "type": "banding",
+      "bab": "Kesalahan hitung harga",
+      "judul": "Kesalahan: markup dari bahan saja",
+      "kiri": {
+        "judul": "Markup dari bahan",
+        "ikon": "❌",
+        "warna": "red"
+      },
+      "kanan": {
+        "judul": "Dari HPP penuh",
+        "ikon": "✅",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Bahan Rp10.500",
+          "kanan": "HPP Rp16.300"
+        },
+        {
+          "kiri": "+ 40% = Rp14.700",
+          "kanan": "Margin 35% = Rp25.000"
+        },
+        {
+          "kiri": "Di bawah HPP → rugi",
+          "kanan": "Laba ± Rp8.700/cup"
+        },
+        {
+          "kiri": "Terasa untung, padahal rugi",
+          "kanan": "Untung yang benar-benar ada"
+        }
+      ],
+      "baris": [
+        "Nah, ini kesalahan yang dijanjikan di awal: menghitung harga dari biaya bahan aja. Di kiri, bahan sepuluh ribu lima ratus. Di kanan, HPP penuh enam belas ribu tiga ratus, sudah termasuk biaya tetap.",
+        "Cara di kiri, bahan ditambah empat puluh persen, hasilnya empat belas ribu tujuh ratus. Kedengarannya untung empat puluh persen. Cara di kanan, HPP penuh dengan margin tiga puluh lima persen, dua puluh lima ribu.",
+        "Padahal empat belas ribu tujuh ratus itu masih di bawah HPP. Setiap cup rugi. Sementara di kanan, setiap cup benar-benar untung sekitar delapan ribu tujuh ratus.",
+        "Yang bikin bahaya, cara di kiri terasa untung setiap hari, karena uang di laci selalu lebih banyak dari belanja bahan. Kerugiannya baru kelihatan waktu bayar sewa, gaji, dan mesin rusak. Jadi selalu hitung dari HPP penuh."
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "Ringkasan",
+      "warna": "green",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi, bukan nasihat bisnis pribadi. Semua harga, biaya, dan potongan aplikasi hanya ilustrasi.",
+      "items": [
+        "Hitung bahan per cup sampai detail",
+        "Masukkan biaya tetap + gajimu sendiri",
+        "Harga = HPP penuh ÷ (1 − margin)",
+        "Tahu titik impas harian",
+        "Hitung potongan aplikasi ojol"
+      ],
+      "baris": [
+        {
+          "teks": "Kita ringkas. Satu, hitung bahan per cup sampai detail, termasuk cup dan sedotan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Dua, masukkan biaya tetap, termasuk gajimu sendiri dan penyusutan mesin.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tiga, tentukan harga dari HPP penuh dibagi satu dikurangi margin.",
+          "muncul": 3
+        },
+        {
+          "teks": "Empat, ketahui titik impas harianmu.",
+          "muncul": 4
+        },
+        {
+          "teks": "Dan lima, hitung potongan aplikasi sebelum jualan online.",
+          "muncul": 5
+        },
+        "Akhir tahun udah dekat. Di video berikutnya, kita evaluasi keuangan setahun lewat lima pertanyaan sederhana. Subscribe biar nggak ketinggalan.",
+        "Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "red",
+      "ikon": "☕",
+      "items": [
+        "Jual kopi Rp15 ribu laku 30 cup,",
+        {
+          "teks": "kok rugi?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Jual kopi lima belas ribu, laku tiga puluh cup, kok rugi?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Biaya sebenarnya 1 cup",
+      "format": "rp",
+      "warna": "red",
+      "maks": 17000,
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Bahan",
+          "nilai": 10500,
+          "warna": "blue"
+        },
+        {
+          "label": "+ sewa, gaji, listrik, mesin",
+          "nilai": 5800,
+          "warna": "gold"
+        },
+        {
+          "label": "HPP total",
+          "nilai": 16300,
+          "warna": "red"
+        },
+        {
+          "label": "Harga jual",
+          "nilai": 15000,
+          "warna": "purple"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Bahan satu cup, sepuluh ribu lima ratus.",
+          "muncul": 1
+        },
+        {
+          "teks": "Tapi ada sewa, gaji, listrik, dan mesin. Dibagi per cup, lima ribu delapan ratus.",
+          "muncul": 2
+        },
+        {
+          "teks": "Total enam belas ribu tiga ratus. Dijual lima belas ribu, tiap cup rugi.",
+          "muncul": 4
+        },
+        "Terus harganya harus berapa? Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "green",
+      "ikon": "⚖️",
+      "items": [
+        "Jual kopi Rp25 ribu,",
+        {
+          "teks": "sehari harus laku berapa?",
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Jual kopi dua puluh lima ribu, sehari harus laku berapa?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "hanya_shorts": true,
+      "judul": "Pendapatan vs biaya per bulan",
+      "format": "jt",
+      "maks": 20000000,
+      "catatan_kecil": "Ilustrasi.",
+      "x": [
+        "0",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30 cup/hari"
+      ],
+      "items": [
+        {
+          "label": "Total biaya",
+          "warna": "red",
+          "data": [
+            4500000,
+            5865000,
+            7230000,
+            8595000,
+            9960000,
+            11325000,
+            12690000
+          ]
+        },
+        {
+          "label": "Pendapatan",
+          "warna": "green",
+          "data": [
+            0,
+            3250000,
+            6500000,
+            9750000,
+            13000000,
+            16250000,
+            19500000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Garis merah, total biaya. Mulai empat setengah juta, karena sewa dan gaji tetap jalan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, pendapatan. Dua garis ini bersilangan di sekitar dua belas cup sehari. Di bawah itu rugi, di atasnya untung.",
+          "muncul": 2
+        },
+        "Tapi ada satu cara hitung harga yang bikin rugi tanpa sadar. Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "warna": "red",
+      "ikon": "❌",
+      "items": [
+        "Harga = bahan + 40%,",
+        {
+          "teks": "bahaya?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Harga jual dari bahan ditambah empat puluh persen, bahaya?",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Harga jual vs HPP per cup",
+      "format": "rp",
+      "warna": "red",
+      "maks": 26000,
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Bahan + 40%",
+          "nilai": 14700,
+          "warna": "red"
+        },
+        {
+          "label": "HPP penuh",
+          "nilai": 16300,
+          "warna": "gold"
+        },
+        {
+          "label": "HPP + margin 35%",
+          "nilai": 25000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Bahan sepuluh ribu lima ratus, ditambah empat puluh persen, jadi empat belas ribu tujuh ratus.",
+          "muncul": 1
+        },
+        {
+          "teks": "Padahal HPP penuhnya, termasuk sewa dan gaji, enam belas ribu tiga ratus. Harga jualnya di bawah modal.",
+          "muncul": 2
+        },
+        {
+          "teks": "Harga yang aman, sekitar dua puluh lima ribu.",
+          "muncul": 3
+        },
+        "Kalau jualan lewat ojol, hitungannya beda lagi. Lengkapnya di video Hitung Dulu."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        18,
+        19
+      ],
+      "judul": "Jual Kopi Rp15 Ribu Laku 30 Cup, Kok Rugi? #shorts"
+    },
+    {
+      "adegan": [
+        20,
+        21
+      ],
+      "judul": "Jual Kopi Rp25 Ribu, Sehari Harus Laku Berapa? #shorts"
+    },
+    {
+      "adegan": [
+        22,
+        23
+      ],
+      "judul": "Harga Jual = Bahan + 40%, Bahaya? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "KOPI RP15 RIBU LARIS",
+        {
+          "teks": "KOK RUGI?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "HITUNG HPP",
+      "emojis": [
+        "☕"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "JUAL KOPI RP25 RB",
+        {
+          "teks": "LAKU BERAPA?",
+          "warna": "green"
+        }
+      ],
+      "sorot": "TITIK IMPAS",
+      "emojis": [
+        "⚖️"
+      ],
+      "warna": "green"
+    },
+    {
+      "baris": [
+        "BAHAN + 40%",
+        {
+          "teks": "MALAH RUGI?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "HARGA JUAL",
+      "emojis": [
+        "🏷️"
+      ],
+      "warna": "red"
+    }
+  ],
+  "youtube": {
+    "judul": "Cara Hitung HPP Kopi: Jual Rp15 Ribu Laku 30 Cup, Kok Rugi?",
+    "judul_alternatif": [
+      "Hitung Harga Jual Kopi Biar Untung (HPP, Margin, Titik Impas)",
+      "Usaha Kopi Rp25 Ribu, Sehari Harus Laku Berapa Cup?"
+    ],
+    "deskripsi": "Cara hitung HPP dan harga jual usaha kopi: rincian bahan per cup, biaya tetap, margin, titik impas harian, dan potongan aplikasi ojol, supaya laris tidak berarti rugi.\n\nDi video ini kita hitung biaya bahan satu cup es kopi susu (Rp10.500), biaya tetap bulanan (gaji, sewa, listrik, penyusutan mesin), HPP sebenarnya per cup (± Rp16.300), kenapa jual Rp15 ribu bisa rugi walau laku 30 cup sehari, laba di berbagai harga jual, rumus harga dari HPP dan margin, titik impas harian, hitungan jualan lewat ojol, dan kesalahan menghitung harga dari bahan saja.\n\nDisclaimer: Video ini adalah konten edukasi, bukan nasihat bisnis pribadi. Semua harga bahan, biaya, dan potongan aplikasi hanya ilustrasi; sesuaikan dengan kondisi usahamu.",
+    "hashtag": [
+      "#hpp",
+      "#usahakopi",
+      "#umkm"
+    ],
+    "tag": [
+      "cara hitung hpp",
+      "hpp kopi",
+      "harga jual kopi",
+      "usaha kopi",
+      "bisnis kopi kekinian",
+      "titik impas",
+      "break even point umkm",
+      "margin vs markup",
+      "hitung harga jual",
+      "umkm",
+      "usaha kecil"
+    ],
+    "komentar_sematan": "Kamu punya usaha atau lagi rencana buka usaha apa? Tulis jenis usahanya, nanti bisa jadi contoh hitungan di video berikutnya 👇",
+    "playlist": "Bisnis & UMKM"
+  }
+}
