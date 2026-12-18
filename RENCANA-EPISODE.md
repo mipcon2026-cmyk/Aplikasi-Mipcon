@@ -21,7 +21,7 @@ Tanggal hari raya 2027 masih perkiraan.
 | k007 | Sab 12 Dec 2026 | Melunasi Utang: Snowball vs Avalanche | Utang | Simulasi 3 utang, urutan pelunasan, total bunga yang dihemat | video siap |
 | k008 | Sel 15 Dec 2026 | Liburan Akhir Tahun Tanpa Utang (Sinking Fund) | Tabungan | Konsep sinking fund, hitung tabungan per bulan untuk tujuan tertentu | video siap |
 | k009 | Sab 19 Dec 2026 | Hitung HPP & Harga Jual (Contoh Usaha Kopi) | Bisnis/UMKM | Rincian bahan per cup, biaya tetap, margin, harga jual | video siap |
-| k010 | Sel 22 Dec 2026 | Evaluasi Keuangan Akhir Tahun: 5 Pertanyaan | Budget | Net worth sederhana, rasio tabungan, utang, tujuan tercapai | naskah siap |
+| k010 | Sel 22 Dec 2026 | Evaluasi Keuangan Akhir Tahun: 5 Pertanyaan | Budget | Net worth sederhana, rasio tabungan, utang, tujuan tercapai | video siap |
 | k011 | Sab 26 Dec 2026 | Resolusi Keuangan yang Realistis | Perencanaan | Tujuan SMART, pecah tujuan tahunan jadi bulanan | belum |
 | k012 | Sel 29 Dec 2026 | Template Anggaran Tahunan | Perencanaan | Pengeluaran tahunan (pajak kendaraan, sekolah, hari raya) dibagi 12 | belum |
 | k013 | Sab 02 Jan 2027 | Gaji Naik: Ke Mana Kenaikannya? | Budget | Lifestyle inflation; aturan 50% kenaikan ke tabungan | belum |
