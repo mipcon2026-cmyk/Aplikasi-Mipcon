@@ -1,0 +1,85 @@
+NASKAH REKAMAN — Evaluasi Keuangan Akhir Tahun: 5 Pertanyaan
+Total 77 baris. Bacalah dengan santai, yakin, dan jelas — seperti menjelaskan ke teman sambil ngopi. Tempo sedang, jangan terburu-buru.
+
+CARA 1 (paling mudah): rekam semuanya dalam SATU file, beri jeda ±2 detik di antara setiap baris.
+   Simpan sebagai: rekaman/k010.m4a
+CARA 2: rekam per baris, simpan dengan nomor barisnya.
+   Contoh: rekaman/k010/001.m4a, rekaman/k010/002.m4a, ...
+
+[001] Gaji setahun tujuh puluh dua juta, tapi kekayaanmu cuma nambah tujuh juta?
+[002] Cek pakai lima pertanyaan ini. Yang kelima paling sering bikin kaget.
+[003] Kenalan dulu sama Rani, gaji bersihnya enam juta sebulan. Pertanyaan pertama: kekayaan bersihnya berapa? Mulai dari aset. Tabungan dan dana darurat, empat belas juta.
+[004] Emas yang dia beli sedikit-sedikit sepanjang tahun, sekarang nilainya empat juta.
+[005] Terus motor. Bukan pakai harga beli, tapi harga kalau dijual hari ini, sekitar dua belas juta.
+[006] Jadi total asetnya tiga puluh juta. Kelihatannya lumayan, kan? Tapi tunggu dulu.
+[007] Sekarang sisi satunya, utang. Sisa cicilan motor masih tujuh juta.
+[008] Tagihan kartu kredit yang belum lunas, tiga setengah juta.
+[009] Ditambah paylater satu setengah juta, kebanyakan dari belanja promo akhir tahun.
+[010] Total utangnya dua belas juta.
+[011] Nah, kekayaan bersih itu gampang: aset dikurangi utang. Batang hijau ini asetnya, tiga puluh juta.
+[012] Batang merah, utangnya dua belas juta.
+[013] Sisanya, batang kuning, itulah kekayaan bersih Rani: delapan belas juta. Ini angka yang jujur, karena ini yang benar-benar punya dia kalau semua utang dilunasi hari ini.
+[014] Ada kesalahan yang sering banget kejadian. Banyak orang masukin motor pakai harga belinya, dua puluh juta. Padahal kalau dijual sekarang cuma laku dua belas juta.
+[015] Akibatnya kekayaan bersihnya kelihatan dua puluh enam juta, padahal aslinya delapan belas juta. Selisih delapan juta itu cuma ilusi.
+[016] Jadi aturannya: barang yang nilainya turun, kayak kendaraan dan gadget, selalu pakai harga jual hari ini. Biar kamu tahu posisimu yang sebenarnya, bukan cuma merasa aman.
+[017] Sekarang bandingin sama awal tahun. Garis hijau ini aset Rani, naik pelan-pelan dari dua puluh empat juta jadi tiga puluh juta.
+[018] Garis merah ini utangnya. Awal tahun tiga belas juta, terus turun karena cicilan motor dibayar rutin.
+[019] Jarak antara dua garis itu adalah kekayaan bersih. Awal tahun cuma sebelas juta, sekarang delapan belas juta. Naik tujuh juta.
+[020] Tapi lihat ujung kanan. Menjelang akhir tahun, garis merah tiba-tiba naik lagi. Itu kartu kredit dan paylater yang tadinya nol. Jaraknya jadi nyempit, padahal harusnya makin lebar.
+[021] Pertanyaan kedua: dari semua gaji setahun, berapa persen yang beneran kamu sisihkan? Gaji Rani enam juta kali dua belas bulan, jadi tujuh puluh dua juta setahun.
+[022] Yang dia sisihkan, tabungan nambah enam setengah juta, ditambah beli emas satu setengah juta. Totalnya delapan juta.
+[023] Delapan dibagi tujuh puluh dua, hasilnya sekitar sebelas persen. Artinya dari setiap seratus ribu gaji, cuma sebelas ribu yang ditahan buat masa depan.
+[024] Patokan yang sering dipakai, sisihkan sepuluh sampai dua puluh persen dari gaji. Garis biru ini kalau Rani nabung dua puluh persen, satu juta dua ratus ribu tiap bulan. Akhir tahun bisa empat belas juta empat ratus ribu.
+[025] Garis kuning ini kenyataannya. Sempat turun di bulan Maret pas Lebaran, terus merangkak lagi, dan berhenti di delapan juta.
+[026] Lihat celahnya makin lama makin lebar. Bukan karena gajinya kurang, tapi karena nabungnya dari sisa, bukan di depan pas gajian.
+[027] Pertanyaan ketiga soal utang. Tiap bulan Rani bayar cicilan motor tujuh ratus lima puluh ribu, kartu kredit tiga ratus lima puluh ribu, dan paylater lima ratus ribu. Totalnya satu juta enam ratus ribu.
+[028] Kalau dibandingin sama gaji enam juta, bagian merah ini sekitar dua puluh tujuh persen. Patokan umumnya, total cicilan sebaiknya nggak lebih dari tiga puluh persen gaji. Jadi Rani masih di bawah batas, tapi udah mepet banget.
+[029] Bayangin kalau ada satu cicilan baru aja, langsung tembus batas.
+[030] Tapi yang lebih penting bukan cuma besarnya, tapi arahnya. Batang pertama, utang motor awal tahun tiga belas juta.
+[031] Sekarang tinggal tujuh juta. Bagus, ini turun karena dibayar disiplin.
+[032] Sebaliknya, utang konsumtif kayak kartu kredit dan paylater, awal tahun nol.
+[033] Desember jadi lima juta. Utang buat barang yang habis dipakai, malah nambah di saat utang lain lagi dilunasi.
+[034] Coba lihat dari sisi lain. Lima juta utang konsumtif itu setara berapa lama Rani nabung?
+[035] Tabungannya rata-rata sekitar enam ratus enam puluh tujuh ribu sebulan. Jadi lima juta itu kira-kira tujuh setengah bulan nabung. Hampir delapan bulan usaha nabung, kehapus sama belanja dua bulan terakhir.
+[036] Pertanyaan keempat: kalau besok kamu kehilangan penghasilan, uangmu kuat berapa bulan? Pengeluaran wajib Rani, kayak kos, makan, transport, dan cicilan, sekitar empat juta sebulan.
+[037] Dari tabungan empat belas juta tadi, yang dia pisah khusus buat dana darurat delapan juta. Sisanya buat tujuan lain.
+[038] Delapan dibagi empat, hasilnya dua bulan. Artinya kalau ada apa-apa, Rani cuma aman dua bulan.
+[039] Buat yang masih lajang, patokan minimalnya tiga bulan pengeluaran. Batang pertama ini posisi Rani sekarang, delapan juta.
+[040] Target minimalnya dua belas juta. Kurang empat juta lagi, atau sekitar tiga ratus tiga puluh ribu sebulan kalau dicicil setahun.
+[041] Kalau udah berkeluarga atau penghasilannya nggak tetap, idealnya enam bulan, dua puluh empat juta. Batangnya tiga kali lebih tinggi dari punya Rani sekarang.
+[042] Pertanyaan terakhir, dan ini yang paling sering bikin kaget. Awal tahun, Rani nulis tiga tujuan. Pertama, liburan akhir tahun lima juta. Tercapai seratus persen.
+[043] Kedua, dana darurat dua belas juta. Baru delapan juta, enam puluh tujuh persen.
+[044] Ketiga, laptop buat kerja sampingan, enam juta. Baru terkumpul satu juta, tujuh belas persen. Batangnya pendek banget.
+[045] Kagetnya di sini. Gajinya sama, orangnya sama, tapi hasilnya beda jauh. Bedanya ada di cara. Tujuan liburan punya angka jelas, lima juta.
+[046] Dipecah jadi sekitar empat ratus tujuh belas ribu sebulan. Sementara laptop cuma niat, tanpa angka per bulan.
+[047] Uang liburan langsung ditransfer pas gajian. Uang laptop nunggu kalau ada sisa, dan ya, sisanya hampir nggak pernah ada.
+[048] Terus uang liburan ditaruh di rekening terpisah, jadi nggak kepakai jajan. Jadi tujuan yang gagal biasanya bukan karena kurang niat, tapi karena nggak punya sistem.
+[049] Setelah lima pertanyaan tadi, sekarang bikin rencana. Kalau Rani naikin rasio tabungannya ke dua puluh persen, berarti satu juta dua ratus ribu tiap bulan.
+[050] Setahun jadi empat belas juta empat ratus ribu, hampir dua kali lipat dari tahun ini. Caranya, transfer di depan pas gajian, plus stop nambah utang konsumtif baru.
+[051] Biar nggak cuma jadi resolusi, Rani bikin rencana Januari yang konkret. Pertama, pasang transfer otomatis satu juta dua ratus ribu di hari gajian, sebelum uangnya sempat kepakai.
+[052] Kedua, lunasi dulu paylater satu setengah juta, terus kartu kredit, dan janji nggak nambah cicilan baru selama setahun.
+[053] Ketiga, dari satu juta dua ratus ribu tadi, tiga ratus tiga puluh ribu masuk dana darurat, biar akhir tahun depan tembus dua belas juta.
+[054] Keempat, tujuan laptop dihidupin lagi. Kurang lima juta, jadi sekitar empat ratus tujuh belas ribu sebulan, di rekening terpisah. Sama persis kayak cara yang bikin liburannya berhasil.
+[055] Sekarang lihat dampaknya lima tahun ke depan. Garis merah ini kalau polanya sama kayak tahun ini, kekayaan bersih nambah tujuh juta setahun. Tahun dua ribu tiga puluh satu jadi lima puluh tiga juta.
+[056] Garis hijau ini pola baru. Anggap aja kekayaan bersihnya nambah sekitar empat belas juta setahun. Jadinya delapan puluh delapan juta.
+[057] Selisihnya tiga puluh lima juta, dari gaji yang sama persis. Dan ini belum ngitung hasil investasi sama sekali.
+[058] Jadi ini lima pertanyaannya. Satu, kekayaan bersihmu naik atau turun dibanding awal tahun?
+[059] Dua, rasio tabunganmu udah sepuluh sampai dua puluh persen belum?
+[060] Tiga, cicilanmu masih di bawah tiga puluh persen gaji, dan utang konsumtifnya turun?
+[061] Empat, dana daruratmu udah cukup minimal tiga bulan?
+[062] Lima, tujuanmu punya angka per bulan dan ditransfer otomatis pas gajian? Luangin tiga puluh menit akhir pekan ini buat jawab kelimanya, tulis angkanya, biar tahun depan kamu bisa bandingin.
+[063] Tonton juga video sinking fund di layar ini biar tujuanmu tahun depan beneran tercapai, dan subscribe biar nggak ketinggalan. Ingat, apa pun keputusan keuanganmu, hitung dulu.
+[064] Gaji tujuh puluh dua juta setahun, kok kekayaannya cuma nambah tujuh juta?
+[065] Gaji setahun tujuh puluh dua juta.
+[066] Yang disisihkan, tabungan, emas, sama cicilan pokok motor, empat belas juta.
+[067] Tapi kekayaan bersihnya cuma naik tujuh juta. Separuhnya kemakan utang paylater dan kartu kredit, plus nilai motor yang turun.
+[068] Ada empat pertanyaan lain buat ngecek tahunmu. Lengkapnya di video Hitung Dulu.
+[069] Nabung sebelas persen atau dua puluh persen gaji, lima tahun bedanya berapa?
+[070] Gaji enam juta, kekayaan bersih sekarang delapan belas juta. Garis merah, nabung sebelas persen dan tetap nambah utang. Lima tahun lagi jadi lima puluh tiga juta.
+[071] Garis hijau, nabung dua puluh persen tanpa utang baru. Jadi delapan puluh delapan juta. Beda tiga puluh lima juta.
+[072] Kenapa nabung dua puluh persen sering gagal? Jawabannya di video Hitung Dulu.
+[073] Cicilan dua puluh tujuh persen dari gaji, masih aman atau bahaya?
+[074] Gaji enam juta, cicilannya satu juta enam ratus ribu sebulan.
+[075] Patokan umumnya, total cicilan maksimal tiga puluh persen gaji, satu juta delapan ratus ribu.
+[076] Ruang yang tersisa cuma dua ratus ribu. Satu cicilan baru aja, langsung lewat batas.
+[077] Dan ada satu utang yang diam-diam terus nambah. Lengkapnya di video Hitung Dulu.

@@ -1,0 +1,980 @@
+{
+  "id": "k010",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Evaluasi Keuangan Akhir Tahun: 5 Pertanyaan",
+  "musik_seed": 113,
+  "adegan": [
+    {
+      "type": "hook",
+      "ikon": "📊",
+      "warna": "red",
+      "items": [
+        {
+          "teks": "Gaji setahun: Rp72 jt"
+        },
+        {
+          "teks": "Kekayaan cuma nambah Rp7 jt?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Gaji setahun tujuh puluh dua juta, tapi kekayaanmu cuma nambah tujuh juta?",
+        "Cek pakai lima pertanyaan ini. Yang kelima paling sering bikin kaget."
+      ]
+    },
+    {
+      "type": "poin",
+      "bab": "Pertanyaan 1: Kekayaan bersih",
+      "judul": "Aset Rani (Desember)",
+      "format": "rp",
+      "warna": "green",
+      "items": [
+        {
+          "ikon": "🏦",
+          "teks": "Tabungan & dana darurat",
+          "nilai": 14000000
+        },
+        {
+          "ikon": "🪙",
+          "teks": "Emas",
+          "nilai": 4000000
+        },
+        {
+          "ikon": "🛵",
+          "teks": "Motor (harga jual sekarang)",
+          "nilai": 12000000
+        }
+      ],
+      "total": {
+        "teks": "Total aset",
+        "nilai": 30000000
+      },
+      "baris": [
+        {
+          "teks": "Kenalan dulu sama Rani, gaji bersihnya enam juta sebulan. Pertanyaan pertama: kekayaan bersihnya berapa? Mulai dari aset. Tabungan dan dana darurat, empat belas juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Emas yang dia beli sedikit-sedikit sepanjang tahun, sekarang nilainya empat juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Terus motor. Bukan pakai harga beli, tapi harga kalau dijual hari ini, sekitar dua belas juta.",
+          "muncul": 3
+        },
+        {
+          "teks": "Jadi total asetnya tiga puluh juta. Kelihatannya lumayan, kan? Tapi tunggu dulu.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Utang Rani (Desember)",
+      "format": "rp",
+      "warna": "red",
+      "items": [
+        {
+          "ikon": "🛵",
+          "teks": "Sisa cicilan motor",
+          "nilai": 7000000
+        },
+        {
+          "ikon": "💳",
+          "teks": "Kartu kredit",
+          "nilai": 3500000
+        },
+        {
+          "ikon": "📱",
+          "teks": "Paylater",
+          "nilai": 1500000
+        }
+      ],
+      "total": {
+        "teks": "Total utang",
+        "nilai": 12000000
+      },
+      "baris": [
+        {
+          "teks": "Sekarang sisi satunya, utang. Sisa cicilan motor masih tujuh juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Tagihan kartu kredit yang belum lunas, tiga setengah juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ditambah paylater satu setengah juta, kebanyakan dari belanja promo akhir tahun.",
+          "muncul": 3
+        },
+        {
+          "teks": "Total utangnya dua belas juta.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Kekayaan bersih = aset − utang",
+      "format": "jt",
+      "maks": 35000000,
+      "items": [
+        {
+          "label": "Aset",
+          "nilai": 30000000,
+          "warna": "green"
+        },
+        {
+          "label": "Utang",
+          "nilai": 12000000,
+          "warna": "red"
+        },
+        {
+          "label": "Kekayaan bersih",
+          "nilai": 18000000,
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Nah, kekayaan bersih itu gampang: aset dikurangi utang. Batang hijau ini asetnya, tiga puluh juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Batang merah, utangnya dua belas juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Sisanya, batang kuning, itulah kekayaan bersih Rani: delapan belas juta. Ini angka yang jujur, karena ini yang benar-benar punya dia kalau semua utang dilunasi hari ini.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Kesalahan umum menghitung aset",
+      "kiri": {
+        "judul": "Salah",
+        "ikon": "❌",
+        "warna": "red"
+      },
+      "kanan": {
+        "judul": "Benar",
+        "ikon": "✅",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Motor = harga beli Rp20 jt",
+          "kanan": "Motor = harga jual Rp12 jt"
+        },
+        {
+          "kiri": "Kekayaan bersih Rp26 jt",
+          "kanan": "Kekayaan bersih Rp18 jt"
+        },
+        {
+          "kiri": "Merasa aman",
+          "kanan": "Tahu posisi sebenarnya"
+        }
+      ],
+      "baris": [
+        "Ada kesalahan yang sering banget kejadian. Banyak orang masukin motor pakai harga belinya, dua puluh juta. Padahal kalau dijual sekarang cuma laku dua belas juta.",
+        "Akibatnya kekayaan bersihnya kelihatan dua puluh enam juta, padahal aslinya delapan belas juta. Selisih delapan juta itu cuma ilusi.",
+        "Jadi aturannya: barang yang nilainya turun, kayak kendaraan dan gadget, selalu pakai harga jual hari ini. Biar kamu tahu posisimu yang sebenarnya, bukan cuma merasa aman."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Aset vs utang Rani sepanjang 2026",
+      "format": "jt",
+      "maks": 35000000,
+      "x": [
+        "Awal",
+        "Feb",
+        "Apr",
+        "Jun",
+        "Agu",
+        "Okt",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Aset",
+          "warna": "green",
+          "data": [
+            24000000,
+            25000000,
+            25500000,
+            26500000,
+            27500000,
+            28500000,
+            30000000
+          ]
+        },
+        {
+          "label": "Utang",
+          "warna": "red",
+          "data": [
+            13000000,
+            12000000,
+            11000000,
+            10000000,
+            9500000,
+            9500000,
+            12000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Sekarang bandingin sama awal tahun. Garis hijau ini aset Rani, naik pelan-pelan dari dua puluh empat juta jadi tiga puluh juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah ini utangnya. Awal tahun tiga belas juta, terus turun karena cicilan motor dibayar rutin.",
+          "muncul": 2
+        },
+        {
+          "teks": "Jarak antara dua garis itu adalah kekayaan bersih. Awal tahun cuma sebelas juta, sekarang delapan belas juta. Naik tujuh juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi lihat ujung kanan. Menjelang akhir tahun, garis merah tiba-tiba naik lagi. Itu kartu kredit dan paylater yang tadinya nol. Jaraknya jadi nyempit, padahal harusnya makin lebar.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "rumus",
+      "bab": "Pertanyaan 2: Rasio tabungan",
+      "judul": "Berapa persen gaji yang disisihkan?",
+      "items": [
+        {
+          "teks": "Pendapatan setahun: 12 × Rp6 jt",
+          "hasil": "Rp72 jt"
+        },
+        {
+          "teks": "Disisihkan (tabungan + emas)",
+          "hasil": "Rp8 jt"
+        },
+        {
+          "teks": "Rasio tabungan: 8 ÷ 72",
+          "hasil": "± 11%",
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        "Pertanyaan kedua: dari semua gaji setahun, berapa persen yang beneran kamu sisihkan? Gaji Rani enam juta kali dua belas bulan, jadi tujuh puluh dua juta setahun.",
+        "Yang dia sisihkan, tabungan nambah enam setengah juta, ditambah beli emas satu setengah juta. Totalnya delapan juta.",
+        "Delapan dibagi tujuh puluh dua, hasilnya sekitar sebelas persen. Artinya dari setiap seratus ribu gaji, cuma sebelas ribu yang ditahan buat masa depan."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Tabungan terkumpul: target 20% vs kenyataan",
+      "format": "jt",
+      "maks": 16000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Target 20%",
+          "warna": "blue",
+          "data": [
+            1200000,
+            2400000,
+            3600000,
+            4800000,
+            6000000,
+            7200000,
+            8400000,
+            9600000,
+            10800000,
+            12000000,
+            13200000,
+            14400000
+          ]
+        },
+        {
+          "label": "Kenyataan",
+          "warna": "gold",
+          "data": [
+            700000,
+            1400000,
+            900000,
+            1600000,
+            2400000,
+            3100000,
+            3900000,
+            4600000,
+            5400000,
+            6200000,
+            7100000,
+            8000000
+          ]
+        }
+      ],
+      "catatan_kecil": "Patokan umum 10–20% dari gaji, sesuaikan dengan kondisimu.",
+      "baris": [
+        {
+          "teks": "Patokan yang sering dipakai, sisihkan sepuluh sampai dua puluh persen dari gaji. Garis biru ini kalau Rani nabung dua puluh persen, satu juta dua ratus ribu tiap bulan. Akhir tahun bisa empat belas juta empat ratus ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis kuning ini kenyataannya. Sempat turun di bulan Maret pas Lebaran, terus merangkak lagi, dan berhenti di delapan juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Lihat celahnya makin lama makin lebar. Bukan karena gajinya kurang, tapi karena nabungnya dari sisa, bukan di depan pas gajian.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "bab": "Pertanyaan 3: Utang",
+      "judul": "Cicilan per bulan vs gaji Rp6 jt",
+      "tengah": "27%",
+      "items": [
+        {
+          "label": "Cicilan",
+          "nilai": 1600000,
+          "warna": "red",
+          "sub": "Motor 750 rb + kartu kredit 350 rb + paylater 500 rb"
+        },
+        {
+          "label": "Sisa gaji",
+          "nilai": 4400000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Pertanyaan ketiga soal utang. Tiap bulan Rani bayar cicilan motor tujuh ratus lima puluh ribu, kartu kredit tiga ratus lima puluh ribu, dan paylater lima ratus ribu. Totalnya satu juta enam ratus ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau dibandingin sama gaji enam juta, bagian merah ini sekitar dua puluh tujuh persen. Patokan umumnya, total cicilan sebaiknya nggak lebih dari tiga puluh persen gaji. Jadi Rani masih di bawah batas, tapi udah mepet banget.",
+          "muncul": 2
+        },
+        {
+          "teks": "Bayangin kalau ada satu cicilan baru aja, langsung tembus batas.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Utang motor turun, utang konsumtif naik",
+      "format": "jt",
+      "maks": 15000000,
+      "items": [
+        {
+          "label": "Motor awal tahun",
+          "nilai": 13000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Motor Desember",
+          "nilai": 7000000,
+          "warna": "green"
+        },
+        {
+          "label": "Konsumtif awal tahun",
+          "nilai": 0,
+          "warna": "gold"
+        },
+        {
+          "label": "Konsumtif Desember",
+          "nilai": 5000000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Tapi yang lebih penting bukan cuma besarnya, tapi arahnya. Batang pertama, utang motor awal tahun tiga belas juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Sekarang tinggal tujuh juta. Bagus, ini turun karena dibayar disiplin.",
+          "muncul": 2
+        },
+        {
+          "teks": "Sebaliknya, utang konsumtif kayak kartu kredit dan paylater, awal tahun nol.",
+          "muncul": 3
+        },
+        {
+          "teks": "Desember jadi lima juta. Utang buat barang yang habis dipakai, malah nambah di saat utang lain lagi dilunasi.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "warna": "red",
+      "label": "Utang konsumtif Rp5 jt setara tabungan Rani selama",
+      "nilai": "± 7,5 bulan",
+      "catatan": "Rp5 jt ÷ rata-rata tabungan Rp667 rb per bulan",
+      "baris": [
+        "Coba lihat dari sisi lain. Lima juta utang konsumtif itu setara berapa lama Rani nabung?",
+        "Tabungannya rata-rata sekitar enam ratus enam puluh tujuh ribu sebulan. Jadi lima juta itu kira-kira tujuh setengah bulan nabung. Hampir delapan bulan usaha nabung, kehapus sama belanja dua bulan terakhir."
+      ]
+    },
+    {
+      "type": "rumus",
+      "bab": "Pertanyaan 4: Dana darurat",
+      "judul": "Dana darurat cukup berapa bulan?",
+      "items": [
+        {
+          "teks": "Pengeluaran wajib per bulan",
+          "hasil": "Rp4 jt"
+        },
+        {
+          "teks": "Dana darurat yang dipisah",
+          "hasil": "Rp8 jt"
+        },
+        {
+          "teks": "Rp8 jt ÷ Rp4 jt",
+          "hasil": "2 bulan",
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        "Pertanyaan keempat: kalau besok kamu kehilangan penghasilan, uangmu kuat berapa bulan? Pengeluaran wajib Rani, kayak kos, makan, transport, dan cicilan, sekitar empat juta sebulan.",
+        "Dari tabungan empat belas juta tadi, yang dia pisah khusus buat dana darurat delapan juta. Sisanya buat tujuan lain.",
+        "Delapan dibagi empat, hasilnya dua bulan. Artinya kalau ada apa-apa, Rani cuma aman dua bulan."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Dana darurat: sekarang vs target",
+      "format": "jt",
+      "maks": 25000000,
+      "catatan_kecil": "Patokan umum, sesuaikan dengan kondisimu.",
+      "items": [
+        {
+          "label": "Sekarang (2 bulan)",
+          "nilai": 8000000,
+          "warna": "gold"
+        },
+        {
+          "label": "Minimal 3 bulan",
+          "nilai": 12000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Ideal 6 bulan",
+          "nilai": 24000000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Buat yang masih lajang, patokan minimalnya tiga bulan pengeluaran. Batang pertama ini posisi Rani sekarang, delapan juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Target minimalnya dua belas juta. Kurang empat juta lagi, atau sekitar tiga ratus tiga puluh ribu sebulan kalau dicicil setahun.",
+          "muncul": 2
+        },
+        {
+          "teks": "Kalau udah berkeluarga atau penghasilannya nggak tetap, idealnya enam bulan, dua puluh empat juta. Batangnya tiga kali lebih tinggi dari punya Rani sekarang.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "bab": "Pertanyaan 5: Tujuan tercapai",
+      "judul": "Tujuan awal tahun: berapa persen tercapai?",
+      "format": "persen",
+      "maks": 100,
+      "items": [
+        {
+          "label": "Liburan Rp5 jt",
+          "nilai": 100,
+          "warna": "green"
+        },
+        {
+          "label": "Dana darurat Rp12 jt",
+          "nilai": 67,
+          "warna": "gold"
+        },
+        {
+          "label": "Laptop Rp6 jt",
+          "nilai": 17,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Pertanyaan terakhir, dan ini yang paling sering bikin kaget. Awal tahun, Rani nulis tiga tujuan. Pertama, liburan akhir tahun lima juta. Tercapai seratus persen.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kedua, dana darurat dua belas juta. Baru delapan juta, enam puluh tujuh persen.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ketiga, laptop buat kerja sampingan, enam juta. Baru terkumpul satu juta, tujuh belas persen. Batangnya pendek banget.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Kenapa satu tercapai, yang lain nggak?",
+      "kiri": {
+        "judul": "Liburan (tercapai)",
+        "ikon": "✅",
+        "warna": "green"
+      },
+      "kanan": {
+        "judul": "Laptop (gagal)",
+        "ikon": "❌",
+        "warna": "red"
+      },
+      "items": [
+        {
+          "kiri": "Target jelas Rp5 jt",
+          "kanan": "\"Nanti beli laptop\""
+        },
+        {
+          "kiri": "Rp417 rb per bulan",
+          "kanan": "Tanpa angka per bulan"
+        },
+        {
+          "kiri": "Ditransfer pas gajian",
+          "kanan": "Nunggu ada sisa"
+        },
+        {
+          "kiri": "Rekening terpisah",
+          "kanan": "Campur uang harian"
+        }
+      ],
+      "baris": [
+        "Kagetnya di sini. Gajinya sama, orangnya sama, tapi hasilnya beda jauh. Bedanya ada di cara. Tujuan liburan punya angka jelas, lima juta.",
+        "Dipecah jadi sekitar empat ratus tujuh belas ribu sebulan. Sementara laptop cuma niat, tanpa angka per bulan.",
+        "Uang liburan langsung ditransfer pas gajian. Uang laptop nunggu kalau ada sisa, dan ya, sisanya hampir nggak pernah ada.",
+        "Terus uang liburan ditaruh di rekening terpisah, jadi nggak kepakai jajan. Jadi tujuan yang gagal biasanya bukan karena kurang niat, tapi karena nggak punya sistem."
+      ]
+    },
+    {
+      "type": "angka",
+      "bab": "Rencana tahun depan",
+      "warna": "green",
+      "label": "Nabung 20% dari gaji Rp6 jt = per bulan",
+      "nilai": 1200000,
+      "format": "rp",
+      "catatan": "Setahun Rp14,4 jt, hampir 2× tahun ini",
+      "baris": [
+        "Setelah lima pertanyaan tadi, sekarang bikin rencana. Kalau Rani naikin rasio tabungannya ke dua puluh persen, berarti satu juta dua ratus ribu tiap bulan.",
+        "Setahun jadi empat belas juta empat ratus ribu, hampir dua kali lipat dari tahun ini. Caranya, transfer di depan pas gajian, plus stop nambah utang konsumtif baru."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Rencana Januari Rani",
+      "warna": "green",
+      "items": [
+        {
+          "ikon": "💸",
+          "teks": "Transfer otomatis Rp1,2 jt tiap gajian"
+        },
+        {
+          "ikon": "💳",
+          "teks": "Lunasi paylater, lalu kartu kredit"
+        },
+        {
+          "ikon": "🛡️",
+          "teks": "Dana darurat +Rp330 rb/bulan"
+        },
+        {
+          "ikon": "💻",
+          "teks": "Laptop Rp417 rb/bulan, rekening terpisah"
+        }
+      ],
+      "baris": [
+        "Biar nggak cuma jadi resolusi, Rani bikin rencana Januari yang konkret. Pertama, pasang transfer otomatis satu juta dua ratus ribu di hari gajian, sebelum uangnya sempat kepakai.",
+        "Kedua, lunasi dulu paylater satu setengah juta, terus kartu kredit, dan janji nggak nambah cicilan baru selama setahun.",
+        "Ketiga, dari satu juta dua ratus ribu tadi, tiga ratus tiga puluh ribu masuk dana darurat, biar akhir tahun depan tembus dua belas juta.",
+        "Keempat, tujuan laptop dihidupin lagi. Kurang lima juta, jadi sekitar empat ratus tujuh belas ribu sebulan, di rekening terpisah. Sama persis kayak cara yang bikin liburannya berhasil."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Kekayaan bersih 5 tahun ke depan",
+      "format": "jt",
+      "maks": 100000000,
+      "x": [
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "items": [
+        {
+          "label": "Pola lama (+Rp7 jt/thn)",
+          "warna": "red",
+          "data": [
+            18000000,
+            25000000,
+            32000000,
+            39000000,
+            46000000,
+            53000000
+          ]
+        },
+        {
+          "label": "Pola baru (+Rp14 jt/thn)",
+          "warna": "green",
+          "data": [
+            18000000,
+            32000000,
+            46000000,
+            60000000,
+            74000000,
+            88000000
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi, bukan jaminan. Belum menghitung imbal hasil investasi.",
+      "baris": [
+        {
+          "teks": "Sekarang lihat dampaknya lima tahun ke depan. Garis merah ini kalau polanya sama kayak tahun ini, kekayaan bersih nambah tujuh juta setahun. Tahun dua ribu tiga puluh satu jadi lima puluh tiga juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau ini pola baru. Anggap aja kekayaan bersihnya nambah sekitar empat belas juta setahun. Jadinya delapan puluh delapan juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Selisihnya tiga puluh lima juta, dari gaji yang sama persis. Dan ini belum ngitung hasil investasi sama sekali.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "5 pertanyaan evaluasi akhir tahun",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi.",
+      "items": [
+        "Kekayaan bersih naik atau turun?",
+        "Rasio tabungan sudah 10–20%?",
+        "Cicilan ≤ 30% gaji & utang konsumtif turun?",
+        "Dana darurat minimal 3 bulan?",
+        "Tujuan punya angka & transfer otomatis?"
+      ],
+      "baris": [
+        "Jadi ini lima pertanyaannya. Satu, kekayaan bersihmu naik atau turun dibanding awal tahun?",
+        "Dua, rasio tabunganmu udah sepuluh sampai dua puluh persen belum?",
+        "Tiga, cicilanmu masih di bawah tiga puluh persen gaji, dan utang konsumtifnya turun?",
+        "Empat, dana daruratmu udah cukup minimal tiga bulan?",
+        "Lima, tujuanmu punya angka per bulan dan ditransfer otomatis pas gajian? Luangin tiga puluh menit akhir pekan ini buat jawab kelimanya, tulis angkanya, biar tahun depan kamu bisa bandingin.",
+        "Tonton juga video sinking fund di layar ini biar tujuanmu tahun depan beneran tercapai, dan subscribe biar nggak ketinggalan. Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "ikon": "🤔",
+      "warna": "red",
+      "items": [
+        {
+          "teks": "Gaji Rp72 jt setahun"
+        },
+        {
+          "teks": "Kok cuma nambah Rp7 jt?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Gaji tujuh puluh dua juta setahun, kok kekayaannya cuma nambah tujuh juta?"
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Ke mana gaji Rp72 jt?",
+      "format": "jt",
+      "maks": 80000000,
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Gaji setahun",
+          "nilai": 72000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Disisihkan",
+          "nilai": 14000000,
+          "warna": "gold"
+        },
+        {
+          "label": "Kekayaan naik",
+          "nilai": 7000000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Gaji setahun tujuh puluh dua juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Yang disisihkan, tabungan, emas, sama cicilan pokok motor, empat belas juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi kekayaan bersihnya cuma naik tujuh juta. Separuhnya kemakan utang paylater dan kartu kredit, plus nilai motor yang turun.",
+          "muncul": 3
+        },
+        "Ada empat pertanyaan lain buat ngecek tahunmu. Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "ikon": "📈",
+      "warna": "green",
+      "items": [
+        {
+          "teks": "Nabung 11% vs 20% gaji"
+        },
+        {
+          "teks": "5 tahun bedanya berapa?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Nabung sebelas persen atau dua puluh persen gaji, lima tahun bedanya berapa?"
+      ]
+    },
+    {
+      "type": "garis",
+      "hanya_shorts": true,
+      "judul": "Kekayaan bersih 5 tahun (gaji Rp6 jt)",
+      "format": "jt",
+      "maks": 100000000,
+      "x": [
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "items": [
+        {
+          "label": "Nabung 11% + utang baru",
+          "warna": "red",
+          "data": [
+            18000000,
+            25000000,
+            32000000,
+            39000000,
+            46000000,
+            53000000
+          ]
+        },
+        {
+          "label": "Nabung 20%, tanpa utang baru",
+          "warna": "green",
+          "data": [
+            18000000,
+            32000000,
+            46000000,
+            60000000,
+            74000000,
+            88000000
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi, bukan jaminan.",
+      "baris": [
+        {
+          "teks": "Gaji enam juta, kekayaan bersih sekarang delapan belas juta. Garis merah, nabung sebelas persen dan tetap nambah utang. Lima tahun lagi jadi lima puluh tiga juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, nabung dua puluh persen tanpa utang baru. Jadi delapan puluh delapan juta. Beda tiga puluh lima juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Kenapa nabung dua puluh persen sering gagal? Jawabannya di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "ikon": "💳",
+      "warna": "red",
+      "items": [
+        {
+          "teks": "Cicilan 27% dari gaji"
+        },
+        {
+          "teks": "Bahaya?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Cicilan dua puluh tujuh persen dari gaji, masih aman atau bahaya?"
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Cicilan vs batas 30% gaji Rp6 jt",
+      "format": "rp",
+      "maks": 2000000,
+      "catatan_kecil": "Patokan umum, ilustrasi.",
+      "items": [
+        {
+          "label": "Cicilan sekarang",
+          "nilai": 1600000,
+          "warna": "gold"
+        },
+        {
+          "label": "Batas 30%",
+          "nilai": 1800000,
+          "warna": "red"
+        },
+        {
+          "label": "Sisa ruang",
+          "nilai": 200000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Gaji enam juta, cicilannya satu juta enam ratus ribu sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Patokan umumnya, total cicilan maksimal tiga puluh persen gaji, satu juta delapan ratus ribu.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ruang yang tersisa cuma dua ratus ribu. Satu cicilan baru aja, langsung lewat batas.",
+          "muncul": 3
+        },
+        "Dan ada satu utang yang diam-diam terus nambah. Lengkapnya di video Hitung Dulu."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        19,
+        20
+      ],
+      "judul": "Gaji Rp72 Juta Setahun, Kok Cuma Nambah Rp7 Juta? #shorts"
+    },
+    {
+      "adegan": [
+        21,
+        22
+      ],
+      "judul": "Nabung 11% vs 20% Gaji, 5 Tahun Bedanya Berapa? #shorts"
+    },
+    {
+      "adegan": [
+        23,
+        24
+      ],
+      "judul": "Cicilan 27% dari Gaji, Bahaya? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "GAJI RP72 JT SETAHUN",
+        {
+          "teks": "SISA BERAPA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "EVALUASI AKHIR TAHUN",
+      "emojis": [
+        "📊"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "CEK KEUANGAN 2026",
+        {
+          "teks": "LULUS ATAU?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "5 PERTANYAAN",
+      "emojis": [
+        "📝"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "NABUNG 11% GAJI",
+        {
+          "teks": "BAHAYA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "RASIO TABUNGAN",
+      "emojis": [
+        "⚠️"
+      ],
+      "warna": "red"
+    }
+  ],
+  "youtube": {
+    "judul": "Evaluasi Keuangan Akhir Tahun: Gaji Rp72 Juta, Sisa Berapa?",
+    "judul_alternatif": [
+      "Cek Keuangan Akhir Tahun dengan 5 Pertanyaan Sederhana",
+      "Nabung 11% vs 20% Gaji, 5 Tahun Lagi Bedanya Berapa?"
+    ],
+    "deskripsi": "Evaluasi keuangan akhir tahun dengan 5 pertanyaan sederhana: kekayaan bersih, rasio tabungan, cicilan, dana darurat, dan tujuan, supaya tahun depan keuanganmu lebih terarah.\n\nDi video ini kita cek keuangan Rani (gaji Rp6 juta): cara menghitung kekayaan bersih (aset dikurangi utang, motor pakai harga jual), rasio tabungan (Rp8 jt dari Rp72 jt ≈ 11%), rasio cicilan terhadap gaji (± 27%), utang konsumtif yang diam-diam naik, dana darurat cukup berapa bulan, kenapa satu tujuan tercapai dan yang lain gagal, serta proyeksi 5 tahun kalau rasio tabungan naik ke 20%.\n\nDisclaimer: Video ini adalah konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi; sesuaikan dengan kondisi keuanganmu.",
+    "hashtag": [
+      "#evaluasikeuangan",
+      "#keuanganpribadi",
+      "#akhirtahun"
+    ],
+    "tag": [
+      "evaluasi keuangan",
+      "evaluasi keuangan akhir tahun",
+      "cek keuangan pribadi",
+      "kekayaan bersih",
+      "net worth",
+      "rasio tabungan",
+      "rasio cicilan",
+      "dana darurat",
+      "resolusi keuangan",
+      "atur gaji",
+      "keuangan pribadi"
+    ],
+    "komentar_sematan": "Dari 5 pertanyaan tadi, mana yang paling bikin kamu kaget pas dicek? Tulis nomornya di komentar 👇",
+    "playlist": "Atur Gaji & Budget"
+  }
+}
