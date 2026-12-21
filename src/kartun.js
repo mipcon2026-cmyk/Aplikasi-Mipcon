@@ -9,11 +9,11 @@ const SUARA_PEMERAN = {
   bang: { nama: 'id-ID-Chirp3-HD-Charon' },
 };
 const KARTUN = {
-  latar: ['dealer', 'kantor', 'kos', 'hp'],
+  latar: ['dealer', 'kantor', 'kos', 'hp', 'loket', 'sekolah', 'rumah', 'warung', 'bank', 'toko', 'jalan'],
   pemeran: Object.keys(SUARA_PEMERAN),
   ekspresi: ['netral', 'senang', 'senyum', 'kaget', 'bingung', 'sedih', 'mikir', 'panik'],
   pose: ['diam', 'kaget', 'tunjuk', 'pinggang', 'hp', 'mikir', 'sorak', 'dadah'],
-  benda: ['motor', 'papan', 'uang', 'dompet', 'kalender', 'label', 'notif'],
+  benda: ['motor', 'papan', 'uang', 'dompet', 'kalender', 'label', 'notif', 'tagihan', 'celengan'],
 };
 if (typeof module !== 'undefined') module.exports = { SUARA_PEMERAN, KARTUN };
 
@@ -117,6 +117,77 @@ const LATAR = {
     krect(w / 2 - 70, py + 22, 140, 26, 13, '#333', 0);
     ktext('21:47', px + 70, py + 95, 26, '#333', { w: 700 });
   },
+
+  loket(w, top, bottom, sc) { // kantor layanan / pembayaran (pajak kendaraan, BPJS, dll.)
+    ctx.fillStyle = '#E3EFE6'; ctx.fillRect(0, top, w, 620 - top);
+    lantai(w, bottom, '#E2E2DC', '#CFCFC6');
+    const sp = (sc && sc.spanduk) || 'PEMBAYARAN PAJAK KENDARAAN', bw = Math.min(1100, w * 0.9);
+    krect(w / 2 - bw / 2, 40, bw, 90, 10, '#2F6E5A', 6); ktext(sp, w / 2, 87, 46, '#fff', { maxW: bw - 40 });
+    const n = w > 1500 ? 3 : 2, lw = (w - 160) / n;
+    for (let i = 0; i < n; i++) { const x = 80 + i * lw;
+      krect(x + 20, 190, lw - 40, 260, 8, '#CDE8F5', 7); kline(x + lw / 2, 190, x + lw / 2, 450, 5);
+      krect(x + lw / 2 - 90, 160, 180, 56, 10, KUNING, 5); ktext('LOKET ' + (i + 1), x + lw / 2, 189, 30, INK); }
+    krect(0, 450, w, 170, 0, '#B98B5E', 7); kline(0, 480, w, 480, 5, '#8E6A45');
+    krect(w - 330, 250, 250, 120, 10, INK, 0); ktext('ANTRIAN', w - 205, 280, 26, '#fff'); ktext('A-27', w - 205, 335, 56, '#FF5A5A');
+  },
+  sekolah(w, top, bottom, sc) { // ruang kelas; spanduk = tulisan di papan tulis
+    ctx.fillStyle = '#FFF1D6'; ctx.fillRect(0, top, w, 620 - top);
+    lantai(w, bottom, '#D8C7A8', '#C4B08C');
+    const bw = Math.min(980, w * 0.78); krect(w / 2 - bw / 2, 150, bw, 360, 10, '#2E5E4E', 10);
+    ctx.strokeStyle = '#8B5E3C'; ctx.lineWidth = 14; ctx.strokeRect(w / 2 - bw / 2, 150, bw, 360);
+    [].concat((sc && sc.spanduk) || ['Daftar ulang', 'tahun ajaran baru']).slice(0, 3).forEach((l, i) => ktext(l, w / 2, 240 + i * 95, 58, '#F4F1DE', { w: 700, maxW: bw - 80 }));
+    kell(110, 140, 52, 52, '#fff', 7); kline(110, 140, 110, 105, 6); kline(110, 140, 135, 152, 6);
+    if (w > 1500) { krect(w - 230, 200, 150, 270, 6, '#BFE3F5', 7); kline(w - 155, 200, w - 155, 470, 5); }
+  },
+  rumah(w, top, bottom, sc) { // ruang tamu keluarga; sc.lebaran = hiasan ketupat
+    ctx.fillStyle = '#D9EEE9'; ctx.fillRect(0, top, w, 620 - top);
+    ctx.fillStyle = '#B5835A'; ctx.fillRect(0, 620, w, bottom - 620);
+    ctx.strokeStyle = '#9A6C46'; ctx.lineWidth = 4; for (let y = 690; y < bottom; y += 80) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+    ctx.fillStyle = INK; ctx.fillRect(0, 606, w, 16);
+    krect(w / 2 - 110, 170, 220, 160, 6, '#F6E7C1', 8); kell(w / 2, 250, 45, 45, '#E9A23B', 5);
+    krect(w / 2 - 330, 420, 660, 150, 30, '#C0504D', 7); krect(w / 2 - 360, 470, 70, 150, 20, '#A8423F', 7); krect(w / 2 + 290, 470, 70, 150, 20, '#A8423F', 7);
+    krect(w / 2 - 300, 520, 600, 70, 16, '#D3625E', 6);
+    if (sc && sc.lebaran) {
+      for (let i = 0; i < 5; i++) { const x = w * (0.12 + i * 0.19), y = 120 + (i % 2) * 40;
+        kline(x, top, x, y - 45, 4); kpath(`M${x} ${y - 45} L${x + 40} ${y} L${x} ${y + 45} L${x - 40} ${y} Z`, '#5FAE5A', 5); kline(x - 20, y - 22, x + 20, y + 22, 4, '#3E7D3A'); }
+      ktext((sc.spanduk) || 'Selamat Hari Raya', w / 2, 380, 44, '#2F6E5A', { maxW: w * 0.6 });
+    }
+  },
+  warung(w, top, bottom, sc) { // warung/kedai (UMKM); spanduk = nama warung
+    ctx.fillStyle = '#FFF6E0'; ctx.fillRect(0, top, w, 620 - top);
+    lantai(w, bottom, '#E3D5BF', '#CDBDA3');
+    for (let x = 0, i = 0; x < w; x += 120, i++) kpath(`M${x} 40 L${x + 120} 40 L${x + 120} 150 Q${x + 60} 185 ${x} 150 Z`, i % 2 ? '#fff' : MERAH, 5);
+    const nm = (sc && sc.spanduk) || 'KEDAI KOPI'; krect(w / 2 - 260, 190, 520, 90, 12, INK, 0); ktext(nm, w / 2, 237, 50, KUNING, { maxW: 480 });
+    krect(80, 300, 260, 220, 10, '#3B3B3B', 7); ktext('MENU', 210, 335, 34, '#fff');
+    for (let i = 0; i < 3; i++) kline(110, 380 + i * 45, 310, 380 + i * 45, 5, '#bbb');
+    krect(0, 470, w, 150, 0, '#A0522D', 7);
+    for (let i = 0; i < 6; i++) { const x = w * 0.5 + i * 95 - 140; if (x < w - 60) { krect(x, 395, 70, 75, 12, '#E8F4F8', 5); krect(x + 8, 425, 54, 40, 6, ['#F4A261', '#7BC67E', '#E9C46A'][i % 3], 0); } }
+  },
+  bank(w, top, bottom) {
+    ctx.fillStyle = '#E6ECF5'; ctx.fillRect(0, top, w, 620 - top);
+    lantai(w, bottom, '#E4E1DA', '#D0CCC2');
+    for (let x = 140; x < w; x += 360) krect(x, 120, 60, 420, 8, '#F7F7F7', 6);
+    krect(w / 2 - 300, 160, 600, 90, 10, '#2B4C7E', 6); ktext('TELLER', w / 2, 207, 50, '#fff');
+    krect(w / 2 - 420, 300, 840, 180, 8, '#CDE8F5', 7); kline(w / 2, 300, w / 2, 480, 5);
+    krect(0, 470, w, 150, 0, '#8A9BB5', 7);
+  },
+  toko(w, top, bottom, sc) { // toko/mal saat promo; spanduk = tulisan diskon
+    ctx.fillStyle = '#FDEBEC'; ctx.fillRect(0, top, w, 620 - top);
+    lantai(w, bottom, '#EDE7E3', '#DDD3CD');
+    const C3 = ['#F4A261', '#7BC67E', '#5DADE2', '#E9C46A', '#B39DDB'];
+    for (let r = 0; r < 3; r++) { const y = 200 + r * 130; krect(60, y + 100, w - 120, 18, 4, '#8B5E3C', 5);
+      for (let x = 90, i = r; x < w - 160; x += 130, i++) krect(x, y + 20 + (i % 2) * 15, 100, 80 - (i % 2) * 15, 8, C3[i % 5], 5); }
+    const sp = (sc && sc.spanduk) || 'DISKON 50%'; ctx.save(); ctx.translate(w / 2, 100); ctx.rotate(-0.03);
+    krect(-300, -55, 600, 110, 16, MERAH, 7); ktext(sp, 0, 3, 64, '#fff', { maxW: 560 }); ctx.restore();
+  },
+  jalan(w, top, bottom, sc) { // luar ruangan / perjalanan mudik
+    const g = ctx.createLinearGradient(0, top, 0, 620); g.addColorStop(0, '#8ECDF0'); g.addColorStop(1, '#D8F0FB'); ctx.fillStyle = g; ctx.fillRect(0, top, w, 620 - top);
+    for (const [x, y, r] of [[0.15, 160, 60], [0.22, 150, 75], [0.7, 120, 55], [0.78, 130, 70]]) kell(w * x, y, r * 1.6, r * 0.8, '#fff', 0);
+    kpath(`M0 620 L${w * 0.25} 430 L${w * 0.45} 620 Z`, '#7FB77E', 6); kpath(`M${w * 0.35} 620 L${w * 0.62} 380 L${w * 0.9} 620 Z`, '#6AA56A', 6);
+    ctx.fillStyle = '#6B6B6B'; ctx.fillRect(0, 620, w, bottom - 620); ctx.fillStyle = INK; ctx.fillRect(0, 606, w, 16);
+    for (let x = 40; x < w; x += 220) { ctx.fillStyle = '#F4F1DE'; ctx.fillRect(x, 1000, 120, 16); }
+    if (sc && sc.spanduk) { kline(w / 2, 230, w / 2, 620, 12); krect(w / 2 - 180, 110, 360, 120, 10, '#2F6E5A', 7); ktext(sc.spanduk, w / 2, 172, 44, '#fff', { maxW: 330 }); }
+  },
 };
 const HP_LAYAR = { x0: -238, y0: 190, w: 476 }; // area notifikasi pada latar hp (relatif tengah)
 
@@ -217,7 +288,7 @@ function gambarPemeran(p, st, t) {
 const BENDA = {
   motor(b) { // skuter (koordinat sketsa asli, tengah 1285, tanah 975)
     ctx.translate(-1285, -975);
-    kell(1290, 965, 300, 42, '#D3CCBC', 5);
+    if (b.panggung) kell(1290, 965, 300, 42, '#D3CCBC', 5);
     kell(1130, 880, 78, 78, INK, 7); kell(1130, 880, 34, 34, '#9AA0A6', 7); kell(1440, 880, 78, 78, INK, 7); kell(1440, 880, 34, 34, '#9AA0A6', 7);
     kline(1150, 640, 1130, 880, 18);
     kpath('M1185 830 Q1175 705 1305 692 L1478 700 Q1528 722 1505 805 L1462 845 L1185 845 Z', kcol(b.warna || MERAH));
@@ -269,8 +340,22 @@ const BENDA = {
     ktext(b.judul || 'Notifikasi', -128, -22, 30, INK, { align: 'left', maxW: 340 });
     ktext(b.teks || '', -128, 22, 28, '#444', { align: 'left', w: 700, maxW: 340 });
   },
+
+  tagihan(b, t) { // kertas tagihan melayang: judul + nominal
+    ctx.translate(0, (b.y ?? -500) + Math.sin(t * 2.2) * 6); ctx.rotate(0.04);
+    kpath('M-130 -170 L130 -170 L130 150 L105 170 L80 150 L55 170 L30 150 L5 170 L-20 150 L-45 170 L-70 150 L-95 170 L-130 150 Z', '#fff', 6);
+    ktext(b.judul || 'TAGIHAN', 0, -125, 34, INK, { maxW: 230 }); kline(-100, -90, 100, -90, 4, '#ccc');
+    for (let i = 0; i < 3; i++) kline(-100, -50 + i * 35, 60 - i * 30, -50 + i * 35, 5, '#ddd');
+    ktext(b.teks || 'Rp0', 0, 95, 44, kcol(b.warna || MERAH), { maxW: 240 });
+  },
+  celengan(b, t) { // celengan babi di lantai + label
+    kell(0, -110, 120, 95, '#F6A5B8', 7); kell(110, -125, 32, 28, '#F48FA8', 6); kell(102, -130, 5, 7, INK, 0); kell(120, -130, 5, 7, INK, 0);
+    kpath('M-20 -200 L-5 -240 L15 -198 Z', '#F48FA8', 6); kell(45, -150, 8, 8, INK, 0); krect(-35, -205, 70, 12, 6, INK, 0);
+    for (const x of [-70, -20, 30, 70]) krect(x - 15, -35, 30, 35, 8, '#F48FA8', 6);
+    if (b.teks) pil(b.teks, 0, -270 + Math.sin(t * 2) * 4, kcol(b.warna || HIJAU));
+  },
 };
-const BENDA_TANAH = { motor: 1, papan: 1 };
+const BENDA_TANAH = { motor: 1, papan: 1, celengan: 1 };
 
 // ---------- gelembung ----------
 function gelembung(g, x, yKepala, w, k) {
@@ -314,7 +399,7 @@ function adeganCerita(sc, t) {
     const hp = sc.latar === 'hp' && b.id === 'notif';
     const x = hp ? dw / 2 : ((VERT && BENDA_TANAH[b.id] ? null : b.x) ?? slotB(arr, i)) * dw;
     ctx.save(); ctx.translate(x, hp ? HP_LAYAR.y0 + 60 : 975); ctx.scale(skB * kback(k), skB * kback(k)); ctx.globalAlpha *= Math.min(1, k * 2);
-    BENDA[b.id] && BENDA[b.id](b, t, urut); ctx.restore();
+    BENDA[b.id] && BENDA[b.id](b.id === 'motor' && b.panggung == null ? { ...b, panggung: sc.latar === 'dealer' } : b, t, urut); ctx.restore();
   };
   tanah.forEach((b, i) => gambarBenda(b, i, tanah, 0));
   pem.forEach((p, i) => {

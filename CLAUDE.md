@@ -131,14 +131,20 @@ Pemeran kartun + latar membawakan cerita; **grafik tetap untuk semua angka** (ce
 - **Pemeran tetap** (konsisten antar-episode): `dimas` (25, gaji Rp5 jt, gampang tergoda promo/cicilan), `rani` (27, berhijab,
   gaji Rp6 jt, rapi), `sales` (wajah "penggoda": sales, teman ajak paylater, admin pinjol), `bang` (Bang Hitung, mentor berkacamata,
   yang bilang "hitung dulu").
-- Skema: `{ "type": "cerita", "latar": "dealer|kantor|kos|hp", "spanduk"?: "teks spanduk dealer", "teks"?: "keterangan", "teks_baris"?: n,
+- Latar: `dealer kantor kos hp loket(kantor layanan/pajak, antrian) sekolah(papan tulis) rumah(ruang tamu; "lebaran": true = ketupat)
+  warung(kedai/UMKM) bank toko(mal/promo) jalan(luar/mudik)`. `spanduk` = tulisan utama latar (spanduk dealer/loket, papan tulis
+  sekolah [array ≤ 3 baris], nama warung, diskon toko, papan jalan, ucapan rumah).
+- Skema: `{ "type": "cerita", "latar": "…", "spanduk"?: "…", "teks"?: "keterangan", "teks_baris"?: n,
   "pemeran": [{ "id", "ekspresi", "pose", "x"?: 0–1, "hadap"?: "kiri|kanan" }],
   "benda": [{ "id", "baris"?: n (muncul saat baris ke-n), "x"?: 0–1, …field }],
   "gelembung": { "oleh": "dimas", "teks": "Total *Rp42 juta?!*" (*…* = merah), "jenis": "pikir|bicara", "baris": n } }`
   `ekspresi`/`pose` boleh string atau array per baris (mis. `["senang","kaget"]` → berubah di baris 2; kaget/panik = lompat kecil).
 - Ekspresi: `netral senang senyum kaget bingung sedih mikir panik`. Pose: `diam kaget(tangan di pipi) tunjuk pinggang hp mikir sorak dadah`.
 - Benda: `motor {warna}`, `papan {teks:[judul, besar, baris3, baris4]}`, `uang {teks}`, `dompet {teks, kosong}`, `kalender {judul, teks}`,
-  `label {teks, warna, y?}` (tulisan melayang di atas), `notif {judul, teks, ikon, warna}` (di latar `hp` tersusun di layar HP).
-- Nama salah → build berhenti dengan `✗` berisi daftar pilihan. Latar/benda yang belum ada: pilih yang paling dekat
-  (mis. warung → `kos`), catat di laporan; menambah aset baru di `src/kartun.js` hanya jika pemilik meminta.
+  `label {teks, warna, y?}` (tulisan melayang di atas), `notif {judul, teks, ikon, warna}` (di latar `hp` tersusun di layar HP),
+  `tagihan {judul, teks, warna}` (kertas tagihan melayang), `celengan {teks}`.
+- **Latar harus masuk akal dengan alur** (permintaan pemilik): adegan di tempat X → pakai latar X. Jika latarnya belum ada,
+  **tambahkan** di `src/kartun.js` (boleh dibaca khusus bagian `LATAR`/`BENDA` & daftar `KARTUN`): tiru pola latar yang ada
+  (dinding sampai y=620, lantai, garis tinta #1A1A1A, warna cerah, tanpa logo/merek asli), daftarkan namanya di `KARTUN.latar`
+  dan di daftar CLAUDE.md ini, lalu sebut di laporan. Benda baru sama caranya. Nama salah → build berhenti dengan `✗`.
 
