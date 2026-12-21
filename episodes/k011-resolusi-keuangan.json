@@ -1,0 +1,1010 @@
+{
+  "id": "k011",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Resolusi Keuangan yang Realistis",
+  "musik_seed": 127,
+  "adegan": [
+    {
+      "type": "hook",
+      "ikon": "🎯",
+      "warna": "red",
+      "items": [
+        {
+          "teks": "Resolusi: nabung Rp50 jt"
+        },
+        {
+          "teks": "Gaji Rp5 jt → 83% gaji/bulan?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Resolusi nabung lima puluh juta, gaji lima juta? Berarti tiap bulan harus nyisihin delapan puluh tiga persen.",
+        "Ada trik biar nggak bubar di Februari."
+      ]
+    },
+    {
+      "type": "rumus",
+      "bab": "Kenapa resolusi bubar",
+      "judul": "Rp50 jt setahun, gaji Rp5 jt",
+      "items": [
+        {
+          "teks": "Rp50 jt ÷ 12 bulan",
+          "hasil": "Rp4,17 jt/bulan"
+        },
+        {
+          "teks": "Rp4,17 jt ÷ gaji Rp5 jt",
+          "hasil": "83%",
+          "warna": "red"
+        },
+        {
+          "teks": "Sisa buat hidup sebulan",
+          "hasil": "Rp833 rb",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Kenalan sama Dimas, gaji lima juta sebulan. Resolusinya: tahun depan harus punya tabungan lima puluh juta. Lima puluh juta dibagi dua belas bulan, berarti empat juta seratus enam puluh tujuh ribu tiap bulan.",
+        "Kalau dibandingin sama gajinya, itu delapan puluh tiga persen. Hampir semua gaji.",
+        "Sisanya buat hidup sebulan cuma delapan ratus tiga puluh tiga ribu. Buat bayar kos aja belum tentu cukup. Belum makan, belum transport, belum kirim ke orang tua."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Target vs isi dompet Dimas per bulan",
+      "format": "jt",
+      "maks": 8000000,
+      "items": [
+        {
+          "label": "Gaji",
+          "nilai": 5000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Pengeluaran wajib",
+          "nilai": 3500000,
+          "warna": "gold"
+        },
+        {
+          "label": "Target nabung",
+          "nilai": 4166667,
+          "warna": "red"
+        },
+        {
+          "label": "Wajib + nabung",
+          "nilai": 7666667,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Biar kelihatan jelas, lihat batangnya. Batang biru ini gaji Dimas, lima juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Pengeluaran wajibnya, kos, makan, transport, pulsa, sekitar tiga setengah juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Target nabungnya hampir empat koma dua juta.",
+          "muncul": 3
+        },
+        {
+          "teks": "Kalau dijumlah, butuhnya tujuh koma tujuh juta. Batang terakhir ini jauh lebih tinggi dari gajinya. Jadi bukan Dimas yang malas, targetnya memang mustahil dari awal.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Pola resolusi yang bubar",
+      "format": "jt",
+      "maks": 30000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun"
+      ],
+      "catatan_kecil": "Ilustrasi pola umum.",
+      "items": [
+        {
+          "label": "Target",
+          "warna": "blue",
+          "data": [
+            4166667,
+            8333333,
+            12500000,
+            16666667,
+            20833334,
+            25000000
+          ]
+        },
+        {
+          "label": "Tabungan Dimas",
+          "warna": "gold",
+          "data": [
+            3000000,
+            4000000,
+            3500000,
+            3500000,
+            3500000,
+            3500000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Terus apa yang biasanya terjadi? Garis biru ini target: naik sekitar empat juta tiap bulan, sampai dua puluh lima juta di bulan Juni.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis kuning ini tabungan Dimas. Januari semangat banget, tiga juta langsung masuk, karena ada sisa bonus akhir tahun.",
+          "muncul": 2
+        },
+        {
+          "teks": "Februari nambah sejuta. Terus Maret sebagian kepakai buat Lebaran, dan setelah itu garisnya datar.",
+          "muncul": 2
+        },
+        {
+          "teks": "Begitu jaraknya makin jauh, Dimas mikir, udah ketinggalan, percuma. Dan resolusinya berhenti. Pola kayak gini sering banget kejadian. Bukan karena orangnya nggak disiplin, tapi karena dari awal garis birunya terlalu curam.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "warna": "red",
+      "label": "Kurang tiap bulan kalau target dipaksa",
+      "nilai": 2666667,
+      "format": "rp",
+      "catatan": "Rp7,67 jt kebutuhan − Rp5 jt gaji",
+      "baris": [
+        "Dan coba hitung kurangnya. Kebutuhan tujuh koma tujuh juta, gajinya lima juta. Tiap bulan kurang dua juta enam ratus enam puluh tujuh ribu.",
+        "Kalau dipaksa, kekurangan itu biasanya ditutup pakai paylater atau kartu kredit. Jadi resolusi nabung malah berubah jadi utang baru. Itu yang paling bahaya dari target yang nggak masuk akal."
+      ]
+    },
+    {
+      "type": "poin",
+      "bab": "Tujuan SMART",
+      "judul": "Resep tujuan SMART",
+      "items": [
+        {
+          "ikon": "🎯",
+          "teks": "Spesifik: jelas untuk apa"
+        },
+        {
+          "ikon": "📏",
+          "teks": "Terukur: ada angka rupiahnya"
+        },
+        {
+          "ikon": "✅",
+          "teks": "Masuk akal: muat di gaji"
+        },
+        {
+          "ikon": "❤️",
+          "teks": "Relevan: penting buatmu"
+        },
+        {
+          "ikon": "📅",
+          "teks": "Ada tenggat: kapan tercapai"
+        }
+      ],
+      "baris": [
+        "Solusinya, ubah resolusi jadi tujuan yang SMART. Huruf S, spesifik. Bukan sekadar mau nabung, tapi nabung buat apa. Dana darurat, kursus, atau liburan.",
+        "M, measurable, terukur. Harus ada angka rupiahnya, biar kamu tahu kapan udah berhasil.",
+        "A, achievable, masuk akal. Ini yang tadi dilanggar Dimas. Targetnya harus muat di gaji.",
+        "R, relevan. Tujuannya beneran penting buat hidupmu, bukan ikut-ikutan teman atau media sosial.",
+        "Dan T, time-bound, ada tenggatnya. Kapan harus tercapai, misalnya Desember dua ribu dua puluh tujuh. Tanpa tenggat, tujuan gampang banget ditunda terus."
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Resolusi biasa vs tujuan SMART",
+      "kiri": {
+        "judul": "Resolusi biasa",
+        "ikon": "😵",
+        "warna": "red"
+      },
+      "kanan": {
+        "judul": "Tujuan SMART",
+        "ikon": "🎯",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Mau nabung lebih banyak",
+          "kanan": "Dana darurat Rp6 jt"
+        },
+        {
+          "kiri": "Tanpa angka per bulan",
+          "kanan": "Rp500 rb per bulan"
+        },
+        {
+          "kiri": "Kapan-kapan",
+          "kanan": "Tercapai Desember 2027"
+        },
+        {
+          "kiri": "Nabung dari sisa",
+          "kanan": "Transfer tanggal gajian"
+        }
+      ],
+      "baris": [
+        "Coba bandingin. Kiri, resolusi biasa: tahun depan mau nabung lebih banyak. Kanan, tujuan SMART: dana darurat enam juta.",
+        "Kiri nggak punya angka per bulan. Kanan jelas, lima ratus ribu sebulan.",
+        "Kiri kapan-kapan. Kanan, harus kelar Desember dua ribu dua puluh tujuh.",
+        "Dan yang paling beda, kiri nabung dari sisa. Kanan langsung ditransfer pas tanggal gajian. Kalimatnya mirip, tapi hasilnya beda jauh. Yang satu cuma harapan, yang satu udah jadi rencana."
+      ]
+    },
+    {
+      "type": "donut",
+      "bab": "Hitung target yang masuk akal",
+      "judul": "Gaji Rp5 jt dibagi tiga",
+      "tengah": "Rp5 jt",
+      "items": [
+        {
+          "label": "Pengeluaran wajib",
+          "nilai": 3500000,
+          "warna": "gold",
+          "sub": "70%"
+        },
+        {
+          "label": "Tabungan & tujuan",
+          "nilai": 1000000,
+          "warna": "green",
+          "sub": "20%"
+        },
+        {
+          "label": "Uang bebas",
+          "nilai": 500000,
+          "warna": "blue",
+          "sub": "10%"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Terus gimana nentuin angka yang masuk akal? Mulai dari gaji, bukan dari mimpi. Pengeluaran wajib Dimas tiga setengah juta, itu tujuh puluh persen gaji.",
+          "muncul": 1
+        },
+        {
+          "teks": "Dari sisanya, satu juta disisihkan buat tabungan dan tujuan. Itu dua puluh persen, angka yang lumayan berat tapi masih mungkin.",
+          "muncul": 2
+        },
+        {
+          "teks": "Lima ratus ribu sisanya buat uang bebas. Nongkrong, jajan, hiburan. Ini penting, karena tanpa uang bebas, biasanya orang malah jebol di tengah jalan.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "4 langkah nentuin target",
+      "items": [
+        {
+          "ikon": "💵",
+          "teks": "Pakai gaji bersih yang diterima"
+        },
+        {
+          "ikon": "🧾",
+          "teks": "Rata-rata pengeluaran wajib 3 bulan"
+        },
+        {
+          "ikon": "➗",
+          "teks": "Sisa: bagi tabungan & uang bebas"
+        },
+        {
+          "ikon": "🥇",
+          "teks": "Urutkan: dana darurat → utang → tujuan lain"
+        }
+      ],
+      "baris": [
+        "Biar kamu bisa ngitung sendiri, ini langkahnya. Satu, pakai gaji bersih yang beneran masuk rekening, bukan gaji kotor di kontrak.",
+        "Dua, lihat catatan pengeluaran tiga bulan terakhir, terus ambil rata-rata pengeluaran wajibnya. Jangan nebak, karena tebakan biasanya lebih kecil dari kenyataan.",
+        "Tiga, sisanya dibagi dua: sebagian besar buat tabungan dan tujuan, sebagian kecil buat uang bebas.",
+        "Empat, urutkan prioritasnya. Dana darurat dulu, terus lunasi utang yang bunganya tinggi, baru tujuan lain kayak liburan atau gadget baru."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Resolusi awal vs target realistis",
+      "format": "jt",
+      "maks": 55000000,
+      "items": [
+        {
+          "label": "Resolusi awal",
+          "nilai": 50000000,
+          "warna": "red"
+        },
+        {
+          "label": "Target realistis",
+          "nilai": 12000000,
+          "warna": "green"
+        },
+        {
+          "label": "Yang terkumpul saat bubar",
+          "nilai": 3500000,
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Bandingin sama resolusi awal Dimas, lima puluh juta. Batang merah ini tinggi banget.",
+          "muncul": 1
+        },
+        {
+          "teks": "Target realistisnya, satu juta sebulan, setahun jadi dua belas juta. Batang hijaunya cuma seperempatnya.",
+          "muncul": 2
+        },
+        {
+          "teks": "Kelihatannya kecil. Tapi lihat batang kuning, cuma tiga setengah juta yang terkumpul waktu resolusi lamanya bubar. Dua belas juta yang beneran jalan, jauh lebih berharga.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "bab": "Pecah jadi bulanan",
+      "judul": "Tujuan Dimas 2027, dipecah per bulan",
+      "format": "rp",
+      "items": [
+        {
+          "ikon": "🛡️",
+          "teks": "Dana darurat Rp6 jt ÷ 12",
+          "nilai": 500000
+        },
+        {
+          "ikon": "🎓",
+          "teks": "Kursus sertifikasi Rp3,6 jt ÷ 12",
+          "nilai": 300000
+        },
+        {
+          "ikon": "🏖️",
+          "teks": "Liburan akhir tahun Rp2,4 jt ÷ 12",
+          "nilai": 200000
+        }
+      ],
+      "total": {
+        "teks": "Total per bulan",
+        "nilai": 1000000
+      },
+      "baris": [
+        {
+          "teks": "Sekarang satu juta itu dibagi ke tujuan yang jelas. Pertama, dana darurat enam juta. Dibagi dua belas bulan, lima ratus ribu sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kedua, kursus sertifikasi biar bisa naik gaji, tiga juta enam ratus ribu. Jadi tiga ratus ribu sebulan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ketiga, liburan akhir tahun dua juta empat ratus ribu. Dua ratus ribu sebulan.",
+          "muncul": 3
+        },
+        {
+          "teks": "Totalnya pas satu juta. Tiap tujuan punya angka bulanan sendiri, jadi kamu tahu persis berapa yang harus masuk tiap gajian. Dan kalau ada bonus atau THR, jangan langsung habis. Separuhnya bisa dipakai buat mempercepat tujuan.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "judul": "Ke mana Rp1 jt tabungan Dimas?",
+      "tengah": "Rp1 jt",
+      "items": [
+        {
+          "label": "Dana darurat",
+          "nilai": 500000,
+          "warna": "green",
+          "sub": "50%"
+        },
+        {
+          "label": "Kursus",
+          "nilai": 300000,
+          "warna": "blue",
+          "sub": "30%"
+        },
+        {
+          "label": "Liburan",
+          "nilai": 200000,
+          "warna": "gold",
+          "sub": "20%"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau digambar, separuh dari satu juta itu, bagian hijau, buat dana darurat.",
+          "muncul": 1
+        },
+        {
+          "teks": "Bagian biru, tiga puluh persen buat kursus.",
+          "muncul": 2
+        },
+        {
+          "teks": "Dan bagian kuning, dua puluh persen buat liburan. Kenapa dana darurat paling besar? Karena dia pelindung tujuan lain. Kalau motor rusak atau tiba-tiba sakit, kamu nggak perlu bongkar uang kursus atau uang liburan.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "rumus",
+      "judul": "Kalau tenggatnya bukan Desember",
+      "items": [
+        {
+          "teks": "Tujuan: servis besar motor Rp1,2 jt",
+          "hasil": "Juni"
+        },
+        {
+          "teks": "Waktu tersisa: Jan–Jun",
+          "hasil": "6 bulan"
+        },
+        {
+          "teks": "Rp1,2 jt ÷ 6 bulan",
+          "hasil": "Rp200 rb/bulan",
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        "Gimana kalau tenggatnya bukan akhir tahun? Misalnya kamu tahu motor harus servis besar di bulan Juni, biayanya satu juta dua ratus ribu.",
+        "Dari Januari sampai Juni ada enam bulan.",
+        "Jadi satu juta dua ratus ribu dibagi enam, dua ratus ribu sebulan. Rumusnya selalu sama: target dibagi jumlah bulan sampai tenggat. Kalau totalnya nggak muat, mundurin tenggatnya atau kecilin targetnya, jangan dipaksa."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Dana darurat 2027: target vs realisasi",
+      "format": "jt",
+      "maks": 7000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Target",
+          "warna": "blue",
+          "data": [
+            500000,
+            1000000,
+            1500000,
+            2000000,
+            2500000,
+            3000000,
+            3500000,
+            4000000,
+            4500000,
+            5000000,
+            5500000,
+            6000000
+          ]
+        },
+        {
+          "label": "Realisasi",
+          "warna": "green",
+          "data": [
+            500000,
+            1000000,
+            1200000,
+            1700000,
+            2200000,
+            2700000,
+            3200000,
+            3700000,
+            4200000,
+            4700000,
+            5500000,
+            6000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Enaknya dipecah bulanan, progresnya gampang dicek. Garis biru ini target dana darurat Dimas, naik lima ratus ribu tiap bulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau ini realisasinya. Bulan Maret cuma masuk dua ratus ribu, karena ada Lebaran. Garisnya sempat di bawah target.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi karena kelihatan kurangnya cuma tiga ratus ribu, gampang dikejar. November dia nambahin dari bonus, dan Desember garisnya ketemu target lagi. Inilah gunanya angka bulanan: kamu langsung tahu kurangnya berapa, bukan cuma ngerasa gagal.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "bab": "Trik biar nggak bubar",
+      "warna": "gold",
+      "label": "Rp1 jt per bulan, kalau dihitung per hari",
+      "nilai": 33000,
+      "format": "rp",
+      "catatan": "± segelas kopi kekinian sehari",
+      "baris": [
+        "Kalau satu juta sebulan masih kerasa berat, coba lihat per hari. Satu juta dibagi tiga puluh hari, kira-kira tiga puluh tiga ribu sehari.",
+        "Kurang lebih segelas kopi kekinian. Jadi tujuannya bukan hidup menderita, tapi milih mana yang lebih penting buatmu. Kalau kamu lebih suka kopi tiap hari, nggak apa-apa, tinggal kecilin targetnya. Yang penting angkanya kamu pilih sadar, bukan kebetulan."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Meleset sebulan: berhenti vs lanjut",
+      "format": "jt",
+      "maks": 7000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Berhenti",
+          "warna": "red",
+          "data": [
+            500000,
+            1000000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000
+          ]
+        },
+        {
+          "label": "Lanjut",
+          "warna": "green",
+          "data": [
+            500000,
+            1000000,
+            1200000,
+            1700000,
+            2200000,
+            2700000,
+            3200000,
+            3700000,
+            4200000,
+            4700000,
+            5500000,
+            6000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Nah, ini trik yang dijanjiin di awal. Waktu Maret meleset, Dimas punya dua pilihan. Garis merah, dia berhenti karena merasa gagal. Tabungannya mentok di satu juta dua ratus ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, dia anggap meleset itu biasa, dan lanjut bulan depan. Akhir tahun jadi enam juta, lima kali lipat. Padahal bedanya cuma satu keputusan di bulan Maret.",
+          "muncul": 2
+        },
+        {
+          "teks": "Triknya sederhana: boleh bolong sekali, tapi jangan bolong dua kali berturut-turut. Kalau lagi berat, turunin angkanya, misalnya jadi tiga ratus ribu, asal jangan berhenti.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "4 kebiasaan biar tujuan jalan terus",
+      "items": [
+        {
+          "ikon": "🔁",
+          "teks": "Transfer otomatis tanggal gajian"
+        },
+        {
+          "ikon": "🗂️",
+          "teks": "Rekening/kantong terpisah per tujuan"
+        },
+        {
+          "ikon": "📆",
+          "teks": "Cek 15 menit tiap akhir bulan"
+        },
+        {
+          "ikon": "🔽",
+          "teks": "Meleset? Turunkan angka, jangan berhenti"
+        }
+      ],
+      "baris": [
+        "Biar gampang, pasang empat kebiasaan ini. Satu, transfer otomatis di tanggal gajian, sebelum uangnya sempat kepakai.",
+        "Dua, pisahkan tiap tujuan di rekening atau kantong yang beda, biar nggak kecampur uang jajan.",
+        "Tiga, luangin lima belas menit tiap akhir bulan buat ngecek target dan realisasi, kayak grafik tadi.",
+        "Empat, kalau meleset, turunin angkanya, jangan berhenti. Konsisten dengan angka kecil hampir selalu ngalahin semangat besar yang cuma bertahan dua bulan."
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "Resolusi keuangan yang realistis",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi.",
+      "items": [
+        "Mulai dari gaji, bukan mimpi",
+        "Ubah jadi tujuan SMART",
+        "Pecah jadi angka per bulan",
+        "Transfer otomatis pas gajian",
+        "Meleset? Lanjut, jangan berhenti"
+      ],
+      "baris": [
+        "Jadi rangkumannya. Mulai dari gaji, bukan dari mimpi.",
+        "Ubah resolusi jadi tujuan SMART, ada angka dan tenggatnya.",
+        "Pecah jadi angka per bulan, biar tiap gajian kamu tahu harus nyisihin berapa.",
+        "Transfer otomatis pas gajian, dan pisahkan tiap tujuan.",
+        "Kalau meleset, lanjut aja bulan depan. Sekarang coba tulis satu tujuanmu buat tahun depan, lengkap sama angka dan tenggatnya. Tulis di komentar juga boleh, nanti akhir tahun kita cek bareng.",
+        "Kalau belum ngecek keuanganmu tahun ini, tonton video evaluasi akhir tahun di layar ini, dan subscribe biar nggak ketinggalan. Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "ikon": "😵",
+      "warna": "red",
+      "items": [
+        {
+          "teks": "Gaji Rp5 jt, nabung Rp50 jt"
+        },
+        {
+          "teks": "Bahaya?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Gaji lima juta, resolusinya nabung lima puluh juta setahun. Bahaya?"
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Target vs isi dompet Dimas per bulan",
+      "format": "jt",
+      "maks": 8000000,
+      "items": [
+        {
+          "label": "Gaji",
+          "nilai": 5000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Pengeluaran wajib",
+          "nilai": 3500000,
+          "warna": "gold"
+        },
+        {
+          "label": "Target nabung",
+          "nilai": 4166667,
+          "warna": "red"
+        },
+        {
+          "label": "Wajib + nabung",
+          "nilai": 7666667,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Gaji Dimas lima juta sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Pengeluaran wajibnya tiga setengah juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Target nabungnya hampir empat koma dua juta sebulan.",
+          "muncul": 3
+        },
+        {
+          "teks": "Totalnya tujuh koma tujuh juta, jauh di atas gaji. Pasti bubar di tengah jalan.",
+          "muncul": 4
+        },
+        "Ada cara hitung target yang masuk akal. Lengkapnya di video Hitung Dulu."
+      ],
+      "hanya_shorts": true,
+      "catatan_kecil": "Ilustrasi."
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "ikon": "☕",
+      "warna": "green",
+      "items": [
+        {
+          "teks": "Nabung Rp33 rb sehari"
+        },
+        {
+          "teks": "Setahun jadi berapa?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Nabung tiga puluh tiga ribu sehari, setahun jadi berapa?"
+      ]
+    },
+    {
+      "type": "garis",
+      "hanya_shorts": true,
+      "judul": "Nabung per hari, terkumpul setahun",
+      "format": "jt",
+      "maks": 14000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "catatan_kecil": "Ilustrasi, tanpa bunga.",
+      "items": [
+        {
+          "label": "Rp10 rb/hari",
+          "warna": "red",
+          "data": [
+            300000,
+            600000,
+            900000,
+            1200000,
+            1500000,
+            1800000,
+            2100000,
+            2400000,
+            2700000,
+            3000000,
+            3300000,
+            3600000
+          ]
+        },
+        {
+          "label": "Rp33 rb/hari",
+          "warna": "green",
+          "data": [
+            1000000,
+            2000000,
+            3000000,
+            4000000,
+            5000000,
+            6000000,
+            7000000,
+            8000000,
+            9000000,
+            10000000,
+            11000000,
+            12000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Garis merah, nabung sepuluh ribu sehari. Setahun jadi tiga juta enam ratus ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, tiga puluh tiga ribu sehari, kira-kira segelas kopi. Setahun jadi sekitar dua belas juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi kebanyakan orang bubar di bulan Maret. Triknya ada di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "hanya_shorts": true,
+      "ikon": "📉",
+      "warna": "red",
+      "items": [
+        {
+          "teks": "Nabung bolong 1 bulan"
+        },
+        {
+          "teks": "Mending berhenti?",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Target nabung bolong satu bulan, bahaya? Mending berhenti aja?"
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Meleset sebulan: berhenti vs lanjut",
+      "format": "jt",
+      "maks": 7000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "catatan_kecil": "Ilustrasi.",
+      "items": [
+        {
+          "label": "Berhenti",
+          "warna": "red",
+          "data": [
+            500000,
+            1000000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000,
+            1200000
+          ]
+        },
+        {
+          "label": "Lanjut",
+          "warna": "green",
+          "data": [
+            500000,
+            1000000,
+            1200000,
+            1700000,
+            2200000,
+            2700000,
+            3200000,
+            3700000,
+            4200000,
+            4700000,
+            5500000,
+            6000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Dimas nabung lima ratus ribu sebulan. Maret bolong. Garis merah, dia berhenti. Tabungannya mentok satu juta dua ratus ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, dia lanjut bulan depan. Akhir tahun jadi enam juta, lima kali lipat.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ada satu aturan biar nggak bolong dua kali. Lengkapnya di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ],
+      "hanya_shorts": true
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        18,
+        19
+      ],
+      "judul": "Gaji Rp5 Juta, Resolusi Nabung Rp50 Juta, Bahaya? #shorts"
+    },
+    {
+      "adegan": [
+        20,
+        21
+      ],
+      "judul": "Nabung Rp33 Ribu Sehari, Setahun Jadi Berapa? #shorts"
+    },
+    {
+      "adegan": [
+        22,
+        23
+      ],
+      "judul": "Target Nabung Bolong Sebulan, Bahaya? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "RESOLUSI RP50 JT",
+        {
+          "teks": "BAHAYA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "GAJI 5 JUTA",
+      "emojis": [
+        "🎯"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "NABUNG RP33 RIBU/HARI",
+        {
+          "teks": "JADI BERAPA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "RESOLUSI 2027",
+      "emojis": [
+        "☕"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "RESOLUSI 2027",
+        {
+          "teks": "KOK GAGAL LAGI?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "TUJUAN SMART",
+      "emojis": [
+        "📅"
+      ],
+      "warna": "red"
+    }
+  ],
+  "youtube": {
+    "judul": "Resolusi Keuangan: Gaji Rp5 Juta, Nabung Rp50 Juta Bisa?",
+    "judul_alternatif": [
+      "Cara Bikin Resolusi Keuangan Realistis (Tujuan SMART)",
+      "Nabung Rp33 Ribu Sehari, Setahun Jadi Berapa?"
+    ],
+    "deskripsi": "Cara membuat resolusi keuangan 2027 yang realistis: ubah jadi tujuan SMART, hitung target dari gaji, dan pecah jadi angka per bulan supaya tidak bubar di Februari.\n\nDi video ini kita hitung resolusi Dimas (gaji Rp5 juta) yang ingin menabung Rp50 juta setahun (butuh Rp4,17 juta per bulan atau 83% gaji), pola resolusi yang bubar, resep tujuan SMART, cara membagi gaji jadi pengeluaran wajib, tabungan, dan uang bebas, memecah tujuan tahunan (dana darurat, kursus, liburan) jadi angka bulanan, memantau target vs realisasi, dan trik saat target meleset sebulan.\n\nDisclaimer: Video ini adalah konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi; sesuaikan dengan kondisi keuanganmu.",
+    "hashtag": [
+      "#resolusikeuangan",
+      "#keuanganpribadi",
+      "#tahunbaru"
+    ],
+    "tag": [
+      "resolusi keuangan",
+      "resolusi keuangan 2027",
+      "resolusi tahun baru",
+      "tujuan keuangan",
+      "tujuan SMART",
+      "cara menabung",
+      "target menabung",
+      "atur gaji",
+      "rencana keuangan",
+      "keuangan pribadi",
+      "dana darurat"
+    ],
+    "komentar_sematan": "Apa satu resolusi keuanganmu buat 2027? Tulis angkanya + tenggatnya di komentar, nanti kita cek bareng akhir tahun 👇",
+    "playlist": "Atur Gaji & Budget"
+  }
+}
