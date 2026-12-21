@@ -30,9 +30,10 @@ async function voiceLines(lines, suara, cacheDir) {
   const files = [];
   let made = 0;
   for (const l of lines) {
-    const key = crypto.createHash('sha1').update(JSON.stringify([l.text, suara || DEFAULT])).digest('hex').slice(0, 12);
+    const sv = l.suara || suara; // baris dialog pemeran memakai suaranya sendiri
+    const key = crypto.createHash('sha1').update(JSON.stringify([l.text, sv || DEFAULT])).digest('hex').slice(0, 12);
     const f = path.join(cacheDir, `${String(l.no).padStart(3, '0')}-${key}.wav`);
-    if (!fs.existsSync(f)) { await synth(l.text, suara, f); made++; process.stdout.write(`\r… Suara AI: ${made} baris  `); }
+    if (!fs.existsSync(f)) { await synth(l.text, sv, f); made++; process.stdout.write(`\r… Suara AI: ${made} baris  `); }
     files.push(f);
   }
   if (made) console.log();

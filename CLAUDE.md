@@ -116,5 +116,29 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
 | `rumus` | `judul`, `items: [{teks, hasil, warna?}]` (maks 4) |
 | `banding` | `judul`, `kiri/kanan: {judul, ikon, warna}`, `items: [{kiri, kanan}]` (maks 4, teks pendek) |
 | `penutup` | `judul`, `items`: string checklist (maks 5) |
+| `cerita` | kartun 2D, lihat bagian "Cerita kartun" di bawah |
 
 Adegan dengan `"hanya_shorts": true` tetap masuk naskah rekaman, tapi hanya dipakai di Shorts. Letakkan di akhir array `adegan`.
+
+## Cerita kartun 2D (wajib mulai k013)
+Pemeran kartun + latar membawakan cerita; **grafik tetap untuk semua angka** (cerita = pembungkus, ±30–40% durasi).
+- **Video panjang**: adegan 0 boleh `cerita` sebagai hook (angka mengejutkan wajib tampil ≤ 5 dtk lewat `label`/`papan`/`gelembung`;
+  aturan ≤ 25 kata tetap), atau `hook` lalu `cerita` sebelum detik 20. Tiap bab dibuka 1 `cerita` pendek (2–3 baris) sebagai jembatan
+  ke grafiknya. Total 4–7 adegan `cerita` per episode, tetap 15–22 adegan & 1.200–1.400 kata.
+- **Shorts**: hook `hanya_shorts` sebaiknya `cerita` dengan `teks` (pertanyaan + angka, ≤ 12 kata), lalu 1 adegan grafik jawaban.
+- **Dialog**: baris `{ "teks": "…", "bicara": "dimas" }` dibacakan suara pemeran itu & mulutnya bergerak. Pendek (≤ 12 kata),
+  1–2 per adegan; sisanya narator. Angka di dialog tetap ditulis dengan kata.
+- **Pemeran tetap** (konsisten antar-episode): `dimas` (25, gaji Rp5 jt, gampang tergoda promo/cicilan), `rani` (27, berhijab,
+  gaji Rp6 jt, rapi), `sales` (wajah "penggoda": sales, teman ajak paylater, admin pinjol), `bang` (Bang Hitung, mentor berkacamata,
+  yang bilang "hitung dulu").
+- Skema: `{ "type": "cerita", "latar": "dealer|kantor|kos|hp", "spanduk"?: "teks spanduk dealer", "teks"?: "keterangan", "teks_baris"?: n,
+  "pemeran": [{ "id", "ekspresi", "pose", "x"?: 0–1, "hadap"?: "kiri|kanan" }],
+  "benda": [{ "id", "baris"?: n (muncul saat baris ke-n), "x"?: 0–1, …field }],
+  "gelembung": { "oleh": "dimas", "teks": "Total *Rp42 juta?!*" (*…* = merah), "jenis": "pikir|bicara", "baris": n } }`
+  `ekspresi`/`pose` boleh string atau array per baris (mis. `["senang","kaget"]` → berubah di baris 2; kaget/panik = lompat kecil).
+- Ekspresi: `netral senang senyum kaget bingung sedih mikir panik`. Pose: `diam kaget(tangan di pipi) tunjuk pinggang hp mikir sorak dadah`.
+- Benda: `motor {warna}`, `papan {teks:[judul, besar, baris3, baris4]}`, `uang {teks}`, `dompet {teks, kosong}`, `kalender {judul, teks}`,
+  `label {teks, warna, y?}` (tulisan melayang di atas), `notif {judul, teks, ikon, warna}` (di latar `hp` tersusun di layar HP).
+- Nama salah → build berhenti dengan `✗` berisi daftar pilihan. Latar/benda yang belum ada: pilih yang paling dekat
+  (mis. warung → `kos`), catat di laporan; menambah aset baru di `src/kartun.js` hanya jika pemilik meminta.
+

@@ -3,6 +3,7 @@
 <head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
 <body>
 <canvas id="c"></canvas>
+<script src="kartun.js"></script>
 <script>
 // Panggung animasi tema keuangan & bisnis (motion graphics gelap, grafik, angka).
 const cv = document.getElementById('c');
@@ -303,6 +304,8 @@ const SCENES = {
     });
   },
 
+  cerita(sc, t) { adeganCerita(sc, t); },
+
   penutup(sc, t, B) {
     B = header(sc, t, B);
     const items = sc.items || [], T = reveals(sc, items.length), rowH = Math.min(110 * U, B.h / Math.max(1, items.length));
@@ -321,9 +324,9 @@ const SCENES = {
 function chrome(sc, t) {
   let bab = null;
   for (const s of TL.scenes) { if (s.start > t) break; if (s.bab) bab = s.bab; }
-  const topY = VERT ? 200 * U : 80 * U;
-  if (bab) { ctx.save(); ctx.globalAlpha = 0.95; pill(bab, VERT ? W / 2 - 0 : 130 * U, topY, 26 * U, 'rgba(255,255,255,0.12)', C.text, VERT ? 'center' : 'left'); ctx.restore(); }
-  if (INFO.channel && !VERT) text(INFO.channel, W - 130 * U, topY, 28 * U, C.muted, { align: 'right', w: 900 });
+  const topY = VERT ? 200 * U : 80 * U, terang = sc.type === 'cerita', redup = terang ? '#5b5345' : C.muted;
+  if (bab) { ctx.save(); ctx.globalAlpha = 0.95; pill(bab, VERT ? W / 2 - 0 : 130 * U, topY, 26 * U, terang ? '#1A1A1A' : 'rgba(255,255,255,0.12)', C.text, VERT ? 'center' : 'left'); ctx.restore(); }
+  if (INFO.channel && !VERT && !terang) text(INFO.channel, W - 130 * U, topY, 28 * U, C.muted, { align: 'right', w: 900 });
   if (!VERT) { // progress
     ctx.fillStyle = 'rgba(255,255,255,0.08)'; ctx.fillRect(0, H - 8 * U, W, 8 * U);
     ctx.fillStyle = col(sc.warna); ctx.fillRect(0, H - 8 * U, W * t / INFO.total, 8 * U);
@@ -335,12 +338,12 @@ function chrome(sc, t) {
     ctx.strokeStyle = col(sc.warna) + '88'; ctx.lineWidth = 4 * U;
     for (let i = 0; i < 5; i++) { const h = (8 + m * 34 * (0.5 + hash(i + Math.floor(t * 12)) * 0.5)) * U; ctx.beginPath(); ctx.moveTo(nx + (i - 2) * 12 * U, ny - h / 2); ctx.lineTo(nx + (i - 2) * 12 * U, ny + h / 2); ctx.stroke(); }
   }
-  if (sc.catatan_kecil) text(sc.catatan_kecil, W / 2, VERT ? H - 420 * U : H - 60 * U, 26 * U, C.muted, { maxW: W * 0.8, w: 700 });
+  if (sc.catatan_kecil) text(sc.catatan_kecil, W / 2, VERT ? H - 420 * U : H - 60 * U, 26 * U, redup, { maxW: W * 0.8, w: 700 });
 }
 
 function draw(t, mode) {
   const sc = TL.scenes.find(s => t >= s.start && t < s.end) || TL.scenes[TL.scenes.length - 1];
-  background(t, col(sc.warna));
+  if (sc.type === 'cerita' && mode !== 'thumb') { ctx.fillStyle = '#FFF3D1'; ctx.fillRect(0, 0, W, H); } else background(t, col(sc.warna));
   if (mode === 'thumb') return thumb();
   const B = box();
   ctx.save();

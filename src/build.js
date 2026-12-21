@@ -5,6 +5,7 @@ const path = require('path');
 const { spawn } = require('child_process');
 const { chromium } = require('playwright');
 const A = require('./audio');
+const { SUARA_PEMERAN, KARTUN } = require('./kartun');
 
 const ROOT = path.join(__dirname, '..');
 const args = process.argv.slice(2);
@@ -22,6 +23,18 @@ const THEMES = {
     gaya: 'Bacalah dengan santai, yakin, dan jelas — seperti menjelaskan ke teman sambil ngopi. Tempo sedang, jangan terburu-buru.' },
 };
 const TH = THEMES[ep.tema || 'anak'];
+
+// Validasi adegan "cerita" agar salah ketik nama latar/pemeran/benda ketahuan sebelum render.
+const salah = [];
+ep.adegan.forEach((sc, i) => {
+  if (sc.type !== 'cerita') return;
+  const cek = (jenis, v) => [].concat(v ?? []).forEach(x => x && !KARTUN[jenis].includes(x) && salah.push(`adegan ${i}: ${jenis} "${x}" tidak ada (pilihan: ${KARTUN[jenis].join(', ')})`));
+  cek('latar', sc.latar);
+  (sc.pemeran || []).forEach(p => { cek('pemeran', p.id); cek('ekspresi', p.ekspresi); cek('pose', p.pose); });
+  (sc.benda || []).forEach(b => cek('benda', typeof b === 'string' ? b : b.id));
+  sc.baris.forEach(b => b.bicara && cek('pemeran', b.bicara));
+});
+if (salah.length) { console.error('✗ ' + salah.join('\n✗ ')); process.exit(1); }
 fs.mkdirSync(OUT, { recursive: true });
 const FPS = DRAFT ? 24 : 30;
 const AUDIO_EXT = ['m4a', 'mp3', 'wav', 'ogg', 'aac', 'webm', 'opus', 'flac', '3gp', 'amr'];
@@ -31,7 +44,10 @@ const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2,
 const lines = [];
 ep.adegan.forEach((sc, si) => sc.baris.forEach((b, bi) => {
   const text = typeof b === 'string' ? b : b.teks;
-  lines.push({ no: lines.length + 1, si, bi, text, hint: typeof b === 'string' ? '' : (b.catatan || ''), muncul: b.muncul });
+  const bicara = typeof b === 'string' ? undefined : b.bicara;
+  const hint = [bicara ? `suara ${bicara}` : '', typeof b === 'string' ? '' : (b.catatan || '')].filter(Boolean).join('; ');
+  lines.push({ no: lines.length + 1, si, bi, text, hint, muncul: b.muncul, bicara,
+    suara: bicara ? { ...(SUARA_PEMERAN[bicara] || {}), ...((ep.suara_pemeran || {})[bicara] || {}) } : undefined });
 }));
 const pad = n => String(n).padStart(3, '0');
 fs.mkdirSync(path.join(ROOT, 'naskah'), { recursive: true });
@@ -81,7 +97,7 @@ function timeline(sceneIdx, endcard = false) {
     t += TH.lead;
     lines.filter(l => l.si === si).forEach((l, k) => {
       if (k > 0) t += src.type === 'kuis' && k === 1 ? 3.6 : src.type === 'hitung' ? 0.35 : TH.gap; // jeda; kuis = hitung mundur
-      sc.lines.push({ start: t, end: t + l.dur, text: l.text, muncul: l.muncul });
+      sc.lines.push({ start: t, end: t + l.dur, text: l.text, muncul: l.muncul, bicara: l.bicara });
       if (l.pcm) clips.push({ start: t, pcm: l.pcm });
       t += l.dur;
     });
@@ -92,6 +108,11 @@ function timeline(sceneIdx, endcard = false) {
       effects.push({ t: sc.start + 0.05, kind: 'whoosh' });
       sc.lines.forEach(l => l.muncul && effects.push({ t: l.start, kind: 'tick' }));
     } else effects.push({ t: sc.start + 0.2, kind: 'pop' });
+    if (src.type === 'cerita') { // bunyi "pop" saat benda/gelembung muncul
+      const at = n => (n && sc.lines[n - 1]) ? sc.lines[n - 1].start : sc.start + 0.25;
+      (src.benda || []).forEach(b => b.baris && effects.push({ t: at(b.baris), kind: 'pop' }));
+      [].concat(src.gelembung || []).forEach(g => effects.push({ t: at(g.baris || sc.lines.length), kind: 'pop' }));
+    }
     if (src.type === 'kata' && sc.lines[1]) effects.push({ t: sc.lines[1].start, kind: 'ding' });
     if (src.type === 'kuis' && sc.lines[1]) {
       for (let i = 1; i <= 3; i++) effects.push({ t: sc.lines[1].start - i, kind: 'tick' });
