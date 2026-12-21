@@ -120,7 +120,7 @@ Kompilasi: `node src/compile.js <nama> k001 k002 …`
 
 Adegan dengan `"hanya_shorts": true` tetap masuk naskah rekaman, tapi hanya dipakai di Shorts. Letakkan di akhir array `adegan`.
 
-## Cerita kartun 2D (wajib mulai k013)
+## Cerita kartun 2D (wajib mulai k012)
 Pemeran kartun + latar membawakan cerita; **grafik tetap untuk semua angka** (cerita = pembungkus, ±30–40% durasi).
 - **Video panjang**: adegan 0 boleh `cerita` sebagai hook (angka mengejutkan wajib tampil ≤ 5 dtk lewat `label`/`papan`/`gelembung`;
   aturan ≤ 25 kata tetap), atau `hook` lalu `cerita` sebelum detik 20. Tiap bab dibuka 1 `cerita` pendek (2–3 baris) sebagai jembatan
