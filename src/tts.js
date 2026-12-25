@@ -33,7 +33,18 @@ async function voiceLines(lines, suara, cacheDir) {
     const sv = l.suara || suara; // baris dialog pemeran memakai suaranya sendiri
     const key = crypto.createHash('sha1').update(JSON.stringify([l.text, sv || DEFAULT])).digest('hex').slice(0, 12);
     const f = path.join(cacheDir, `${String(l.no).padStart(3, '0')}-${key}.wav`);
-    if (!fs.existsSync(f)) { await synth(l.text, sv, f); made++; process.stdout.write(`\r… Suara AI: ${made} baris  `); }
+    if (!fs.existsSync(f)) {
+      // Penjaga halusinasi: Chirp3 kadang menghasilkan suara ngawur/bahasa asing yang jauh lebih panjang dari teksnya.
+      const words = l.text.split(/\s+/).length, batas = words * 0.6 + 2.5; // detik (≈ di bawah 100 kata/menit = mencurigakan)
+      for (let coba = 1; ; coba++) {
+        await synth(l.text, sv, f);
+        const dur = (fs.statSync(f).size - 44) / (48000 * 2);
+        if (dur <= batas) break;
+        if (coba >= 3) { console.log(`\n! Baris ${l.no} tetap terlalu panjang (${dur.toFixed(1)} dtk untuk ${words} kata), cek manual: "${l.text.slice(0, 60)}"`); break; }
+        console.log(`\n! Baris ${l.no}: suara AI ${dur.toFixed(1)} dtk untuk ${words} kata (curiga ngawur), dibuat ulang (${coba + 1}/3)`);
+      }
+      made++; process.stdout.write(`\r… Suara AI: ${made} baris  `);
+    }
     files.push(f);
   }
   if (made) console.log();
