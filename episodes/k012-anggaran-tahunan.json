@@ -1,0 +1,1149 @@
+{
+  "id": "k012",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Template Anggaran Tahunan",
+  "musik_seed": 139,
+  "adegan": [
+    {
+      "type": "cerita",
+      "latar": "kos",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "panik",
+            "bingung"
+          ],
+          "pose": [
+            "kaget",
+            "mikir"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "label",
+          "teks": "TAGIHAN SETAHUN: Rp9 JT",
+          "warna": "red",
+          "baris": 1
+        },
+        {
+          "id": "dompet",
+          "kosong": true,
+          "teks": "Gaji Rp5 jt",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Tagihan yang cuma datang setahun sekali, kalau dijumlah bisa sembilan juta. Padahal gajimu lima juta.",
+        {
+          "teks": "Kok tiap bulan ada aja tagihan dadakan?",
+          "bicara": "dimas"
+        }
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Tagihan yang datang tiba-tiba",
+      "latar": "loket",
+      "spanduk": "PEMBAYARAN PAJAK KENDARAAN",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "netral",
+            "kaget",
+            "sedih"
+          ],
+          "pose": [
+            "diam",
+            "kaget",
+            "diam"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "tagihan",
+          "judul": "PAJAK MOTOR",
+          "teks": "Rp350.000",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Contohnya Dimas. Bulan Mei, dia antre di loket buat bayar pajak motor, tiga ratus lima puluh ribu.",
+        {
+          "teks": "Lho, kok bulan ini? Uangnya udah kepakai!",
+          "bicara": "dimas"
+        },
+        "Masalahnya bukan di pajaknya. Dimas tahu pajak itu pasti datang tiap tahun, tapi dia nggak pernah nyiapin uangnya dari jauh hari. Jadi tiap tagihan tahunan datang, rasanya selalu kayak kejutan, padahal tanggalnya udah jelas dari tahun lalu."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Tagihan tahunan Dimas",
+      "format": "rp",
+      "maks": 3500000,
+      "items": [
+        {
+          "label": "Lebaran & mudik",
+          "nilai": 3000000,
+          "warna": "red"
+        },
+        {
+          "label": "Daftar ulang adik",
+          "nilai": 2500000,
+          "warna": "gold"
+        },
+        {
+          "label": "Liburan",
+          "nilai": 1500000,
+          "warna": "blue"
+        },
+        {
+          "label": "Kondangan & kado",
+          "nilai": 1200000,
+          "warna": "purple"
+        },
+        {
+          "label": "Servis motor",
+          "nilai": 450000,
+          "warna": "green"
+        },
+        {
+          "label": "Pajak motor",
+          "nilai": 350000,
+          "warna": "green"
+        }
+      ],
+      "catatan_kecil": "Ilustrasi, sesuaikan dengan kondisimu.",
+      "baris": [
+        {
+          "teks": "Dan ternyata bukan cuma pajak. Coba kita daftar semua tagihan tahunan Dimas. Paling besar, Lebaran dan mudik, sekitar tiga juta. Lebaran ini termasuk ongkos mudik, baju, dan amplop buat keponakan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Daftar ulang sekolah adiknya di bulan Juli, dua setengah juta. Ini nggak bisa ditawar, dan datangnya selalu di bulan yang sama.",
+          "muncul": 2
+        },
+        {
+          "teks": "Liburan akhir tahun, satu setengah juta. Ini sebenarnya pilihan, tapi kalau udah direncanain, ya harus disiapin juga.",
+          "muncul": 3
+        },
+        {
+          "teks": "Kondangan dan kado sepanjang tahun, satu juta dua ratus ribu.",
+          "muncul": 4
+        },
+        {
+          "teks": "Terus servis besar motor empat ratus lima puluh ribu, dan pajak motor tadi. Kalau dijumlah, totalnya sembilan juta.",
+          "muncul": 6
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Gaji vs pengeluaran Dimas per bulan",
+      "format": "jt",
+      "maks": 8000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Gaji",
+          "warna": "blue",
+          "data": [
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000
+          ]
+        },
+        {
+          "label": "Pengeluaran",
+          "warna": "red",
+          "data": [
+            4500000,
+            4500000,
+            7500000,
+            4500000,
+            4850000,
+            4500000,
+            7000000,
+            4950000,
+            4900000,
+            4900000,
+            4500000,
+            6400000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Sekarang lihat dampaknya ke gaji. Garis biru ini gaji Dimas, lima juta tiap bulan, datar.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah ini pengeluarannya. Bulan biasa sekitar empat setengah juta, jadi masih sisa lima ratus ribu, yang biasanya habis buat jajan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi lihat lonjakannya. Maret pas Lebaran, Juli pas daftar ulang, Desember pas liburan. Garis merahnya nembus jauh di atas gaji.",
+          "muncul": 2
+        },
+        {
+          "teks": "Di bulan-bulan itu, Dimas terpaksa nutup pakai paylater atau kartu kredit. Bulan berikutnya, cicilan utang itu ikut motong gaji, jadi bulan biasa pun ikut kerasa sempit.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "warna": "red",
+      "label": "Kalau dihitung setahun, Dimas tekor",
+      "nilai": 3000000,
+      "format": "rp",
+      "catatan": "Rp63 jt pengeluaran − Rp60 jt gaji, belum termasuk bunga utang",
+      "baris": [
+        "Coba hitung setahun penuh. Pengeluarannya enam puluh tiga juta, gajinya cuma enam puluh juta.",
+        "Tekor tiga juta. Dan karena ditutup pakai utang, angka aslinya lebih besar lagi, ketambahan bunga dan denda. Kalau polanya diulang tiap tahun, lima tahun lagi utangnya bisa numpuk sampai lima belas juta, belum termasuk bunganya."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Lebaran Rp3 jt ditutup pakai apa?",
+      "format": "rp",
+      "maks": 4000000,
+      "catatan_kecil": "Ilustrasi biaya 3% per bulan, beda tiap penyedia.",
+      "items": [
+        {
+          "label": "Dana sendiri",
+          "nilai": 3000000,
+          "warna": "green"
+        },
+        {
+          "label": "Paylater 6 bulan",
+          "nilai": 3540000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Contohnya Lebaran. Kalau pakai uang yang udah disiapin, biayanya ya tiga juta. Batang hijau ini.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau ditutup paylater enam bulan, dengan biaya ilustrasi tiga persen sebulan, totalnya jadi tiga juta lima ratus empat puluh ribu. Batang merahnya lebih tinggi.",
+          "muncul": 2
+        },
+        {
+          "teks": "Selisih lima ratus empat puluh ribu itu uang yang hilang cuma karena nggak nyiapin dari awal. Dan itu baru dari satu tagihan.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Hitung total setahun",
+      "latar": "kantor",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "sedih",
+            "bingung",
+            "bingung"
+          ],
+          "pose": [
+            "diam",
+            "mikir",
+            "mikir"
+          ]
+        },
+        {
+          "id": "bang",
+          "ekspresi": [
+            "netral",
+            "netral",
+            "senyum"
+          ],
+          "pose": [
+            "pinggang",
+            "pinggang",
+            "tunjuk"
+          ]
+        }
+      ],
+      "gelembung": {
+        "oleh": "bang",
+        "teks": "Total ÷ *12 bulan*",
+        "jenis": "bicara",
+        "baris": 3
+      },
+      "baris": [
+        "Besoknya di kantor, Dimas curhat ke Bang Hitung. Dia cerita soal pajak motor, daftar ulang adiknya, dan Lebaran yang bikin dia ngutang.",
+        {
+          "teks": "Bang, gajiku kurang ya?",
+          "bicara": "dimas"
+        },
+        {
+          "teks": "Bukan kurang. Tagihan tahunannya aja yang nggak dicicil.",
+          "bicara": "bang"
+        }
+      ]
+    },
+    {
+      "type": "rumus",
+      "judul": "Cicil tagihan tahunan ke diri sendiri",
+      "items": [
+        {
+          "teks": "Total tagihan tahunan",
+          "hasil": "Rp9 jt"
+        },
+        {
+          "teks": "Dibagi 12 bulan",
+          "hasil": "Rp750 rb/bulan",
+          "warna": "gold"
+        },
+        {
+          "teks": "Kalau per hari",
+          "hasil": "± Rp25 rb"
+        }
+      ],
+      "baris": [
+        "Caranya gampang. Jumlahkan semua tagihan tahunan tadi, sembilan juta.",
+        "Bagi dua belas bulan, jadi tujuh ratus lima puluh ribu sebulan. Ini angka yang harus kamu sisihkan, di luar tabungan dan dana darurat.",
+        "Kalau dihitung per hari, sekitar dua puluh lima ribu. Kurang lebih segelas kopi kekinian. Anggap aja kamu punya tagihan bulanan baru, namanya cicilan ke diri sendiri. Bedanya, cicilan ini tanpa bunga, dan uangnya tetap punya kamu. Gampang diingat, kan?"
+      ]
+    },
+    {
+      "type": "donut",
+      "judul": "Sembilan juta itu buat apa aja?",
+      "tengah": "Rp9 jt",
+      "items": [
+        {
+          "label": "Lebaran",
+          "nilai": 3000000,
+          "warna": "red"
+        },
+        {
+          "label": "Sekolah",
+          "nilai": 2500000,
+          "warna": "gold"
+        },
+        {
+          "label": "Liburan",
+          "nilai": 1500000,
+          "warna": "blue"
+        },
+        {
+          "label": "Lainnya",
+          "nilai": 2000000,
+          "warna": "green",
+          "sub": "Kondangan, servis, pajak"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau digambar, sepertiga sendiri buat Lebaran, bagian merah ini. Lebaran memang paling berat, makanya harus disiapin paling awal.",
+          "muncul": 1
+        },
+        {
+          "teks": "Bagian kuning, hampir tiga puluh persen, buat sekolah adiknya.",
+          "muncul": 2
+        },
+        {
+          "teks": "Biru buat liburan.",
+          "muncul": 3
+        },
+        {
+          "teks": "Sisanya, bagian hijau, gabungan kondangan, servis motor, dan pajak. Kecil-kecil, tapi kalau dijumlah dua juta. Justru yang kecil-kecil ini yang paling sering kelupaan waktu bikin anggaran.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Tagihan tahunan yang sering lupa",
+      "items": [
+        {
+          "ikon": "🪪",
+          "teks": "Perpanjang SIM (5 tahun sekali)"
+        },
+        {
+          "ikon": "🎁",
+          "teks": "Ulang tahun & hadiah keluarga"
+        },
+        {
+          "ikon": "🛠️",
+          "teks": "Perbaikan rumah atau kos"
+        },
+        {
+          "ikon": "📱",
+          "teks": "Langganan & biaya tahunan"
+        }
+      ],
+      "baris": [
+        "Selain daftar tadi, ada juga tagihan yang sering kelupaan. Misalnya perpanjang SIM. Datangnya lima tahun sekali, jadi biayanya bisa dibagi enam puluh bulan.",
+        "Ulang tahun orang tua, pasangan, atau hadiah buat keluarga. Kecil, tapi pasti ada tiap tahun.",
+        "Perbaikan rumah atau kamar kos, kayak atap bocor atau ganti kipas angin. Biayanya nggak tentu, jadi sisihkan sedikit tiap bulan.",
+        "Dan langganan tahunan atau biaya administrasi yang ditagih setahun sekali. Masukin semua ke daftar, biar nggak ada lagi kejutan."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Biar muat di gaji Rp5 jt",
+      "format": "rp",
+      "maks": 5000000,
+      "items": [
+        {
+          "label": "Rutin sekarang",
+          "nilai": 4500000,
+          "warna": "red"
+        },
+        {
+          "label": "Rutin dipangkas",
+          "nilai": 4250000,
+          "warna": "green"
+        },
+        {
+          "label": "Dana tahunan",
+          "nilai": 750000,
+          "warna": "gold"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Tapi tunggu. Pengeluaran rutin Dimas empat setengah juta, jadi sisanya cuma lima ratus ribu. Masih kurang dua ratus lima puluh ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Jadi pengeluaran rutinnya dipangkas sedikit, jadi empat juta dua ratus lima puluh ribu. Misalnya, kurangi kopi kekinian sepuluh kali sebulan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Batang kuning ini, tujuh ratus lima puluh ribu, langsung disisihkan tiap gajian. Totalnya pas lima juta. Atau kurangi langganan yang jarang dipakai. Intinya, dua ratus lima puluh ribu ini dicari dari pengeluaran yang paling nggak kerasa.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Jebakan tagihan duluan",
+      "latar": "bank",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "senyum",
+            "senang",
+            "bingung"
+          ],
+          "pose": [
+            "diam",
+            "sorak",
+            "mikir"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "celengan",
+          "teks": "Rp750 rb/bulan",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Dimas semangat. Rencananya, mulai Januari dia nyisihin tujuh ratus lima puluh ribu tiap gajian, ke rekening terpisah. Rekening ini nggak dipakai buat apa pun selain tagihan tahunan.",
+        {
+          "teks": "Januari nanti aku mulai, pasti aman!",
+          "bicara": "dimas"
+        },
+        "Kedengarannya aman. Tapi ternyata ada satu jebakan."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Kalau mulai nyicil Januari",
+      "format": "jt",
+      "maks": 10000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Total setoran",
+          "warna": "green",
+          "data": [
+            750000,
+            1500000,
+            2250000,
+            3000000,
+            3750000,
+            4500000,
+            5250000,
+            6000000,
+            6750000,
+            7500000,
+            8250000,
+            9000000
+          ]
+        },
+        {
+          "label": "Total tagihan datang",
+          "warna": "red",
+          "data": [
+            0,
+            0,
+            3000000,
+            3000000,
+            3350000,
+            3350000,
+            5850000,
+            6300000,
+            6700000,
+            7100000,
+            7100000,
+            9000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Garis hijau ini total setoran kalau Dimas mulai Januari. Naik tujuh ratus lima puluh ribu tiap bulan, sampai sembilan juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah ini total tagihan yang udah datang. Akhir tahun ketemu di sembilan juta. Kelihatannya pas.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi lihat bulan Maret. Lebaran tiga juta datang, padahal setorannya baru dua juta dua ratus lima puluh ribu. Garis merah di atas garis hijau.",
+          "muncul": 2
+        },
+        {
+          "teks": "Juli juga sama, pas daftar ulang. Tagihan yang datang duluan, itulah jebakannya. Jebakan ini sering banget bikin orang yang udah rajin nabung tetap ngutang.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Kalau mulai gajian Desember ini",
+      "format": "jt",
+      "maks": 10000000,
+      "x": [
+        "Des",
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Total setoran",
+          "warna": "green",
+          "data": [
+            750000,
+            1500000,
+            2250000,
+            3000000,
+            3750000,
+            4500000,
+            5250000,
+            6000000,
+            6750000,
+            7500000,
+            8250000,
+            9000000,
+            9750000
+          ]
+        },
+        {
+          "label": "Total tagihan datang",
+          "warna": "red",
+          "data": [
+            0,
+            0,
+            0,
+            3000000,
+            3000000,
+            3350000,
+            3350000,
+            5850000,
+            6300000,
+            6700000,
+            7100000,
+            7100000,
+            9000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Solusinya sederhana: jangan nunggu Januari. Mulai dari gajian Desember ini. Garis hijaunya jadi start satu langkah lebih awal.",
+          "muncul": 1
+        },
+        {
+          "teks": "Sekarang lihat Maret. Setorannya pas tiga juta, cukup buat Lebaran. Juli juga aman, garis hijau tetap di atas.",
+          "muncul": 2
+        },
+        {
+          "teks": "Akhir tahun malah sisa tujuh ratus lima puluh ribu, jadi modal awal buat tahun berikutnya. Dan karena tiap tahun polanya sama, makin lama makin enteng.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "cerita",
+      "latar": "rumah",
+      "lebaran": true,
+      "spanduk": "Selamat Hari Raya",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "senyum",
+            "senang",
+            "senyum"
+          ],
+          "pose": [
+            "diam",
+            "sorak",
+            "diam"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "uang",
+          "teks": "Rp3 jt siap",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Karena mulai dari Desember, waktu Lebaran datang bulan Maret, uangnya udah ada tiga juta. Ongkos mudik, baju, amplop, semuanya dibayar tunai.",
+        {
+          "teks": "Mudik tahun ini tanpa ngutang. Lega banget!",
+          "bicara": "dimas"
+        },
+        "Tagihannya sama, gajinya sama. Bedanya cuma kapan mulai nyicilnya. Dan karena nggak ada utang baru, gajinya di bulan April tetap utuh."
+      ]
+    },
+    {
+      "type": "poin",
+      "bab": "Template anggaran tahunan",
+      "judul": "Template anggaran tahunan (4 langkah)",
+      "items": [
+        {
+          "ikon": "📋",
+          "teks": "Daftar semua tagihan tahunan"
+        },
+        {
+          "ikon": "📅",
+          "teks": "Tulis bulan jatuh temponya"
+        },
+        {
+          "ikon": "➗",
+          "teks": "Total ÷ 12 = setoran bulanan"
+        },
+        {
+          "ikon": "🏦",
+          "teks": "Transfer otomatis ke rekening terpisah"
+        }
+      ],
+      "baris": [
+        "Biar kamu bisa langsung praktik, ini templatenya. Satu, daftar semua tagihan tahunan. Cara paling gampang, buka mutasi rekening dua belas bulan terakhir, cari pengeluaran yang cuma muncul sekali setahun.",
+        "Dua, tulis bulan jatuh temponya. Ini penting biar kamu tahu tagihan mana yang datang duluan.",
+        "Tiga, jumlahkan, terus bagi dua belas. Kalau angkanya nggak muat, pangkas sedikit pengeluaran rutin, kayak Dimas tadi. Simpan daftar tagihannya, terus perbarui tiap akhir tahun, karena biaya sekolah dan harga-harga biasanya naik.",
+        "Empat, pasang transfer otomatis di tanggal gajian ke rekening terpisah, biar nggak kepakai jajan. Cuma butuh beberapa menit buat ngaturnya, dan setelah itu jalan sendiri."
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Tanpa template vs dengan template",
+      "kiri": {
+        "judul": "Tanpa template",
+        "ikon": "😵",
+        "warna": "red"
+      },
+      "kanan": {
+        "judul": "Dengan template",
+        "ikon": "😌",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Tagihan = kejutan",
+          "kanan": "Tagihan = jadwal"
+        },
+        {
+          "kiri": "Ditutup paylater",
+          "kanan": "Pakai dana sendiri"
+        },
+        {
+          "kiri": "Setahun tekor Rp3 jt",
+          "kanan": "Setahun pas, sisa Rp750 rb"
+        },
+        {
+          "kiri": "Panik tiap Lebaran",
+          "kanan": "Lebaran tenang"
+        }
+      ],
+      "baris": [
+        "Bedanya kelihatan jelas. Tanpa template, tiap tagihan rasanya kayak kejutan. Dengan template, tagihan cuma jadwal yang udah ketahuan.",
+        "Tanpa template, ditutup paylater. Dengan template, pakai uang sendiri yang udah disiapin.",
+        "Hasil setahunnya, tekor tiga juta lawan pas, bahkan sisa tujuh ratus lima puluh ribu.",
+        "Dan yang paling kerasa, Lebaran jadi momen seneng, bukan momen panik. Dan kamu nggak perlu gaji lebih besar buat dapat hasil ini."
+      ]
+    },
+    {
+      "type": "cerita",
+      "latar": "kantor",
+      "pemeran": [
+        {
+          "id": "rani",
+          "ekspresi": [
+            "senyum",
+            "senyum",
+            "senyum"
+          ],
+          "pose": [
+            "diam",
+            "tunjuk",
+            "diam"
+          ]
+        },
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "netral",
+            "mikir",
+            "senang"
+          ],
+          "pose": [
+            "diam",
+            "mikir",
+            "sorak"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "kalender",
+          "judul": "GAJIAN",
+          "teks": "25",
+          "baris": 2
+        }
+      ],
+      "baris": [
+        "Rani, teman sekantor Dimas, ternyata udah lama pakai cara ini.",
+        {
+          "teks": "Aku pakai cara ini dua tahun. Lebaran nggak pernah ngutang.",
+          "bicara": "rani"
+        },
+        {
+          "teks": "Oke, mulai gajian ini aku sisihin!",
+          "bicara": "dimas"
+        },
+        "Rani juga bilang, triknya cuma satu: anggap setoran ini tagihan wajib, sama kayak bayar kos."
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "Anggaran tahunan anti tekor",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi.",
+      "items": [
+        "Daftar semua tagihan tahunan",
+        "Tulis bulan jatuh temponya",
+        "Total ÷ 12 = setoran bulanan",
+        "Mulai gajian ini, jangan tunggu Januari",
+        "Rekening terpisah + transfer otomatis"
+      ],
+      "baris": [
+        "Jadi rangkumannya. Satu, daftar semua tagihan tahunanmu.",
+        "Dua, tulis kapan jatuh temponya.",
+        "Tiga, jumlahkan, bagi dua belas, itu setoran bulananmu.",
+        "Empat, mulai dari gajian ini, jangan nunggu Januari, karena tagihan besar sering datang duluan. Desember ini juga gajian, jadi momennya pas banget.",
+        "Lima, taruh di rekening terpisah dengan transfer otomatis. Tulis di komentar, tagihan tahunan apa yang paling sering bikin kamu kaget.",
+        "Tonton juga video resolusi keuangan di layar ini, dan subscribe biar nggak ketinggalan. Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "kos",
+      "teks": "Gaji Rp5 juta, kok setahun tekor Rp3 juta?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": "bingung",
+          "pose": "mikir"
+        }
+      ],
+      "baris": [
+        "Gaji lima juta, kok setahun bisa tekor tiga juta?"
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Gaji vs pengeluaran Dimas per bulan",
+      "format": "jt",
+      "maks": 8000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Gaji",
+          "warna": "blue",
+          "data": [
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000,
+            5000000
+          ]
+        },
+        {
+          "label": "Pengeluaran",
+          "warna": "red",
+          "data": [
+            4500000,
+            4500000,
+            7500000,
+            4500000,
+            4850000,
+            4500000,
+            7000000,
+            4950000,
+            4900000,
+            4900000,
+            4500000,
+            6400000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Garis biru, gaji lima juta tiap bulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah, pengeluarannya. Bulan biasa masih aman.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi Maret, Juli, dan Desember nembus di atas gaji. Lebaran, daftar ulang, liburan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ada cara nyicil tagihan itu dari sekarang. Lengkapnya di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ],
+      "hanya_shorts": true
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "rumah",
+      "lebaran": true,
+      "teks": "Lebaran Rp3 juta pakai paylater, bahaya?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": "mikir",
+          "pose": "hp"
+        }
+      ],
+      "baris": [
+        "Biaya Lebaran tiga juta, ditutup pakai paylater. Bahaya?"
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Biaya Lebaran Rp3 jt",
+      "format": "rp",
+      "maks": 4000000,
+      "catatan_kecil": "Ilustrasi biaya 3% per bulan, beda tiap penyedia.",
+      "items": [
+        {
+          "label": "Dana sendiri",
+          "nilai": 3000000,
+          "warna": "green"
+        },
+        {
+          "label": "Paylater 6 bulan",
+          "nilai": 3540000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau pakai uang yang udah disiapin, ya tiga juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kalau pakai paylater enam bulan, dengan biaya ilustrasi tiga persen sebulan, totalnya tiga juta lima ratus empat puluh ribu.",
+          "muncul": 2
+        },
+        "Padahal bisa dicicil ke diri sendiri. Lengkapnya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "bank",
+      "teks": "Rp25 ribu sehari, tagihan setahun lunas?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": "senyum",
+          "pose": "diam"
+        }
+      ],
+      "benda": [
+        {
+          "id": "celengan",
+          "teks": "Rp25 rb/hari",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Nyisihin dua puluh lima ribu sehari, tagihan setahun lunas semua?"
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Kalau mulai nyicil Januari",
+      "format": "jt",
+      "maks": 10000000,
+      "x": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "Mei",
+        "Jun",
+        "Jul",
+        "Agu",
+        "Sep",
+        "Okt",
+        "Nov",
+        "Des"
+      ],
+      "items": [
+        {
+          "label": "Total setoran",
+          "warna": "green",
+          "data": [
+            750000,
+            1500000,
+            2250000,
+            3000000,
+            3750000,
+            4500000,
+            5250000,
+            6000000,
+            6750000,
+            7500000,
+            8250000,
+            9000000
+          ]
+        },
+        {
+          "label": "Total tagihan datang",
+          "warna": "red",
+          "data": [
+            0,
+            0,
+            3000000,
+            3000000,
+            3350000,
+            3350000,
+            5850000,
+            6300000,
+            6700000,
+            7100000,
+            7100000,
+            9000000
+          ]
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Dua puluh lima ribu sehari, berarti tujuh ratus lima puluh ribu sebulan. Garis hijau, akhir tahun jadi sembilan juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah, tagihan tahunan yang datang. Ujungnya sama, sembilan juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi di bulan Maret ada jebakan. Lengkapnya di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ],
+      "hanya_shorts": true
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        19,
+        20
+      ],
+      "judul": "Gaji Rp5 Juta, Kok Setahun Tekor Rp3 Juta? #shorts"
+    },
+    {
+      "adegan": [
+        21,
+        22
+      ],
+      "judul": "Lebaran Rp3 Juta Pakai Paylater, Bahaya? #shorts"
+    },
+    {
+      "adegan": [
+        23,
+        24
+      ],
+      "judul": "Rp25 Ribu Sehari, Tagihan Setahun Lunas? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "TAGIHAN SETAHUN RP9 JT",
+        {
+          "teks": "KOK BISA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "GAJI 5 JUTA",
+      "emojis": [
+        "🧾"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "LEBARAN RP3 JT",
+        {
+          "teks": "PAKAI PAYLATER?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "BAHAYA",
+      "emojis": [
+        "💳"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "RP25 RIBU SEHARI",
+        {
+          "teks": "JADI BERAPA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "ANGGARAN TAHUNAN",
+      "emojis": [
+        "📅"
+      ],
+      "warna": "red"
+    }
+  ],
+  "youtube": {
+    "judul": "Anggaran Tahunan: Gaji Rp5 Juta, Kok Setahun Tekor Rp3 Juta?",
+    "judul_alternatif": [
+      "Template Anggaran Tahunan: Pajak, Sekolah, Lebaran Dibagi 12",
+      "Tagihan Tahunan Rp9 Juta? Cicil Rp25 Ribu Sehari dari Sekarang"
+    ],
+    "deskripsi": "Cara membuat anggaran tahunan supaya pajak motor, biaya sekolah, Lebaran, dan liburan tidak bikin tekor: daftar tagihan tahunan, bagi 12, dan mulai menyicil dari sekarang.\n\nDi video ini kita ikuti cerita Dimas (gaji Rp5 juta) yang punya tagihan tahunan Rp9 juta: lonjakan pengeluaran di bulan Lebaran, daftar ulang, dan liburan, kenapa setahun bisa tekor Rp3 juta, cara menyicil Rp750 ribu per bulan ke rekening terpisah, jebakan tagihan yang datang duluan, dan template anggaran tahunan 4 langkah.\n\nDisclaimer: Video ini adalah konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi; sesuaikan dengan kondisi keuanganmu.",
+    "hashtag": [
+      "#anggarantahunan",
+      "#keuanganpribadi",
+      "#sinkingfund"
+    ],
+    "tag": [
+      "anggaran tahunan",
+      "template anggaran",
+      "pengeluaran tahunan",
+      "tagihan tahunan",
+      "sinking fund",
+      "dana lebaran",
+      "biaya sekolah",
+      "pajak motor",
+      "atur gaji",
+      "budgeting",
+      "keuangan pribadi"
+    ],
+    "komentar_sematan": "Tagihan tahunan apa yang paling sering bikin kamu kaget? Tulis di komentar 👇",
+    "playlist": "Atur Gaji & Budget"
+  }
+}

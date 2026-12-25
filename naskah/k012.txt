@@ -1,0 +1,96 @@
+NASKAH REKAMAN — Template Anggaran Tahunan
+Total 80 baris. Bacalah dengan santai, yakin, dan jelas — seperti menjelaskan ke teman sambil ngopi. Tempo sedang, jangan terburu-buru.
+
+CARA 1 (paling mudah): rekam semuanya dalam SATU file, beri jeda ±2 detik di antara setiap baris.
+   Simpan sebagai: rekaman/k012.m4a
+CARA 2: rekam per baris, simpan dengan nomor barisnya.
+   Contoh: rekaman/k012/001.m4a, rekaman/k012/002.m4a, ...
+
+[001] Tagihan yang cuma datang setahun sekali, kalau dijumlah bisa sembilan juta. Padahal gajimu lima juta.
+[002] Kok tiap bulan ada aja tagihan dadakan?
+       (suara dimas)
+[003] Contohnya Dimas. Bulan Mei, dia antre di loket buat bayar pajak motor, tiga ratus lima puluh ribu.
+[004] Lho, kok bulan ini? Uangnya udah kepakai!
+       (suara dimas)
+[005] Masalahnya bukan di pajaknya. Dimas tahu pajak itu pasti datang tiap tahun, tapi dia nggak pernah nyiapin uangnya dari jauh hari. Jadi tiap tagihan tahunan datang, rasanya selalu kayak kejutan, padahal tanggalnya udah jelas dari tahun lalu.
+[006] Dan ternyata bukan cuma pajak. Coba kita daftar semua tagihan tahunan Dimas. Paling besar, Lebaran dan mudik, sekitar tiga juta. Lebaran ini termasuk ongkos mudik, baju, dan amplop buat keponakan.
+[007] Daftar ulang sekolah adiknya di bulan Juli, dua setengah juta. Ini nggak bisa ditawar, dan datangnya selalu di bulan yang sama.
+[008] Liburan akhir tahun, satu setengah juta. Ini sebenarnya pilihan, tapi kalau udah direncanain, ya harus disiapin juga.
+[009] Kondangan dan kado sepanjang tahun, satu juta dua ratus ribu.
+[010] Terus servis besar motor empat ratus lima puluh ribu, dan pajak motor tadi. Kalau dijumlah, totalnya sembilan juta.
+[011] Sekarang lihat dampaknya ke gaji. Garis biru ini gaji Dimas, lima juta tiap bulan, datar.
+[012] Garis merah ini pengeluarannya. Bulan biasa sekitar empat setengah juta, jadi masih sisa lima ratus ribu, yang biasanya habis buat jajan.
+[013] Tapi lihat lonjakannya. Maret pas Lebaran, Juli pas daftar ulang, Desember pas liburan. Garis merahnya nembus jauh di atas gaji.
+[014] Di bulan-bulan itu, Dimas terpaksa nutup pakai paylater atau kartu kredit. Bulan berikutnya, cicilan utang itu ikut motong gaji, jadi bulan biasa pun ikut kerasa sempit.
+[015] Coba hitung setahun penuh. Pengeluarannya enam puluh tiga juta, gajinya cuma enam puluh juta.
+[016] Tekor tiga juta. Dan karena ditutup pakai utang, angka aslinya lebih besar lagi, ketambahan bunga dan denda. Kalau polanya diulang tiap tahun, lima tahun lagi utangnya bisa numpuk sampai lima belas juta, belum termasuk bunganya.
+[017] Contohnya Lebaran. Kalau pakai uang yang udah disiapin, biayanya ya tiga juta. Batang hijau ini.
+[018] Kalau ditutup paylater enam bulan, dengan biaya ilustrasi tiga persen sebulan, totalnya jadi tiga juta lima ratus empat puluh ribu. Batang merahnya lebih tinggi.
+[019] Selisih lima ratus empat puluh ribu itu uang yang hilang cuma karena nggak nyiapin dari awal. Dan itu baru dari satu tagihan.
+[020] Besoknya di kantor, Dimas curhat ke Bang Hitung. Dia cerita soal pajak motor, daftar ulang adiknya, dan Lebaran yang bikin dia ngutang.
+[021] Bang, gajiku kurang ya?
+       (suara dimas)
+[022] Bukan kurang. Tagihan tahunannya aja yang nggak dicicil.
+       (suara bang)
+[023] Caranya gampang. Jumlahkan semua tagihan tahunan tadi, sembilan juta.
+[024] Bagi dua belas bulan, jadi tujuh ratus lima puluh ribu sebulan. Ini angka yang harus kamu sisihkan, di luar tabungan dan dana darurat.
+[025] Kalau dihitung per hari, sekitar dua puluh lima ribu. Kurang lebih segelas kopi kekinian. Anggap aja kamu punya tagihan bulanan baru, namanya cicilan ke diri sendiri. Bedanya, cicilan ini tanpa bunga, dan uangnya tetap punya kamu. Gampang diingat, kan?
+[026] Kalau digambar, sepertiga sendiri buat Lebaran, bagian merah ini. Lebaran memang paling berat, makanya harus disiapin paling awal.
+[027] Bagian kuning, hampir tiga puluh persen, buat sekolah adiknya.
+[028] Biru buat liburan.
+[029] Sisanya, bagian hijau, gabungan kondangan, servis motor, dan pajak. Kecil-kecil, tapi kalau dijumlah dua juta. Justru yang kecil-kecil ini yang paling sering kelupaan waktu bikin anggaran.
+[030] Selain daftar tadi, ada juga tagihan yang sering kelupaan. Misalnya perpanjang SIM. Datangnya lima tahun sekali, jadi biayanya bisa dibagi enam puluh bulan.
+[031] Ulang tahun orang tua, pasangan, atau hadiah buat keluarga. Kecil, tapi pasti ada tiap tahun.
+[032] Perbaikan rumah atau kamar kos, kayak atap bocor atau ganti kipas angin. Biayanya nggak tentu, jadi sisihkan sedikit tiap bulan.
+[033] Dan langganan tahunan atau biaya administrasi yang ditagih setahun sekali. Masukin semua ke daftar, biar nggak ada lagi kejutan.
+[034] Tapi tunggu. Pengeluaran rutin Dimas empat setengah juta, jadi sisanya cuma lima ratus ribu. Masih kurang dua ratus lima puluh ribu.
+[035] Jadi pengeluaran rutinnya dipangkas sedikit, jadi empat juta dua ratus lima puluh ribu. Misalnya, kurangi kopi kekinian sepuluh kali sebulan.
+[036] Batang kuning ini, tujuh ratus lima puluh ribu, langsung disisihkan tiap gajian. Totalnya pas lima juta. Atau kurangi langganan yang jarang dipakai. Intinya, dua ratus lima puluh ribu ini dicari dari pengeluaran yang paling nggak kerasa.
+[037] Dimas semangat. Rencananya, mulai Januari dia nyisihin tujuh ratus lima puluh ribu tiap gajian, ke rekening terpisah. Rekening ini nggak dipakai buat apa pun selain tagihan tahunan.
+[038] Januari nanti aku mulai, pasti aman!
+       (suara dimas)
+[039] Kedengarannya aman. Tapi ternyata ada satu jebakan.
+[040] Garis hijau ini total setoran kalau Dimas mulai Januari. Naik tujuh ratus lima puluh ribu tiap bulan, sampai sembilan juta.
+[041] Garis merah ini total tagihan yang udah datang. Akhir tahun ketemu di sembilan juta. Kelihatannya pas.
+[042] Tapi lihat bulan Maret. Lebaran tiga juta datang, padahal setorannya baru dua juta dua ratus lima puluh ribu. Garis merah di atas garis hijau.
+[043] Juli juga sama, pas daftar ulang. Tagihan yang datang duluan, itulah jebakannya. Jebakan ini sering banget bikin orang yang udah rajin nabung tetap ngutang.
+[044] Solusinya sederhana: jangan nunggu Januari. Mulai dari gajian Desember ini. Garis hijaunya jadi start satu langkah lebih awal.
+[045] Sekarang lihat Maret. Setorannya pas tiga juta, cukup buat Lebaran. Juli juga aman, garis hijau tetap di atas.
+[046] Akhir tahun malah sisa tujuh ratus lima puluh ribu, jadi modal awal buat tahun berikutnya. Dan karena tiap tahun polanya sama, makin lama makin enteng.
+[047] Karena mulai dari Desember, waktu Lebaran datang bulan Maret, uangnya udah ada tiga juta. Ongkos mudik, baju, amplop, semuanya dibayar tunai.
+[048] Mudik tahun ini tanpa ngutang. Lega banget!
+       (suara dimas)
+[049] Tagihannya sama, gajinya sama. Bedanya cuma kapan mulai nyicilnya. Dan karena nggak ada utang baru, gajinya di bulan April tetap utuh.
+[050] Biar kamu bisa langsung praktik, ini templatenya. Satu, daftar semua tagihan tahunan. Cara paling gampang, buka mutasi rekening dua belas bulan terakhir, cari pengeluaran yang cuma muncul sekali setahun.
+[051] Dua, tulis bulan jatuh temponya. Ini penting biar kamu tahu tagihan mana yang datang duluan.
+[052] Tiga, jumlahkan, terus bagi dua belas. Kalau angkanya nggak muat, pangkas sedikit pengeluaran rutin, kayak Dimas tadi. Simpan daftar tagihannya, terus perbarui tiap akhir tahun, karena biaya sekolah dan harga-harga biasanya naik.
+[053] Empat, pasang transfer otomatis di tanggal gajian ke rekening terpisah, biar nggak kepakai jajan. Cuma butuh beberapa menit buat ngaturnya, dan setelah itu jalan sendiri.
+[054] Bedanya kelihatan jelas. Tanpa template, tiap tagihan rasanya kayak kejutan. Dengan template, tagihan cuma jadwal yang udah ketahuan.
+[055] Tanpa template, ditutup paylater. Dengan template, pakai uang sendiri yang udah disiapin.
+[056] Hasil setahunnya, tekor tiga juta lawan pas, bahkan sisa tujuh ratus lima puluh ribu.
+[057] Dan yang paling kerasa, Lebaran jadi momen seneng, bukan momen panik. Dan kamu nggak perlu gaji lebih besar buat dapat hasil ini.
+[058] Rani, teman sekantor Dimas, ternyata udah lama pakai cara ini.
+[059] Aku pakai cara ini dua tahun. Lebaran nggak pernah ngutang.
+       (suara rani)
+[060] Oke, mulai gajian ini aku sisihin!
+       (suara dimas)
+[061] Rani juga bilang, triknya cuma satu: anggap setoran ini tagihan wajib, sama kayak bayar kos.
+[062] Jadi rangkumannya. Satu, daftar semua tagihan tahunanmu.
+[063] Dua, tulis kapan jatuh temponya.
+[064] Tiga, jumlahkan, bagi dua belas, itu setoran bulananmu.
+[065] Empat, mulai dari gajian ini, jangan nunggu Januari, karena tagihan besar sering datang duluan. Desember ini juga gajian, jadi momennya pas banget.
+[066] Lima, taruh di rekening terpisah dengan transfer otomatis. Tulis di komentar, tagihan tahunan apa yang paling sering bikin kamu kaget.
+[067] Tonton juga video resolusi keuangan di layar ini, dan subscribe biar nggak ketinggalan. Ingat, apa pun keputusan keuanganmu, hitung dulu.
+[068] Gaji lima juta, kok setahun bisa tekor tiga juta?
+[069] Garis biru, gaji lima juta tiap bulan.
+[070] Garis merah, pengeluarannya. Bulan biasa masih aman.
+[071] Tapi Maret, Juli, dan Desember nembus di atas gaji. Lebaran, daftar ulang, liburan.
+[072] Ada cara nyicil tagihan itu dari sekarang. Lengkapnya di video Hitung Dulu.
+[073] Biaya Lebaran tiga juta, ditutup pakai paylater. Bahaya?
+[074] Kalau pakai uang yang udah disiapin, ya tiga juta.
+[075] Kalau pakai paylater enam bulan, dengan biaya ilustrasi tiga persen sebulan, totalnya tiga juta lima ratus empat puluh ribu.
+[076] Padahal bisa dicicil ke diri sendiri. Lengkapnya di video Hitung Dulu.
+[077] Nyisihin dua puluh lima ribu sehari, tagihan setahun lunas semua?
+[078] Dua puluh lima ribu sehari, berarti tujuh ratus lima puluh ribu sebulan. Garis hijau, akhir tahun jadi sembilan juta.
+[079] Garis merah, tagihan tahunan yang datang. Ujungnya sama, sembilan juta.
+[080] Tapi di bulan Maret ada jebakan. Lengkapnya di video Hitung Dulu.
