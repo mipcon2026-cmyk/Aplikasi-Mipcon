@@ -1,0 +1,1052 @@
+{
+  "id": "k013",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Gaji Naik, Kok Malah Minus?",
+  "musik_seed": 149,
+  "adegan": [
+    {
+      "type": "cerita",
+      "latar": "kantor",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "senang",
+            "kaget"
+          ],
+          "pose": [
+            "sorak",
+            "kaget"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "label",
+          "teks": "GAJI NAIK +Rp1 JT",
+          "warna": "green",
+          "baris": 1
+        }
+      ],
+      "gelembung": {
+        "oleh": "dimas",
+        "teks": "Sisa gaji malah *minus?!*",
+        "jenis": "pikir",
+        "baris": 2
+      },
+      "baris": [
+        "Gaji naik satu juta, tapi tiga bulan kemudian sisa gajimu malah minus?",
+        {
+          "teks": "Kok bisa, gajiku kan udah naik?",
+          "bicara": "dimas"
+        }
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Gaji naik, langsung habis",
+      "latar": "dealer",
+      "spanduk": "PROMO TAHUN BARU",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "senang",
+            "senang",
+            "senyum"
+          ],
+          "pose": [
+            "diam",
+            "diam",
+            "diam"
+          ]
+        },
+        {
+          "id": "sales",
+          "ekspresi": "senyum",
+          "pose": [
+            "diam",
+            "tunjuk",
+            "tunjuk"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "papan",
+          "teks": [
+            "DP CUMA",
+            "Rp500 rb!",
+            "Cicilan Rp1,2 jt",
+            "× 35 bulan"
+          ],
+          "baris": 2,
+          "x": 0.45
+        },
+        {
+          "id": "motor",
+          "x": 0.62
+        }
+      ],
+      "baris": [
+        "Kenalan lagi sama Dimas. Januari ini gajinya naik, dari lima juta jadi enam juta. Minggu itu juga, dia mampir ke dealer. Udah lama dia pengen motor baru.",
+        {
+          "teks": "DP cuma lima ratus ribu, Mas! Cicilannya ringan!",
+          "bicara": "sales"
+        },
+        "Satu juta dua ratus ribu sebulan, selama tiga puluh lima bulan. Dimas mikir, kan gajinya udah naik. Langsung tanda tangan. Rasanya wajar, kan? Kerja keras, dapat kenaikan, ya dirayain."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Pengeluaran baru Dimas setelah naik gaji",
+      "format": "rp",
+      "items": [
+        {
+          "ikon": "🛵",
+          "teks": "Cicilan motor baru",
+          "nilai": 1200000,
+          "warna": "red"
+        },
+        {
+          "ikon": "☕",
+          "teks": "Nongkrong lebih sering",
+          "nilai": 300000,
+          "warna": "gold"
+        },
+        {
+          "ikon": "📺",
+          "teks": "Langganan baru",
+          "nilai": 100000,
+          "warna": "gold"
+        }
+      ],
+      "total": {
+        "teks": "Tambahan per bulan",
+        "nilai": 1600000,
+        "warna": "red"
+      },
+      "baris": [
+        {
+          "teks": "Tapi motor bukan satu-satunya. Pertama, cicilan motor baru, satu juta dua ratus ribu sebulan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kedua, karena merasa gajinya lebih besar, Dimas jadi lebih sering nongkrong. Tambah tiga ratus ribu. Biasanya alasannya sederhana: sekarang kan udah mampu.",
+          "muncul": 2
+        },
+        {
+          "teks": "Ketiga, langganan hiburan baru, seratus ribu. Kecil, jadi nggak kerasa. Justru yang kecil-kecil begini yang paling susah dilepas nanti.",
+          "muncul": 3
+        },
+        {
+          "teks": "Totalnya, pengeluaran baru satu juta enam ratus ribu. Padahal gajinya cuma naik satu juta.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Gaji vs pengeluaran Dimas per bulan",
+      "format": "jt",
+      "maks": 7000000,
+      "items": [
+        {
+          "label": "Gaji lama",
+          "nilai": 5000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Pengeluaran lama",
+          "nilai": 4500000,
+          "warna": "green"
+        },
+        {
+          "label": "Gaji baru",
+          "nilai": 6000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Pengeluaran baru",
+          "nilai": 6100000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Biar jelas, lihat batangnya. Dulu gajinya lima juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Pengeluarannya empat setengah juta. Masih sisa lima ratus ribu tiap bulan.",
+          "muncul": 2
+        },
+        {
+          "teks": "Sekarang gajinya enam juta. Batang birunya naik.",
+          "muncul": 3
+        },
+        {
+          "teks": "Tapi pengeluarannya jadi enam juta seratus ribu. Batang merahnya malah lebih tinggi dari gaji. Dulu sisa lima ratus ribu, sekarang minus seratus ribu. Gaji naik, hidup malah lebih mepet.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "warna": "red",
+      "label": "Total yang dibayar untuk motor \"DP murah\" itu",
+      "nilai": 42500000,
+      "format": "rp",
+      "catatan": "DP Rp500 rb + Rp1,2 jt × 35 bulan",
+      "baris": [
+        "Dan coba hitung total motornya. DP lima ratus ribu, ditambah satu juta dua ratus ribu kali tiga puluh lima bulan. Kelihatannya murah karena dibagi kecil-kecil.",
+        "Totalnya empat puluh dua juta lima ratus ribu. Artinya, kenaikan gaji Dimas hampir tiga tahun ke depan udah habis duluan, bahkan sebelum dia nerima kenaikannya. Dan selama tiga puluh lima bulan itu, kalau ada kebutuhan mendadak, Dimas nggak punya ruang sama sekali."
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Jebakan lifestyle inflation",
+      "latar": "kos",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "sedih",
+            "bingung",
+            "bingung"
+          ],
+          "pose": [
+            "diam",
+            "mikir",
+            "mikir"
+          ]
+        },
+        {
+          "id": "bang",
+          "ekspresi": [
+            "netral",
+            "netral",
+            "senyum"
+          ],
+          "pose": [
+            "pinggang",
+            "pinggang",
+            "tunjuk"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "dompet",
+          "kosong": true,
+          "teks": "Sisa −Rp100 rb",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Akhir bulan ketiga, Dimas bengong lihat dompetnya. Bang Hitung mampir ke kosnya. Dia udah ngerasa hemat, tapi uangnya tetap nggak cukup.",
+        {
+          "teks": "Bang, gajiku naik, kok malah lebih susah?",
+          "bicara": "dimas"
+        },
+        {
+          "teks": "Gaji naik, gaya hidup ikut naik. Itu namanya lifestyle inflation.",
+          "bicara": "bang"
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Kalau polanya terus begini",
+      "format": "jt",
+      "maks": 10000000,
+      "x": [
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "items": [
+        {
+          "label": "Gaji",
+          "warna": "blue",
+          "data": [
+            6000000,
+            6500000,
+            7000000,
+            7500000,
+            8000000
+          ]
+        },
+        {
+          "label": "Pengeluaran",
+          "warna": "red",
+          "data": [
+            6100000,
+            6600000,
+            7100000,
+            7600000,
+            8100000
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi kenaikan gaji Rp500 rb per tahun.",
+      "baris": [
+        {
+          "teks": "Masalahnya, pola ini bisa kejadian tiap tahun. Garis biru ini gaji Dimas kalau tiap tahun naik lima ratus ribu, sampai delapan juta di dua ribu tiga puluh satu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah ini pengeluarannya. Tiap gaji naik, pengeluarannya ikut naik, bahkan sedikit lebih tinggi. Bukan karena boros besar-besaran, tapi karena tiap kenaikan langsung dapat pasangan pengeluaran baru.",
+          "muncul": 2
+        },
+        {
+          "teks": "Lihat, dua garis ini nempel terus dari awal sampai akhir. Gajinya naik tiga juta, tapi tabungannya tetap nol. Inilah kenapa banyak orang gajinya makin besar, tapi rasanya tetap pas-pasan.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Tanda-tanda lifestyle inflation",
+      "items": [
+        {
+          "ikon": "🧾",
+          "teks": "Ambil cicilan baru tepat setelah naik gaji"
+        },
+        {
+          "ikon": "📱",
+          "teks": "Ganti barang yang masih bagus"
+        },
+        {
+          "ikon": "☕",
+          "teks": "Jajan & nongkrong naik diam-diam"
+        },
+        {
+          "ikon": "🏦",
+          "teks": "Tabungan tetap segitu-gitu aja"
+        }
+      ],
+      "baris": [
+        "Coba cek, kamu kena atau nggak. Tanda pertama, ambil cicilan baru tepat setelah gaji naik, kayak Dimas tadi.",
+        "Kedua, ganti barang yang sebenarnya masih bagus. HP masih lancar, tapi rasanya pengen upgrade karena gajinya udah naik.",
+        "Ketiga, jajan dan nongkrong naik pelan-pelan, sampai nggak sadar. Seratus ribu di sini, lima puluh ribu di sana.",
+        "Dan tanda paling jelas, gaji udah naik beberapa kali, tapi tabunganmu tetap segitu-gitu aja. Kalau dua atau tiga tanda ini cocok, tenang, kamu nggak sendirian, dan ini masih bisa dibenerin."
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Aturan 50% kenaikan",
+      "latar": "kantor",
+      "pemeran": [
+        {
+          "id": "rani",
+          "ekspresi": [
+            "senyum",
+            "senyum",
+            "senyum"
+          ],
+          "pose": [
+            "diam",
+            "tunjuk",
+            "diam"
+          ]
+        },
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "bingung",
+            "mikir",
+            "senang"
+          ],
+          "pose": [
+            "diam",
+            "mikir",
+            "diam"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "label",
+          "teks": "ATURAN 50%",
+          "warna": "green",
+          "baris": 2
+        }
+      ],
+      "baris": [
+        "Di kantor, ternyata gaji Rani juga baru naik sejuta. Tapi dia punya cara sendiri. Gaji mereka hampir sama, tapi tabungan Rani jauh lebih banyak.",
+        {
+          "teks": "Tiap naik gaji, separuhnya langsung aku tabung.",
+          "bicara": "rani"
+        },
+        {
+          "teks": "Separuh doang? Sisanya boleh dipakai?",
+          "bicara": "dimas"
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "judul": "Kenaikan Rp1 jt dibagi dua",
+      "tengah": "+Rp1 jt",
+      "items": [
+        {
+          "label": "Ditabung",
+          "nilai": 500000,
+          "warna": "green",
+          "sub": "Rp500 rb"
+        },
+        {
+          "label": "Dinikmati",
+          "nilai": 500000,
+          "warna": "gold",
+          "sub": "Rp500 rb"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Itulah aturan lima puluh persen. Dari kenaikan satu juta, separuhnya, lima ratus ribu, langsung masuk tabungan atau investasi. Bagian hijau ini.",
+          "muncul": 1
+        },
+        {
+          "teks": "Separuhnya lagi, lima ratus ribu, boleh dinikmati. Mau nongkrong, mau langganan, silakan. Bagian kuning ini.",
+          "muncul": 2
+        },
+        "Jadi kamu tetap ngerasain hasil kerja kerasmu, tapi masa depanmu juga ikut naik. Bukan pelit, tapi seimbang. Angka lima puluh persen juga bukan harga mati. Kalau masih punya utang, porsi tabungannya boleh lebih besar."
+      ]
+    },
+    {
+      "type": "rumus",
+      "judul": "Separuh kenaikan, kalau dikumpulin",
+      "items": [
+        {
+          "teks": "Rp500 rb × 12 bulan",
+          "hasil": "Rp6 jt/tahun"
+        },
+        {
+          "teks": "× 5 tahun",
+          "hasil": "Rp30 jt",
+          "warna": "green"
+        },
+        {
+          "teks": "Kalau dihitung per hari",
+          "hasil": "± Rp16 rb"
+        }
+      ],
+      "baris": [
+        "Coba hitung. Lima ratus ribu kali dua belas bulan, jadi enam juta setahun.",
+        "Kalau dijalanin lima tahun, tiga puluh juta. Dan itu cuma dari satu kali kenaikan gaji, belum ngitung hasil investasi.",
+        "Per hari, cuma sekitar enam belas ribu. Nggak kerasa, karena uang itu memang belum pernah kamu pakai sebelumnya. Makanya, kunci aturan ini adalah memindahkan uangnya sebelum kamu terbiasa memakainya."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Tabungan dari kenaikan gaji, 5 tahun",
+      "format": "jt",
+      "maks": 35000000,
+      "x": [
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "items": [
+        {
+          "label": "Kenaikan habis",
+          "warna": "red",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Aturan 50%",
+          "warna": "green",
+          "data": [
+            6000000,
+            12000000,
+            18000000,
+            24000000,
+            30000000
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi tanpa bunga/imbal hasil.",
+      "baris": [
+        {
+          "teks": "Sekarang bandingin dua pilihan ini. Garis merah, kenaikan gajinya habis semua buat gaya hidup. Lima tahun, tabungannya tetap nol.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, pakai aturan lima puluh persen. Naik enam juta tiap tahun, sampai tiga puluh juta di tahun kelima. Garisnya naik terus, padahal hidupnya tetap lebih enak dari sebelum naik gaji.",
+          "muncul": 2
+        },
+        {
+          "teks": "Gajinya sama, kenaikannya sama. Bedanya cuma satu keputusan di hari gajian.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Kenaikan 5 tahun = Rp60 jt, ke mana?",
+      "format": "jt",
+      "maks": 65000000,
+      "items": [
+        {
+          "label": "Habis semua",
+          "nilai": 60000000,
+          "warna": "red"
+        },
+        {
+          "label": "50%: dinikmati",
+          "nilai": 30000000,
+          "warna": "gold"
+        },
+        {
+          "label": "50%: ditabung",
+          "nilai": 30000000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Lima tahun, total kenaikan gajinya enam puluh juta. Kalau habis semua, ya enam puluh juta itu hilang jadi gaya hidup.",
+          "muncul": 1
+        },
+        {
+          "teks": "Pakai aturan lima puluh persen, kamu tetap menikmati tiga puluh juta. Bukan nol, tetap ada.",
+          "muncul": 2
+        },
+        {
+          "teks": "Dan tiga puluh juta sisanya jadi tabungan. Batang hijau ini yang bikin kamu tenang kalau tiba-tiba ada kebutuhan besar. Jadi aturan ini bukan soal menahan diri, tapi soal membagi dengan adil antara kamu yang sekarang dan kamu lima tahun lagi.",
+          "muncul": 3
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "warna": "green",
+      "label": "Rp30 jt itu setara dana darurat untuk",
+      "nilai": "± 6 bulan",
+      "catatan": "Rp30 jt ÷ pengeluaran Rp5 jt per bulan",
+      "baris": [
+        "Tiga puluh juta itu bukan angka kecil. Coba bandingin sama pengeluaran Dimas, sekitar lima juta sebulan.",
+        "Artinya, tiga puluh juta itu cukup buat hidup sekitar enam bulan kalau tiba-tiba kehilangan penghasilan. Dari kenaikan gaji yang tadinya mau habis buat cicilan, jadi jaring pengaman setengah tahun."
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Cara menerapkannya",
+      "latar": "bank",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "mikir",
+            "senang",
+            "senyum"
+          ],
+          "pose": [
+            "mikir",
+            "sorak",
+            "diam"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "celengan",
+          "teks": "+Rp500 rb/bulan",
+          "baris": 2
+        }
+      ],
+      "baris": [
+        "Dimas akhirnya sadar. Cicilan motornya terlanjur jalan, tapi dia mau mulai dari kenaikan berikutnya. Dia nggak mau mengulang kesalahan yang sama.",
+        {
+          "teks": "Mulai gajian depan, separuh kenaikan langsung pindah!",
+          "bicara": "dimas"
+        },
+        "Dan buat kamu yang belum terlanjur ambil cicilan, kamu bisa mulai dari gajian ini juga. Nggak perlu nunggu gaji naik lagi."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "4 langkah saat gaji naik",
+      "items": [
+        {
+          "ikon": "🧮",
+          "teks": "Hitung kenaikan bersih (setelah potongan)"
+        },
+        {
+          "ikon": "🔁",
+          "teks": "Pindahkan 50% di hari gajian"
+        },
+        {
+          "ikon": "⏳",
+          "teks": "Tunda cicilan baru 30 hari"
+        },
+        {
+          "ikon": "🎉",
+          "teks": "Sisanya: nikmati tanpa rasa bersalah"
+        }
+      ],
+      "baris": [
+        "Ini langkahnya. Satu, hitung kenaikan bersihnya. Lihat selisih gaji yang masuk rekening, bukan angka di surat kenaikan, karena ada potongan. Misalnya naik satu juta, tapi yang masuk cuma sembilan ratus ribu, ya pakai sembilan ratus ribu.",
+        "Dua, pindahkan lima puluh persennya di hari gajian, pakai transfer otomatis ke rekening terpisah. Jangan nunggu akhir bulan.",
+        "Tiga, kalau pengen ambil cicilan baru, tunda tiga puluh hari. Kalau setelah sebulan masih pengen dan masih muat di separuh bagianmu, baru dipikirkan.",
+        "Empat, separuh sisanya nikmati tanpa rasa bersalah. Kamu udah kerja keras, dan aturan ini justru bikin kamu bebas menikmatinya."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Bagian 50% yang boleh dinikmati",
+      "format": "rp",
+      "items": [
+        {
+          "ikon": "🍜",
+          "teks": "Makan enak seminggu sekali",
+          "nilai": 200000
+        },
+        {
+          "ikon": "🎁",
+          "teks": "Kirim lebih ke orang tua",
+          "nilai": 150000
+        },
+        {
+          "ikon": "🎮",
+          "teks": "Hobi atau hiburan",
+          "nilai": 100000
+        },
+        {
+          "ikon": "📚",
+          "teks": "Kursus kecil buat naik gaji lagi",
+          "nilai": 50000
+        }
+      ],
+      "total": {
+        "teks": "Total dinikmati",
+        "nilai": 500000,
+        "warna": "gold"
+      },
+      "baris": [
+        {
+          "teks": "Terus, separuh yang dinikmati itu buat apa? Contohnya punya Dimas. Makan enak seminggu sekali, dua ratus ribu.",
+          "muncul": 1
+        },
+        {
+          "teks": "Kirim lebih ke orang tua, seratus lima puluh ribu. Ini juga bentuk menikmati hasil kerja.",
+          "muncul": 2
+        },
+        {
+          "teks": "Hobi atau hiburan, seratus ribu.",
+          "muncul": 3
+        },
+        {
+          "teks": "Dan lima puluh ribu buat kursus kecil, biar gajinya bisa naik lagi tahun depan. Totalnya pas lima ratus ribu. Hidupnya naik, tapi nggak lompat.",
+          "muncul": 5
+        }
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Dimas lama vs Dimas baru",
+      "kiri": {
+        "judul": "Dimas lama",
+        "ikon": "😵",
+        "warna": "red"
+      },
+      "kanan": {
+        "judul": "Dimas baru",
+        "ikon": "😎",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Naik gaji → cicilan baru",
+          "kanan": "Naik gaji → 50% ditabung"
+        },
+        {
+          "kiri": "Sisa −Rp100 rb/bulan",
+          "kanan": "Sisa Rp500 rb + tabung Rp500 rb"
+        },
+        {
+          "kiri": "5 tahun: tabungan Rp0",
+          "kanan": "5 tahun: Rp30 jt"
+        },
+        {
+          "kiri": "Gaji naik, tetap mepet",
+          "kanan": "Hidup naik pelan-pelan"
+        }
+      ],
+      "baris": [
+        "Bandingin. Dimas lama, tiap naik gaji langsung ambil cicilan. Dimas baru, separuhnya langsung ditabung.",
+        "Dimas lama sisa gajinya minus seratus ribu. Dimas baru, sisanya tetap lima ratus ribu kayak dulu, plus tabungan baru lima ratus ribu tiap bulan.",
+        "Lima tahun kemudian, nol lawan tiga puluh juta.",
+        "Dan yang paling penting, Dimas baru tetap hidup lebih enak, cuma naiknya pelan-pelan dan terkendali."
+      ]
+    },
+    {
+      "type": "cerita",
+      "latar": "jalan",
+      "spanduk": "MENUJU 2031",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "senyum",
+            "senang"
+          ],
+          "pose": [
+            "diam",
+            "dadah"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "motor",
+          "warna": "#3A86C8"
+        },
+        {
+          "id": "label",
+          "teks": "TABUNGAN NAIK TERUS",
+          "warna": "green",
+          "baris": 2
+        }
+      ],
+      "baris": [
+        "Gaji naik itu kabar baik. Asal kenaikannya nggak langsung habis duluan. Gaji naik itu hasil kerja kerasmu, jadi pastikan hasilnya juga kerasa di masa depan, bukan cuma di bulan ini. Kuncinya cuma satu: kenaikan dibagi dua.",
+        {
+          "teks": "Gaji naik, tabungan juga ikut naik. Gitu dong!",
+          "bicara": "dimas"
+        }
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "Saat gaji naik, ingat ini",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi.",
+      "items": [
+        "Hitung kenaikan bersihnya",
+        "50% langsung ditabung di hari gajian",
+        "50% boleh dinikmati",
+        "Tunda cicilan baru 30 hari",
+        "Gaya hidup naik pelan-pelan"
+      ],
+      "baris": [
+        "Jadi rangkumannya. Satu, hitung kenaikan bersihmu. Setiap kali gaji naik, jalankan lima hal ini.",
+        "Dua, separuhnya langsung ditabung di hari gajian.",
+        "Tiga, separuhnya lagi boleh dinikmati.",
+        "Empat, tunda cicilan baru tiga puluh hari.",
+        "Lima, biarkan gaya hidupmu naik pelan-pelan, jangan lompat. Tulis di komentar, kalau gajimu naik bulan depan, mau dipakai buat apa duluan.",
+        "Tonton juga video anggaran tahunan di layar ini, dan subscribe biar nggak ketinggalan. Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "kantor",
+      "teks": "Gaji naik Rp1 juta, kok malah minus?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": "bingung",
+          "pose": "mikir"
+        }
+      ],
+      "baris": [
+        "Gaji naik satu juta, kok sisa gajinya malah minus?"
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Gaji vs pengeluaran Dimas per bulan",
+      "format": "jt",
+      "maks": 7000000,
+      "items": [
+        {
+          "label": "Gaji lama",
+          "nilai": 5000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Pengeluaran lama",
+          "nilai": 4500000,
+          "warna": "green"
+        },
+        {
+          "label": "Gaji baru",
+          "nilai": 6000000,
+          "warna": "blue"
+        },
+        {
+          "label": "Pengeluaran baru",
+          "nilai": 6100000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Dulu gaji lima juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Pengeluaran empat setengah juta, sisa lima ratus ribu.",
+          "muncul": 2
+        },
+        {
+          "teks": "Gaji naik jadi enam juta.",
+          "muncul": 3
+        },
+        {
+          "teks": "Tapi ambil cicilan motor dan sering nongkrong. Pengeluarannya enam juta seratus ribu. Minus!",
+          "muncul": 4
+        },
+        "Ada aturan sederhana biar nggak kejadian. Lengkapnya di video Hitung Dulu."
+      ],
+      "hanya_shorts": true
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "bank",
+      "teks": "Separuh kenaikan gaji ditabung, 5 tahun jadi berapa?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "rani",
+          "ekspresi": "senyum",
+          "pose": "diam"
+        }
+      ],
+      "benda": [
+        {
+          "id": "celengan",
+          "teks": "Rp500 rb/bulan",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Gaji naik sejuta, separuhnya ditabung. Lima tahun jadi berapa?"
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Tabungan dari kenaikan gaji, 5 tahun",
+      "format": "jt",
+      "maks": 35000000,
+      "x": [
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "items": [
+        {
+          "label": "Kenaikan habis",
+          "warna": "red",
+          "data": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Aturan 50%",
+          "warna": "green",
+          "data": [
+            6000000,
+            12000000,
+            18000000,
+            24000000,
+            30000000
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi tanpa bunga/imbal hasil.",
+      "baris": [
+        {
+          "teks": "Garis merah, kenaikannya habis buat gaya hidup. Lima tahun, nol.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, lima ratus ribu tiap bulan ditabung. Lima tahun jadi tiga puluh juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Dan separuhnya lagi tetap bebas dinikmati. Lengkapnya di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ],
+      "hanya_shorts": true
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "dealer",
+      "teks": "DP motor cuma Rp500 ribu, bahaya?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": "senang",
+          "pose": "diam"
+        },
+        {
+          "id": "sales",
+          "ekspresi": "senyum",
+          "pose": "tunjuk"
+        }
+      ],
+      "benda": [
+        {
+          "id": "motor",
+          "x": 0.55
+        }
+      ],
+      "baris": [
+        "DP motor cuma lima ratus ribu. Bahaya nggak?"
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "DP murah vs total bayar",
+      "format": "rp",
+      "maks": 45000000,
+      "catatan_kecil": "Ilustrasi cicilan Rp1,2 jt × 35 bulan.",
+      "items": [
+        {
+          "label": "DP",
+          "nilai": 500000,
+          "warna": "green"
+        },
+        {
+          "label": "Total bayar",
+          "nilai": 42500000,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "DP-nya cuma lima ratus ribu. Batangnya hampir nggak kelihatan.",
+          "muncul": 1
+        },
+        {
+          "teks": "Tapi ditambah cicilan satu juta dua ratus ribu selama tiga puluh lima bulan, totalnya empat puluh dua juta lima ratus ribu.",
+          "muncul": 2
+        },
+        "Padahal gaji naiknya cuma sejuta. Lengkapnya di video Hitung Dulu."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        20,
+        21
+      ],
+      "judul": "Gaji Naik Rp1 Juta, Kok Malah Minus? #shorts"
+    },
+    {
+      "adegan": [
+        22,
+        23
+      ],
+      "judul": "Tabung Separuh Kenaikan Gaji, 5 Tahun Jadi Berapa? #shorts"
+    },
+    {
+      "adegan": [
+        24,
+        25
+      ],
+      "judul": "DP Motor Cuma Rp500 Ribu, Bahaya? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "GAJI NAIK RP1 JT",
+        {
+          "teks": "KOK MINUS?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "LIFESTYLE INFLATION",
+      "emojis": [
+        "📉"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "TABUNG 50% KENAIKAN",
+        {
+          "teks": "5 TAHUN JADI?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "ATURAN 50%",
+      "emojis": [
+        "💰"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "DP MOTOR RP500 RB",
+        {
+          "teks": "BAHAYA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "CICILAN 35 BULAN",
+      "emojis": [
+        "🛵"
+      ],
+      "warna": "red"
+    }
+  ],
+  "youtube": {
+    "judul": "Gaji Naik Rp1 Juta, Kok Malah Minus? Ini Lifestyle Inflation",
+    "judul_alternatif": [
+      "Gaji Naik? Pakai Aturan 50% Biar Kenaikannya Nggak Habis",
+      "Tabung Separuh Kenaikan Gaji, 5 Tahun Jadi Rp30 Juta"
+    ],
+    "deskripsi": "Gaji naik tapi malah makin mepet? Kenali lifestyle inflation dan pakai aturan 50% kenaikan gaji supaya separuhnya jadi tabungan dan separuhnya tetap bisa dinikmati.\n\nDi video ini kita ikuti cerita Dimas yang gajinya naik Rp1 juta lalu langsung mengambil cicilan motor (DP Rp500 ribu, total Rp42,5 juta), kenapa sisa gajinya malah minus, tanda-tanda lifestyle inflation, aturan 50% kenaikan gaji (Rp500 ribu/bulan = Rp30 juta dalam 5 tahun), dan 4 langkah yang bisa langsung dipraktikkan saat gaji naik.\n\nDisclaimer: Video ini adalah konten edukasi, bukan nasihat keuangan pribadi. Semua angka hanya ilustrasi; sesuaikan dengan kondisi keuanganmu.",
+    "hashtag": [
+      "#gajinaik",
+      "#lifestyleinflation",
+      "#keuanganpribadi"
+    ],
+    "tag": [
+      "gaji naik",
+      "kenaikan gaji",
+      "lifestyle inflation",
+      "aturan 50 persen",
+      "cara menabung",
+      "atur gaji",
+      "cicilan motor",
+      "dp motor",
+      "gaya hidup",
+      "keuangan pribadi",
+      "menabung"
+    ],
+    "komentar_sematan": "Kalau gajimu naik bulan depan, uang kenaikannya mau kamu pakai buat apa duluan? 👇",
+    "playlist": "Atur Gaji & Budget"
+  }
+}
