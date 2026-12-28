@@ -24,7 +24,7 @@ Tanggal hari raya 2027 masih perkiraan.
 | k010 | Sel 22 Dec 2026 | Evaluasi Keuangan Akhir Tahun: 5 Pertanyaan | Budget | Net worth sederhana, rasio tabungan, utang, tujuan tercapai | video siap |
 | k011 | Sab 26 Dec 2026 | Resolusi Keuangan yang Realistis | Perencanaan | Tujuan SMART, pecah tujuan tahunan jadi bulanan | video siap |
 | k012 | Sel 29 Dec 2026 | Template Anggaran Tahunan | Perencanaan | Pengeluaran tahunan (pajak kendaraan, sekolah, hari raya) dibagi 12 | video siap |
-| k013 | Sab 02 Jan 2027 | Gaji Naik: Ke Mana Kenaikannya? | Budget | Lifestyle inflation; aturan 50% kenaikan ke tabungan | naskah siap |
+| k013 | Sab 02 Jan 2027 | Gaji Naik: Ke Mana Kenaikannya? | Budget | Lifestyle inflation; aturan 50% kenaikan ke tabungan | video siap |
 | k014 | Sel 05 Jan 2027 | Reksa Dana untuk Pemula | Investasi | Jenis RDPU/pendapatan tetap/campuran/saham, risiko & horizon | belum |
 | k015 | Sab 09 Jan 2027 | Cara Cek Legalitas Investasi & Pinjol di OJK | Waspada | Langkah cek di situs/kontak OJK, prinsip 2L: Legal & Logis | belum |
 | k016 | Sel 12 Jan 2027 | Pinjol Ilegal: Ciri-Ciri & Cara Menghadapinya | Waspada | Ciri, akses data, langkah melapor; jangan gali lubang tutup lubang | belum |
