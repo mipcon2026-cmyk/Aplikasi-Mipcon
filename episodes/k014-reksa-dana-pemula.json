@@ -1,0 +1,1029 @@
+{
+  "id": "k014",
+  "tema": "keuangan",
+  "channel": "Hitung Dulu",
+  "judul": "Reksa Dana untuk Pemula",
+  "musik_seed": 157,
+  "adegan": [
+    {
+      "type": "cerita",
+      "latar": "kantor",
+      "pemeran": [
+        {
+          "id": "rani",
+          "ekspresi": [
+            "mikir",
+            "kaget"
+          ],
+          "pose": [
+            "mikir",
+            "kaget"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "label",
+          "teks": "Rp60 JT vs Rp91 JT?",
+          "warna": "green",
+          "baris": 1
+        }
+      ],
+      "gelembung": {
+        "oleh": "rani",
+        "teks": "Bedanya *Rp31 juta?!*",
+        "jenis": "pikir",
+        "baris": 2
+      },
+      "baris": [
+        "Nabung lima ratus ribu sebulan selama sepuluh tahun. Hasilnya bisa enam puluh juta, atau sembilan puluh satu juta.",
+        {
+          "teks": "Kok bisa beda segitu?",
+          "bicara": "rani"
+        }
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Apa itu reksa dana",
+      "latar": "kos",
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "netral",
+            "panik",
+            "bingung"
+          ],
+          "pose": [
+            "diam",
+            "kaget",
+            "mikir"
+          ]
+        },
+        {
+          "id": "bang",
+          "ekspresi": [
+            "netral",
+            "netral",
+            "senyum"
+          ],
+          "pose": [
+            "pinggang",
+            "pinggang",
+            "tunjuk"
+          ]
+        }
+      ],
+      "gelembung": {
+        "oleh": "bang",
+        "teks": "Reksa dana = *patungan investasi*",
+        "jenis": "bicara",
+        "baris": 3
+      },
+      "baris": [
+        "Bedanya ada di tempat nyimpennya. Waktu Rani cerita soal reksa dana, Dimas langsung curiga. Dia pernah dengar cerita temannya yang rugi gara-gara investasi.",
+        {
+          "teks": "Investasi? Nanti uangku dibawa kabur!",
+          "bicara": "dimas"
+        },
+        {
+          "teks": "Makanya kenalan dulu. Reksa dana itu patungan investasi, dan ada pengawasnya.",
+          "bicara": "bang"
+        }
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Cara kerja reksa dana",
+      "items": [
+        {
+          "ikon": "👥",
+          "teks": "Banyak orang patungan dana"
+        },
+        {
+          "ikon": "🧑‍💼",
+          "teks": "Dikelola Manajer Investasi"
+        },
+        {
+          "ikon": "🏦",
+          "teks": "Uang disimpan di bank kustodian"
+        },
+        {
+          "ikon": "🛡️",
+          "teks": "Diawasi OJK"
+        }
+      ],
+      "baris": [
+        "Cara kerjanya begini. Satu, banyak orang patungan uang, ada yang lima puluh ribu, ada yang sejuta. Uangnya dikumpulin jadi satu. Dengan uang kecil, kamu bisa ikut punya isi investasi yang besar, yang nggak mungkin dibeli sendiri.",
+        "Dua, uang itu dikelola sama manajer investasi, orang yang kerjanya memang milih dan ngatur investasi. Kamu nggak perlu pusing milih sendiri.",
+        "Tiga, dan ini penting: uangnya nggak dipegang manajer investasi, tapi disimpan di bank kustodian. Jadi manajer investasi cuma ngatur, nggak bisa seenaknya bawa kabur.",
+        "Empat, semuanya diawasi OJK. Makanya, pastikan produk dan tempat belinya terdaftar dan diawasi OJK."
+      ]
+    },
+    {
+      "type": "rumus",
+      "judul": "Cara hitung untungnya (NAB per unit)",
+      "items": [
+        {
+          "teks": "Beli Rp500 rb, NAB Rp1.000/unit",
+          "hasil": "500 unit"
+        },
+        {
+          "teks": "Setahun kemudian NAB Rp1.080",
+          "hasil": "naik 8%"
+        },
+        {
+          "teks": "Nilai 500 unit × Rp1.080",
+          "hasil": "Rp540 rb",
+          "warna": "green"
+        }
+      ],
+      "catatan_kecil": "Ilustrasi, bukan jaminan. NAB bisa naik atau turun.",
+      "baris": [
+        "Terus untungnya dari mana? Pakai istilah NAB per unit, anggap aja harga satu lembar. Misalnya kamu beli lima ratus ribu waktu harganya seribu rupiah per unit. Kamu dapat lima ratus unit.",
+        "Setahun kemudian, harganya naik jadi seribu delapan puluh. Naik delapan persen.",
+        "Lima ratus unit kali seribu delapan puluh, jadi lima ratus empat puluh ribu. Tapi ingat, NAB juga bisa turun. Nggak ada untung yang dijamin. Makanya, untung atau rugi baru benar-benar terjadi waktu kamu menjual unitnya."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Istilah yang perlu kamu tahu",
+      "items": [
+        {
+          "ikon": "🏷️",
+          "teks": "NAB per unit = harga satu unit"
+        },
+        {
+          "ikon": "🧩",
+          "teks": "Unit penyertaan = jumlah unit milikmu"
+        },
+        {
+          "ikon": "📑",
+          "teks": "Fund fact sheet = rapor bulanan produk"
+        },
+        {
+          "ikon": "💸",
+          "teks": "Pencairan = menjual unit jadi uang"
+        }
+      ],
+      "baris": [
+        "Sebelum mulai, kenali empat istilah ini biar nggak bingung. NAB per unit, artinya harga satu unit di hari itu.",
+        "Unit penyertaan, jumlah unit yang kamu punya. Makin sering beli, unitmu makin banyak.",
+        "Fund fact sheet, anggap aja rapor bulanan produknya. Di situ ada isi investasinya, kinerjanya, dan risikonya. Biasakan baca sebelum beli.",
+        "Dan pencairan, artinya menjual unitmu jadi uang lagi. Uangnya biasanya masuk beberapa hari kerja setelahnya."
+      ]
+    },
+    {
+      "type": "poin",
+      "bab": "4 jenis reksa dana",
+      "judul": "4 jenis reksa dana & jangka waktunya",
+      "items": [
+        {
+          "ikon": "💧",
+          "teks": "Pasar uang: deposito & surat utang pendek → < 1 tahun",
+          "warna": "blue"
+        },
+        {
+          "ikon": "📄",
+          "teks": "Pendapatan tetap: obligasi → 1–3 tahun",
+          "warna": "green"
+        },
+        {
+          "ikon": "⚖️",
+          "teks": "Campuran: saham + obligasi → 3–5 tahun",
+          "warna": "gold"
+        },
+        {
+          "ikon": "📈",
+          "teks": "Saham: mayoritas saham → > 5 tahun",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Reksa dana ada empat jenis utama. Pertama, pasar uang. Isinya deposito dan surat utang jangka pendek. Paling tenang naik-turunnya, cocok buat kurang dari setahun, kayak dana darurat. Ini yang paling sering dipakai pemula.",
+        "Kedua, pendapatan tetap. Isinya kebanyakan obligasi atau surat utang. Sedikit lebih naik-turun, cocok buat satu sampai tiga tahun.",
+        "Ketiga, campuran. Isinya gabungan saham dan obligasi. Cocok buat tiga sampai lima tahun.",
+        "Keempat, saham. Isinya kebanyakan saham. Potensinya paling tinggi, tapi naik-turunnya juga paling besar, jadi cocok buat lebih dari lima tahun."
+      ]
+    },
+    {
+      "type": "batang",
+      "judul": "Ilustrasi potensi imbal hasil per tahun",
+      "format": "persen",
+      "maks": 12,
+      "catatan_kecil": "Ilustrasi, bukan jaminan. Hasil masa lalu tidak menjamin masa depan.",
+      "items": [
+        {
+          "label": "Pasar uang",
+          "nilai": 4,
+          "warna": "blue"
+        },
+        {
+          "label": "Pendapatan tetap",
+          "nilai": 6,
+          "warna": "green"
+        },
+        {
+          "label": "Campuran",
+          "nilai": 8,
+          "warna": "gold"
+        },
+        {
+          "label": "Saham",
+          "nilai": 10,
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Kalau digambar potensinya, sebagai ilustrasi aja ya, pasar uang mungkin sekitar empat persen setahun.",
+          "muncul": 1
+        },
+        {
+          "teks": "Pendapatan tetap sekitar enam persen.",
+          "muncul": 2
+        },
+        {
+          "teks": "Campuran sekitar delapan persen.",
+          "muncul": 3
+        },
+        {
+          "teks": "Dan saham bisa sekitar sepuluh persen dalam jangka panjang. Batangnya makin tinggi, tapi risikonya juga ikut makin tinggi. Pemula sebaiknya mulai dari yang paling tenang dulu.",
+          "muncul": 4
+        }
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Naik-turun nilai Rp1 jt (ilustrasi)",
+      "format": "jt",
+      "maks": 3000000,
+      "x": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "items": [
+        {
+          "label": "Pasar uang",
+          "warna": "blue",
+          "data": [
+            1000000,
+            1040000,
+            1082000,
+            1125000,
+            1170000,
+            1217000,
+            1265000,
+            1316000,
+            1369000,
+            1423000,
+            1480000
+          ]
+        },
+        {
+          "label": "Saham",
+          "warna": "red",
+          "data": [
+            1000000,
+            1120000,
+            950000,
+            1180000,
+            1300000,
+            1080000,
+            1400000,
+            1650000,
+            1500000,
+            2100000,
+            2590000
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi, bukan jaminan. Sumbu bawah = tahun.",
+      "baris": [
+        {
+          "teks": "Biar kebayang risikonya, lihat grafik ini. Garis biru, satu juta di pasar uang. Naiknya pelan, tapi mulus, jadi satu koma empat delapan juta dalam sepuluh tahun.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah, satu juta di saham. Lihat tahun kedua, sempat turun lima belas persen. Tahun kelima juga turun lagi.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi yang sabar sampai tahun kesepuluh, jadi dua koma lima sembilan juta. Masalahnya, banyak pemula panik, terus jual pas lagi turun. Itu yang bikin rugi beneran.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "warna": "gold",
+      "label": "Nilai turun 15% berarti rugi?",
+      "nilai": "Belum, selama belum dijual",
+      "catatan": "Rugi baru terjadi saat unit dijual di harga lebih rendah",
+      "baris": [
+        "Jadi kalau nilai reksa dana sahammu lagi turun lima belas persen, apa artinya kamu rugi?",
+        "Belum. Itu baru turun di atas kertas. Rugi baru benar-benar terjadi kalau kamu jual di harga yang lebih rendah. Makanya jangan taruh uang yang sebentar lagi dibutuhkan di reksa dana saham, biar kamu nggak terpaksa jual pas lagi turun."
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Pilih sesuai tujuan",
+      "latar": "jalan",
+      "spanduk": "TUJUAN 5 TAHUN",
+      "pemeran": [
+        {
+          "id": "rani",
+          "ekspresi": [
+            "mikir",
+            "mikir",
+            "senyum"
+          ],
+          "pose": [
+            "diam",
+            "mikir",
+            "diam"
+          ]
+        },
+        {
+          "id": "bang",
+          "ekspresi": [
+            "netral",
+            "senyum",
+            "senyum"
+          ],
+          "pose": [
+            "diam",
+            "tunjuk",
+            "diam"
+          ]
+        }
+      ],
+      "baris": [
+        "Rani jadi bingung. Jadi harus pilih yang mana? Empat jenis, empat potensi, empat risiko.",
+        {
+          "teks": "Lihat dulu tujuannya. Makin jauh tujuannya, makin boleh naik-turun.",
+          "bicara": "bang"
+        },
+        "Kayak perjalanan. Perjalanan dekat, pilih jalan yang mulus. Perjalanan jauh, nggak apa-apa ada tanjakan dan turunan, yang penting sampai. Nah, itu juga cara milih reksa dana."
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Cocokkan tujuan dengan jenisnya",
+      "kiri": {
+        "judul": "Tujuan",
+        "ikon": "🎯",
+        "warna": "blue"
+      },
+      "kanan": {
+        "judul": "Jenis reksa dana",
+        "ikon": "📊",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Dana darurat",
+          "kanan": "Pasar uang"
+        },
+        {
+          "kiri": "DP motor 2 tahun lagi",
+          "kanan": "Pendapatan tetap"
+        },
+        {
+          "kiri": "Biaya nikah 4 tahun lagi",
+          "kanan": "Campuran"
+        },
+        {
+          "kiri": "Dana pensiun 20+ tahun",
+          "kanan": "Saham"
+        }
+      ],
+      "baris": [
+        "Contohnya begini. Dana darurat, yang bisa dipakai sewaktu-waktu, taruh di pasar uang.",
+        "DP motor dua tahun lagi, pendapatan tetap.",
+        "Biaya nikah empat tahun lagi, bisa campuran.",
+        "Dan dana pensiun yang masih dua puluh tahun lagi, boleh saham. Jangan kebalik, misalnya dana darurat ditaruh di saham. Pas butuh, nilainya lagi turun. Banyak orang rugi bukan karena produknya jelek, tapi karena jenisnya nggak cocok sama kapan uangnya dibutuhkan."
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Rp500 rb/bulan selama 10 tahun",
+      "format": "jt",
+      "maks": 100000000,
+      "x": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "items": [
+        {
+          "label": "Tabungan biasa",
+          "warna": "blue",
+          "data": [
+            0,
+            6000000,
+            12000000,
+            18000000,
+            24000000,
+            30000000,
+            36000000,
+            42000000,
+            48000000,
+            54000000,
+            60000000
+          ]
+        },
+        {
+          "label": "Reksa dana campuran 8%",
+          "warna": "green",
+          "data": [
+            0,
+            6224963,
+            12966595,
+            20267779,
+            28174958,
+            36738428,
+            46012663,
+            56056654,
+            66934291,
+            78714768,
+            91473018
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi 8% per tahun, bukan jaminan. Tabungan dianggap tanpa bunga.",
+      "baris": [
+        {
+          "teks": "Sekarang jawab pertanyaan di awal. Garis biru, lima ratus ribu sebulan disimpan di tabungan biasa. Sepuluh tahun jadi enam puluh juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, lima ratus ribu sebulan di reksa dana campuran, dengan ilustrasi delapan persen setahun. Sepuluh tahun jadi sembilan puluh satu juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Lihat, di tahun-tahun awal dua garis ini hampir nempel. Bedanya baru kelihatan jauh setelah lima tahun ke atas. Itu kenapa investasi butuh sabar. Jadi kalau tahun pertama hasilnya kelihatan kecil, jangan langsung kecewa.",
+          "muncul": 2
+        }
+      ]
+    },
+    {
+      "type": "angka",
+      "warna": "green",
+      "label": "Selisih setelah 10 tahun",
+      "nilai": 31473018,
+      "format": "rp",
+      "catatan": "Ilustrasi 8% per tahun, bukan jaminan",
+      "baris": [
+        "Selisihnya tiga puluh satu juta lebih. Dari setoran yang sama persis.",
+        "Tapi ingat, ini ilustrasi. Hasil aslinya bisa lebih tinggi, bisa juga lebih rendah. Yang pasti, kalau nggak pernah mulai, hasilnya tetap segitu-gitu aja. Dan makin lama kamu jalanin, selisihnya makin lebar."
+      ]
+    },
+    {
+      "type": "cerita",
+      "bab": "Mulai tanpa kena tipu",
+      "latar": "hp",
+      "benda": [
+        {
+          "id": "notif",
+          "judul": "Pesan dari nomor asing",
+          "teks": "Untung 10% per BULAN, dijamin!",
+          "ikon": "💬",
+          "warna": "red",
+          "baris": 1
+        },
+        {
+          "id": "notif",
+          "judul": "Pesan lanjutan",
+          "teks": "Ajak teman, dapat bonus 5%!",
+          "ikon": "💬",
+          "warna": "red",
+          "baris": 2
+        },
+        {
+          "id": "notif",
+          "judul": "Bang Hitung",
+          "teks": "Cek dulu: terdaftar OJK?",
+          "ikon": "🛡️",
+          "warna": "green",
+          "baris": 3
+        }
+      ],
+      "baris": [
+        "Begitu Dimas mulai tertarik investasi, tiba-tiba ada pesan masuk. Untung sepuluh persen per bulan, katanya dijamin.",
+        "Terus ada lagi: ajak teman, dapat bonus.",
+        "Untung Bang Hitung langsung ngingetin: cek dulu, terdaftar di OJK atau nggak. Tawaran kayak gini makin sering muncul di awal tahun, pas banyak orang semangat mulai investasi."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "Tanda investasi bodong",
+      "items": [
+        {
+          "ikon": "🚩",
+          "teks": "Untung pasti & terlalu tinggi",
+          "warna": "red"
+        },
+        {
+          "ikon": "🚩",
+          "teks": "Pakai kata \"dijamin\" atau \"pasti\"",
+          "warna": "red"
+        },
+        {
+          "ikon": "🚩",
+          "teks": "Bonus kalau ajak teman",
+          "warna": "red"
+        },
+        {
+          "ikon": "🚩",
+          "teks": "Izin & pengelolanya nggak jelas",
+          "warna": "red"
+        }
+      ],
+      "baris": [
+        "Kenali tandanya. Satu, untungnya pasti dan terlalu tinggi. Sepuluh persen sebulan itu lebih dari seratus persen setahun, nggak masuk akal.",
+        "Dua, pakai kata dijamin atau pasti untung. Reksa dana yang resmi justru selalu bilang bisa naik dan bisa turun.",
+        "Tiga, kamu dapat bonus kalau ngajak teman. Itu tanda uangnya muter dari anggota baru.",
+        "Empat, izin dan pengelolanya nggak jelas. Cara lengkap ngecek legalitasnya, kita bahas di video berikutnya. Sementara itu, kalau ragu, jangan transfer apa pun dulu."
+      ]
+    },
+    {
+      "type": "poin",
+      "judul": "4 langkah mulai reksa dana",
+      "items": [
+        {
+          "ikon": "🎯",
+          "teks": "Tentukan tujuan & jangka waktu"
+        },
+        {
+          "ikon": "📊",
+          "teks": "Pilih jenis sesuai jangka waktu"
+        },
+        {
+          "ikon": "🛡️",
+          "teks": "Beli di tempat terdaftar & diawasi OJK"
+        },
+        {
+          "ikon": "🔁",
+          "teks": "Mulai kecil, rutin tiap gajian"
+        }
+      ],
+      "baris": [
+        "Kalau mau mulai, ini langkahnya. Satu, tentukan dulu tujuannya dan kapan uangnya dibutuhkan.",
+        "Dua, pilih jenis reksa dana yang cocok sama jangka waktunya, kayak tabel tadi.",
+        "Tiga, beli lewat bank, agen penjual, atau aplikasi yang terdaftar dan diawasi OJK. Jangan lewat perorangan yang nawarin di chat.",
+        "Empat, mulai kecil dan rutin tiap gajian. Ada yang bisa mulai dari sepuluh ribu rupiah. Yang penting bukan besarnya, tapi rutinnya. Kalau nilainya lagi turun, anggap aja lagi diskon, karena dengan uang yang sama kamu dapat unit lebih banyak."
+      ]
+    },
+    {
+      "type": "banding",
+      "judul": "Tabungan vs reksa dana",
+      "kiri": {
+        "judul": "Tabungan",
+        "ikon": "🏦",
+        "warna": "blue"
+      },
+      "kanan": {
+        "judul": "Reksa dana",
+        "ikon": "📈",
+        "warna": "green"
+      },
+      "items": [
+        {
+          "kiri": "Bunga kecil",
+          "kanan": "Potensi lebih tinggi"
+        },
+        {
+          "kiri": "Dijamin LPS (ada batasnya)",
+          "kanan": "Tidak dijamin, bisa turun"
+        },
+        {
+          "kiri": "Bisa diambil kapan saja",
+          "kanan": "Cair beberapa hari kerja"
+        },
+        {
+          "kiri": "Buat transaksi harian",
+          "kanan": "Buat tujuan menengah-panjang"
+        }
+      ],
+      "baris": [
+        "Terakhir, reksa dana bukan pengganti tabungan. Tabungan bunganya kecil, reksa dana potensinya lebih tinggi. Keduanya saling melengkapi.",
+        "Tapi tabungan dijamin LPS sampai batas tertentu. Reksa dana nggak dijamin, nilainya bisa turun.",
+        "Tabungan bisa diambil kapan aja. Reksa dana butuh beberapa hari kerja buat cair.",
+        "Jadi pakai dua-duanya. Tabungan buat kebutuhan harian, reksa dana buat tujuan yang masih beberapa tahun lagi. Dua-duanya punya tugas masing-masing."
+      ]
+    },
+    {
+      "type": "cerita",
+      "latar": "bank",
+      "pemeran": [
+        {
+          "id": "rani",
+          "ekspresi": [
+            "senyum",
+            "senyum",
+            "senyum"
+          ],
+          "pose": [
+            "diam",
+            "hp",
+            "diam"
+          ]
+        },
+        {
+          "id": "dimas",
+          "ekspresi": [
+            "mikir",
+            "mikir",
+            "senang"
+          ],
+          "pose": [
+            "mikir",
+            "mikir",
+            "sorak"
+          ]
+        }
+      ],
+      "benda": [
+        {
+          "id": "celengan",
+          "teks": "Mulai Rp100 rb/bulan",
+          "baris": 3
+        }
+      ],
+      "baris": [
+        "Akhirnya Rani mulai rutin tiap gajian, buat tujuan lima tahun lagi. Dia pilih jenis yang cocok, beli di tempat yang terdaftar, dan pasang pengingat tiap tanggal gajian.",
+        {
+          "teks": "Aku pilih campuran, soalnya tujuanku lima tahun lagi.",
+          "bicara": "rani"
+        },
+        {
+          "teks": "Kalau gitu aku mulai dari pasar uang dulu, buat dana darurat!",
+          "bicara": "dimas"
+        }
+      ]
+    },
+    {
+      "type": "penutup",
+      "bab": "Ringkasan",
+      "judul": "Reksa dana untuk pemula",
+      "jeda_akhir": 18,
+      "catatan_kecil": "Konten edukasi, bukan ajakan membeli produk tertentu. Imbal hasil hanya ilustrasi, bukan jaminan.",
+      "items": [
+        "Reksa dana = patungan, diawasi OJK",
+        "Pilih jenis sesuai jangka waktu",
+        "Naik-turun itu normal, jangan panik",
+        "Untung pasti & tinggi = tanda bahaya",
+        "Mulai kecil, rutin tiap gajian"
+      ],
+      "baris": [
+        "Jadi rangkumannya. Satu, reksa dana itu patungan investasi, uangnya disimpan di bank kustodian dan diawasi OJK.",
+        "Dua, pilih jenisnya sesuai kapan uangnya dibutuhkan. Makin dekat kebutuhannya, pilih yang makin tenang.",
+        "Tiga, nilai naik-turun itu normal, apalagi saham. Jangan panik jual.",
+        "Empat, kalau ada yang janji untung pasti dan tinggi, itu tanda bahaya.",
+        "Lima, mulai kecil dan rutin. Tulis di komentar, kamu mau mulai investasi buat tujuan apa duluan.",
+        "Di video berikutnya kita bahas cara cek legalitas investasi dan pinjol di OJK. Subscribe biar nggak ketinggalan. Ingat, apa pun keputusan keuanganmu, hitung dulu."
+      ]
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "kantor",
+      "teks": "Rp500 ribu sebulan, 10 tahun jadi berapa?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "rani",
+          "ekspresi": "mikir",
+          "pose": "mikir"
+        }
+      ],
+      "baris": [
+        "Nabung lima ratus ribu sebulan, sepuluh tahun jadi berapa?"
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Rp500 rb/bulan selama 10 tahun",
+      "format": "jt",
+      "maks": 100000000,
+      "x": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "items": [
+        {
+          "label": "Tabungan biasa",
+          "warna": "blue",
+          "data": [
+            0,
+            6000000,
+            12000000,
+            18000000,
+            24000000,
+            30000000,
+            36000000,
+            42000000,
+            48000000,
+            54000000,
+            60000000
+          ]
+        },
+        {
+          "label": "Reksa dana campuran 8%",
+          "warna": "green",
+          "data": [
+            0,
+            6224963,
+            12966595,
+            20267779,
+            28174958,
+            36738428,
+            46012663,
+            56056654,
+            66934291,
+            78714768,
+            91473018
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi 8% per tahun, bukan jaminan. Tabungan dianggap tanpa bunga.",
+      "baris": [
+        {
+          "teks": "Garis biru, di tabungan biasa. Sepuluh tahun jadi enam puluh juta.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis hijau, di reksa dana campuran, ilustrasi delapan persen setahun. Jadi sembilan puluh satu juta.",
+          "muncul": 2
+        },
+        {
+          "teks": "Tapi salah pilih jenisnya, bisa panik sendiri. Lengkapnya di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ],
+      "hanya_shorts": true
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "hp",
+      "teks": "Untung 10% per bulan, bahaya?",
+      "teks_baris": 1,
+      "benda": [
+        {
+          "id": "notif",
+          "judul": "Pesan dari nomor asing",
+          "teks": "Untung 10% per BULAN, dijamin!",
+          "ikon": "💬",
+          "warna": "red",
+          "baris": 1
+        }
+      ],
+      "baris": [
+        "Ada tawaran investasi untung sepuluh persen per bulan. Bahaya nggak?"
+      ]
+    },
+    {
+      "type": "batang",
+      "hanya_shorts": true,
+      "judul": "Rp1 jt setelah 1 tahun",
+      "format": "rp",
+      "maks": 3500000,
+      "catatan_kecil": "Ilustrasi, bukan jaminan.",
+      "items": [
+        {
+          "label": "Janji 10%/bulan",
+          "nilai": 3138428,
+          "warna": "red"
+        },
+        {
+          "label": "Reksa dana campuran 8%/tahun",
+          "nilai": 1080000,
+          "warna": "green"
+        }
+      ],
+      "baris": [
+        {
+          "teks": "Untung sepuluh persen sebulan, setahun uang sejuta jadi tiga koma satu juta. Lebih dari tiga kali lipat.",
+          "muncul": 1
+        },
+        {
+          "teks": "Reksa dana campuran, ilustrasi delapan persen setahun, jadi satu juta delapan puluh ribu.",
+          "muncul": 2
+        },
+        "Janji yang terlalu tinggi itu tanda bahaya. Cara ceknya di video Hitung Dulu."
+      ]
+    },
+    {
+      "type": "cerita",
+      "hanya_shorts": true,
+      "latar": "kos",
+      "teks": "Reksa dana saham turun 15%, bahaya?",
+      "teks_baris": 1,
+      "pemeran": [
+        {
+          "id": "dimas",
+          "ekspresi": "panik",
+          "pose": "hp"
+        }
+      ],
+      "baris": [
+        "Reksa dana saham turun lima belas persen. Bahaya? Jual sekarang?"
+      ]
+    },
+    {
+      "type": "garis",
+      "judul": "Naik-turun nilai Rp1 jt (ilustrasi)",
+      "format": "jt",
+      "maks": 3000000,
+      "x": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "items": [
+        {
+          "label": "Pasar uang",
+          "warna": "blue",
+          "data": [
+            1000000,
+            1040000,
+            1082000,
+            1125000,
+            1170000,
+            1217000,
+            1265000,
+            1316000,
+            1369000,
+            1423000,
+            1480000
+          ]
+        },
+        {
+          "label": "Saham",
+          "warna": "red",
+          "data": [
+            1000000,
+            1120000,
+            950000,
+            1180000,
+            1300000,
+            1080000,
+            1400000,
+            1650000,
+            1500000,
+            2100000,
+            2590000
+          ]
+        }
+      ],
+      "catatan_kecil": "Ilustrasi, bukan jaminan. Sumbu bawah = tahun.",
+      "baris": [
+        {
+          "teks": "Garis biru, pasar uang, naiknya pelan tapi mulus.",
+          "muncul": 1
+        },
+        {
+          "teks": "Garis merah, saham. Tahun kedua sempat turun lima belas persen. Banyak yang panik dan jual.",
+          "muncul": 2
+        },
+        {
+          "teks": "Yang sabar, sepuluh tahun jadi dua koma lima sembilan juta. Lengkapnya di video Hitung Dulu.",
+          "muncul": 2
+        }
+      ],
+      "hanya_shorts": true
+    }
+  ],
+  "shorts": [
+    {
+      "adegan": [
+        19,
+        20
+      ],
+      "judul": "Rp500 Ribu per Bulan, 10 Tahun Jadi Berapa? #shorts"
+    },
+    {
+      "adegan": [
+        21,
+        22
+      ],
+      "judul": "Investasi Untung 10% per Bulan, Bahaya? #shorts"
+    },
+    {
+      "adegan": [
+        23,
+        24
+      ],
+      "judul": "Reksa Dana Saham Turun 15%, Bahaya? #shorts"
+    }
+  ],
+  "thumbnail": [
+    {
+      "baris": [
+        "RP500 RB/BULAN 10 TAHUN",
+        {
+          "teks": "JADI BERAPA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "REKSA DANA",
+      "emojis": [
+        "📈"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "UNTUNG 10% SEBULAN",
+        {
+          "teks": "BAHAYA?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "INVESTASI BODONG",
+      "emojis": [
+        "🚩"
+      ],
+      "warna": "red"
+    },
+    {
+      "baris": [
+        "REKSA DANA TURUN 15%",
+        {
+          "teks": "PANIK?",
+          "warna": "red"
+        }
+      ],
+      "sorot": "PEMULA",
+      "emojis": [
+        "😱"
+      ],
+      "warna": "red"
+    }
+  ],
+  "youtube": {
+    "judul": "Reksa Dana Pemula: Rp500 Ribu/Bulan, 10 Tahun Jadi Berapa?",
+    "judul_alternatif": [
+      "Reksa Dana untuk Pemula: 4 Jenis & Cara Memilihnya",
+      "Investasi Untung 10% Sebulan? Kenali Reksa Dana yang Benar"
+    ],
+    "deskripsi": "Reksa dana untuk pemula: cara kerja, 4 jenis reksa dana (pasar uang, pendapatan tetap, campuran, saham), cara memilih sesuai tujuan, dan ciri investasi bodong.\n\nDi video ini kita ikuti cerita Rani dan Dimas: apa itu reksa dana dan NAB per unit, kenapa uangnya disimpan di bank kustodian dan diawasi OJK, ilustrasi naik-turun nilai pasar uang vs saham, mencocokkan tujuan dengan jenis reksa dana, ilustrasi Rp500 ribu per bulan selama 10 tahun (Rp60 juta vs Rp91 juta), tanda investasi bodong, dan 4 langkah mulai.\n\nDisclaimer: Video ini adalah konten edukasi, bukan ajakan membeli produk tertentu atau nasihat investasi pribadi. Imbal hasil hanya ilustrasi, bukan jaminan; nilai investasi bisa naik atau turun. Pastikan produk dan tempat membeli terdaftar dan diawasi OJK.",
+    "hashtag": [
+      "#reksadana",
+      "#investasipemula",
+      "#keuanganpribadi"
+    ],
+    "tag": [
+      "reksa dana",
+      "reksa dana untuk pemula",
+      "jenis reksa dana",
+      "reksa dana pasar uang",
+      "reksa dana saham",
+      "reksa dana campuran",
+      "cara investasi",
+      "investasi pemula",
+      "investasi bodong",
+      "nab reksa dana",
+      "keuangan pribadi"
+    ],
+    "komentar_sematan": "Kamu mau mulai investasi buat tujuan apa duluan: dana darurat, DP, nikah, atau pensiun? 👇",
+    "playlist": "Investasi Pemula"
+  }
+}
